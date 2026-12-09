@@ -1,0 +1,527 @@
+{
+  "n": 299,
+  "queue_accuracy": 0.7224,
+  "queue_macro_f1": 0.7518,
+  "urgent_support": 31,
+  "urgent_recall": 0.3226,
+  "urgent_precision": 0.7143,
+  "no_answer_rate": 0.1237,
+  "latency_ms_p50": 0.0,
+  "latency_ms_p95": 0.0,
+  "total_cost_usd": 0.0,
+  "cost_per_item_usd": 0.0,
+  "per_queue": {
+    "cards": {
+      "support": 78,
+      "f1": 0.8701
+    },
+    "card_payments": {
+      "support": 27,
+      "f1": 0.6538
+    },
+    "transfers": {
+      "support": 39,
+      "f1": 0.7647
+    },
+    "top_up": {
+      "support": 35,
+      "f1": 0.7353
+    },
+    "cash_atm": {
+      "support": 19,
+      "f1": 0.7907
+    },
+    "fx_fees": {
+      "support": 43,
+      "f1": 0.6753
+    },
+    "account_identity": {
+      "support": 35,
+      "f1": 0.7931
+    },
+    "fraud_security": {
+      "support": 23,
+      "f1": 0.7317
+    }
+  },
+  "coverage": [
+    {
+      "min_confidence": 0.0,
+      "auto_routed": 0.8763,
+      "accuracy_on_auto": 0.8244
+    },
+    {
+      "min_confidence": 0.5,
+      "auto_routed": 0.8763,
+      "accuracy_on_auto": 0.8244
+    },
+    {
+      "min_confidence": 0.7,
+      "auto_routed": 0.8763,
+      "accuracy_on_auto": 0.8244
+    },
+    {
+      "min_confidence": 0.8,
+      "auto_routed": 0.8763,
+      "accuracy_on_auto": 0.8244
+    },
+    {
+      "min_confidence": 0.9,
+      "auto_routed": 0.8763,
+      "accuracy_on_auto": 0.8244
+    }
+  ],
+  "top_confusions": [
+    "account_identity -> None: 10",
+    "transfers -> None: 9",
+    "card_payments -> fx_fees: 7",
+    "top_up -> None: 6",
+    "fx_fees -> top_up: 4",
+    "fx_fees -> transfers: 3",
+    "cards -> top_up: 3",
+    "fx_fees -> cash_atm: 3"
+  ],
+  "engine": "keyword",
+  "tag": "keyword-n300-s0",
+  "seed": 0,
+  "train_size": 0,
+  "failures": [
+    {
+      "id": "test-1105",
+      "text": "What can I do about some payments on my card I didn't make.  Please put a freeze on my card till we can figure this out.",
+      "intent": "card_payment_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "fraud_security",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-632",
+      "text": "Can you tell me what the transfer policy is?",
+      "intent": "top_up_by_bank_transfer_charge",
+      "gold_queue": "fx_fees",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2226",
+      "text": "I need someone to alert me as to what's going on. I had transferred an amount but the receiver is saying that the amount is somewhat less than what I sent over. I now have to make another transfer to make up the difference.",
+      "intent": "transfer_fee_charged",
+      "gold_queue": "fx_fees",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2977",
+      "text": "can i top up with apple pay",
+      "intent": "apple_pay_or_google_pay",
+      "gold_queue": "cards",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2594",
+      "text": "I took out cash abroad and the exchange rate isn't correct.",
+      "intent": "wrong_exchange_rate_for_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2900",
+      "text": "Why was my account charged for using an ATM?",
+      "intent": "cash_withdrawal_charge",
+      "gold_queue": "fx_fees",
+      "queue": "cash_atm",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2829",
+      "text": "Is it okay to use a bank card to top up",
+      "intent": "top_up_by_card_charge",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2818",
+      "text": "Will there be any extra fees for European bank card for top up?",
+      "intent": "top_up_by_card_charge",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2733",
+      "text": "I have a strange cash withdrawal in my statement",
+      "intent": "cash_withdrawal_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "cash_atm",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-581",
+      "text": "I'm unable to use contactless payments for purchases.",
+      "intent": "contactless_not_working",
+      "gold_queue": "cards",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2967",
+      "text": "Is it possible to top up with Apple Pay?",
+      "intent": "apple_pay_or_google_pay",
+      "gold_queue": "cards",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-762",
+      "text": "How come the ATM gave me less cash than what I asked for?",
+      "intent": "wrong_amount_of_cash_received",
+      "gold_queue": "cash_atm",
+      "queue": "cash_atm",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-1085",
+      "text": "I did not make this card payment.",
+      "intent": "card_payment_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "fraud_security",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-1986",
+      "text": "I've been charged more than once for the same transaction",
+      "intent": "transaction_charged_twice",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-1739",
+      "text": "When I try and to buy something using my card it keeps getting declined.",
+      "intent": "declined_transfer",
+      "gold_queue": "transfers",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-1437",
+      "text": "What should I do if I think someone is using my card.",
+      "intent": "compromised_card",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2820",
+      "text": "I want to use a European bank card for a top up. Must I pay?",
+      "intent": "top_up_by_card_charge",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-1989",
+      "text": "Why have I been charged twice for the same transaction?",
+      "intent": "transaction_charged_twice",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "urgent",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2886",
+      "text": "It looks like I was charged a withdrawal fee for going to my ATM. Why is that because I haven't been charged previously for doing so?",
+      "intent": "cash_withdrawal_charge",
+      "gold_queue": "fx_fees",
+      "queue": "cash_atm",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2743",
+      "text": "The app is showing an ATM withdrawl that I didn't make.",
+      "intent": "cash_withdrawal_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "fraud_security",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-76",
+      "text": "Could you help me reactivate my card? It was previously lost, but I found it this morning in my jacket.",
+      "intent": "card_linking",
+      "gold_queue": "cards",
+      "queue": "fraud_security",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-1426",
+      "text": "I'm not certain, but someone may be using my card.",
+      "intent": "compromised_card",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-152",
+      "text": "I paid for something in foreign currency but noticed the exchange rate is incorrect.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-3072",
+      "text": "Am I able to get a card in EU?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-2982",
+      "text": "Can I top up from my Apple Watch?",
+      "intent": "apple_pay_or_google_pay",
+      "gold_queue": "cards",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-807",
+      "text": "There is an unauthorized fee.",
+      "intent": "card_payment_fee_charged",
+      "gold_queue": "fx_fees",
+      "queue": "fraud_security",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-127",
+      "text": "The rate applied to my foreign purchase was incorrect",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-120",
+      "text": "I purchased something in a foreign currency but the rate applied is wrong",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-1095",
+      "text": "There is a payment that is not mine.",
+      "intent": "card_payment_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "card_payments",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-830",
+      "text": "Is using my card free?",
+      "intent": "card_payment_fee_charged",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    }
+  ],
+  "failures_by_intent": [
+    [
+      "country_support",
+      5,
+      5
+    ],
+    [
+      "cash_withdrawal_charge",
+      4,
+      5
+    ],
+    [
+      "top_up_by_card_charge",
+      4,
+      5
+    ],
+    [
+      "card_payment_wrong_exchange_rate",
+      4,
+      4
+    ],
+    [
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      3,
+      5
+    ],
+    [
+      "apple_pay_or_google_pay",
+      3,
+      3
+    ],
+    [
+      "transaction_charged_twice",
+      3,
+      3
+    ],
+    [
+      "cancel_transfer",
+      3,
+      6
+    ],
+    [
+      "card_payment_fee_charged",
+      3,
+      6
+    ],
+    [
+      "top_up_by_bank_transfer_charge",
+      2,
+      2
+    ],
+    [
+      "verify_source_of_funds",
+      2,
+      3
+    ],
+    [
+      "reverted_card_payment?",
+      2,
+      6
+    ],
+    [
+      "cash_withdrawal_not_recognised",
+      2,
+      4
+    ],
+    [
+      "contactless_not_working",
+      2,
+      4
+    ],
+    [
+      "supported_cards_and_currencies",
+      2,
+      4
+    ]
+  ]
+}

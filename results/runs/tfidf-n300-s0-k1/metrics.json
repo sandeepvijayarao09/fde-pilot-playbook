@@ -1,0 +1,526 @@
+{
+  "n": 299,
+  "queue_accuracy": 0.3311,
+  "queue_macro_f1": 0.1799,
+  "urgent_support": 31,
+  "urgent_recall": 0.0645,
+  "urgent_precision": 0.3333,
+  "no_answer_rate": 0.0,
+  "latency_ms_p50": 0.2,
+  "latency_ms_p95": 0.2,
+  "total_cost_usd": 0.0,
+  "cost_per_item_usd": 0.0,
+  "per_queue": {
+    "cards": {
+      "support": 78,
+      "f1": 0.4382
+    },
+    "card_payments": {
+      "support": 27,
+      "f1": 0.0
+    },
+    "transfers": {
+      "support": 39,
+      "f1": 0.05
+    },
+    "top_up": {
+      "support": 35,
+      "f1": 0.4091
+    },
+    "cash_atm": {
+      "support": 19,
+      "f1": 0.0
+    },
+    "fx_fees": {
+      "support": 43,
+      "f1": 0.2083
+    },
+    "account_identity": {
+      "support": 35,
+      "f1": 0.25
+    },
+    "fraud_security": {
+      "support": 23,
+      "f1": 0.0833
+    }
+  },
+  "coverage": [
+    {
+      "min_confidence": 0.0,
+      "auto_routed": 1.0,
+      "accuracy_on_auto": 0.3311
+    },
+    {
+      "min_confidence": 0.5,
+      "auto_routed": 0.0,
+      "accuracy_on_auto": null
+    },
+    {
+      "min_confidence": 0.7,
+      "auto_routed": 0.0,
+      "accuracy_on_auto": null
+    },
+    {
+      "min_confidence": 0.8,
+      "auto_routed": 0.0,
+      "accuracy_on_auto": null
+    },
+    {
+      "min_confidence": 0.9,
+      "auto_routed": 0.0,
+      "accuracy_on_auto": null
+    }
+  ],
+  "top_confusions": [
+    "fx_fees -> cards: 38",
+    "transfers -> cards: 38",
+    "account_identity -> cards: 30",
+    "card_payments -> cards: 27",
+    "top_up -> cards: 26",
+    "fraud_security -> cards: 22",
+    "cash_atm -> cards: 19"
+  ],
+  "engine": "tfidf",
+  "tag": "tfidf-n300-s0-k1",
+  "seed": 0,
+  "train_size": 77,
+  "failures": [
+    {
+      "id": "test-3072",
+      "text": "Am I able to get a card in EU?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3460845728080428,
+      "summary": "contactless_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-1471",
+      "text": "What are the ATMs that will accept this card?",
+      "intent": "atm_support",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3237259122863228,
+      "summary": "order_physical_card",
+      "reason": ""
+    },
+    {
+      "id": "test-1937",
+      "text": "My card was confiscated by an ATM. How do I get my card back?",
+      "intent": "card_swallowed",
+      "gold_queue": "cards",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.31639772770948904,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-1446",
+      "text": "Which ATM's accept my card?",
+      "intent": "atm_support",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.30963736754545046,
+      "summary": "card_acceptance",
+      "reason": ""
+    },
+    {
+      "id": "test-3046",
+      "text": "I'm not in the UK, can I still get a card?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3000551137151747,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-1458",
+      "text": "At what ATMS am I able to use the card?",
+      "intent": "atm_support",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2993479450942628,
+      "summary": "get_physical_card",
+      "reason": ""
+    },
+    {
+      "id": "test-733",
+      "text": "Is there any limit to the amount I can add to a card at a time?",
+      "intent": "top_up_limits",
+      "gold_queue": "top_up",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.29700783693491256,
+      "summary": "card_delivery_estimate",
+      "reason": ""
+    },
+    {
+      "id": "test-2056",
+      "text": "How long do i have to wait for a transfer to reach my account?",
+      "intent": "transfer_timing",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2950211347116405,
+      "summary": "getting_virtual_card",
+      "reason": ""
+    },
+    {
+      "id": "test-815",
+      "text": "Why did I have to pay more when I do it with my card?",
+      "intent": "card_payment_fee_charged",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2942537686601575,
+      "summary": "card_acceptance",
+      "reason": ""
+    },
+    {
+      "id": "test-1532",
+      "text": "I don't remember my code to get into the app.",
+      "intent": "passcode_forgotten",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2941234221764557,
+      "summary": "contactless_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-2460",
+      "text": "is there a way to do top up with cash deposit",
+      "intent": "top_up_by_cash_or_cheque",
+      "gold_queue": "top_up",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.29096966143896097,
+      "summary": "get_disposable_virtual_card",
+      "reason": ""
+    },
+    {
+      "id": "test-2273",
+      "text": "How do I get my paycheck through this?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2908626992111229,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-1921",
+      "text": "How do I retrieve my card from the machine?",
+      "intent": "card_swallowed",
+      "gold_queue": "cards",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.2891876437734636,
+      "summary": "getting_spare_card",
+      "reason": ""
+    },
+    {
+      "id": "test-2246",
+      "text": "Do I need to choose GBP to get my salary deposited properly?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.28609343528957976,
+      "summary": "contactless_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-3076",
+      "text": "How many countries do you support?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2859656374655385,
+      "summary": "disposable_card_limits",
+      "reason": ""
+    },
+    {
+      "id": "test-883",
+      "text": "What are the cards and currencies that are supported?",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.28426825339453216,
+      "summary": "order_physical_card",
+      "reason": ""
+    },
+    {
+      "id": "test-830",
+      "text": "Is using my card free?",
+      "intent": "card_payment_fee_charged",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.28332202358298686,
+      "summary": "card_arrival",
+      "reason": ""
+    },
+    {
+      "id": "test-3058",
+      "text": "Where can I find your locations?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.28044947436699647,
+      "summary": "card_acceptance",
+      "reason": ""
+    },
+    {
+      "id": "test-411",
+      "text": "What is the best way to exchange currency between USD and GBP using your app?",
+      "intent": "exchange_via_app",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2801580552304373,
+      "summary": "get_disposable_virtual_card",
+      "reason": ""
+    },
+    {
+      "id": "test-92",
+      "text": "Can you explain your exchange rate policy to me?",
+      "intent": "exchange_rate",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.27985878881886317,
+      "summary": "get_physical_card",
+      "reason": ""
+    },
+    {
+      "id": "test-1445",
+      "text": "How do I know which ATMs will accept this card?",
+      "intent": "atm_support",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.27945580347587307,
+      "summary": "getting_spare_card",
+      "reason": ""
+    },
+    {
+      "id": "test-893",
+      "text": "Will you accept my other card?",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2782305933773471,
+      "summary": "activate_my_card",
+      "reason": ""
+    },
+    {
+      "id": "test-2350",
+      "text": "I want to transfer from accounts in order to Top up. What are the steps necessary.",
+      "intent": "transfer_into_account",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 0.27727724553661165,
+      "summary": "card_swallowed",
+      "reason": ""
+    },
+    {
+      "id": "test-1544",
+      "text": "What steps do I take to receive another passcode?",
+      "intent": "passcode_forgotten",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 0.2765573074384395,
+      "summary": "card_swallowed",
+      "reason": ""
+    },
+    {
+      "id": "test-1842",
+      "text": "Why is my transfer not done yet?",
+      "intent": "pending_transfer",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2763529526720557,
+      "summary": "virtual_card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-1606",
+      "text": "Please help me to know the status of my card payment as its pending since a while.",
+      "intent": "pending_card_payment",
+      "gold_queue": "card_payments",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.27559049472636843,
+      "summary": "activate_my_card",
+      "reason": ""
+    },
+    {
+      "id": "test-2040",
+      "text": "What is the number of days I have to wait for my Europe transfer?",
+      "intent": "transfer_timing",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.27527788501989414,
+      "summary": "getting_virtual_card",
+      "reason": ""
+    },
+    {
+      "id": "test-2451",
+      "text": "How do I pay by check?",
+      "intent": "top_up_by_cash_or_cheque",
+      "gold_queue": "top_up",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.27514317821262263,
+      "summary": "getting_spare_card",
+      "reason": ""
+    },
+    {
+      "id": "test-2092",
+      "text": "My card is being declined for a purchase. I bought items before and the card worked. Do you know what the problem is?",
+      "intent": "reverted_card_payment?",
+      "gold_queue": "card_payments",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2743419805466886,
+      "summary": "get_physical_card",
+      "reason": ""
+    },
+    {
+      "id": "test-916",
+      "text": "How can I use American Express to add funds to my account?",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.27402074692592715,
+      "summary": "card_not_working",
+      "reason": ""
+    }
+  ],
+  "failures_by_intent": [
+    [
+      "atm_support",
+      8,
+      8
+    ],
+    [
+      "card_payment_not_recognised",
+      6,
+      6
+    ],
+    [
+      "declined_transfer",
+      6,
+      7
+    ],
+    [
+      "reverted_card_payment?",
+      6,
+      6
+    ],
+    [
+      "failed_transfer",
+      6,
+      6
+    ],
+    [
+      "cancel_transfer",
+      6,
+      6
+    ],
+    [
+      "passcode_forgotten",
+      5,
+      5
+    ],
+    [
+      "why_verify_identity",
+      5,
+      5
+    ],
+    [
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      5,
+      5
+    ],
+    [
+      "top_up_limits",
+      5,
+      6
+    ],
+    [
+      "cash_withdrawal_charge",
+      5,
+      5
+    ],
+    [
+      "top_up_by_card_charge",
+      5,
+      5
+    ],
+    [
+      "pending_card_payment",
+      5,
+      5
+    ],
+    [
+      "terminate_account",
+      5,
+      5
+    ],
+    [
+      "compromised_card",
+      5,
+      5
+    ]
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "n": 299,
+  "queue_accuracy": 0.6656,
+  "queue_macro_f1": 0.6474,
+  "urgent_support": 31,
+  "urgent_recall": 0.5161,
+  "urgent_precision": 0.6154,
+  "no_answer_rate": 0.0,
+  "latency_ms_p50": 0.2,
+  "latency_ms_p95": 0.3,
+  "total_cost_usd": 0.0,
+  "cost_per_item_usd": 0.0,
+  "per_queue": {
+    "cards": {
+      "support": 78,
+      "f1": 0.6286
+    },
+    "card_payments": {
+      "support": 27,
+      "f1": 0.4615
+    },
+    "transfers": {
+      "support": 39,
+      "f1": 0.623
+    },
+    "top_up": {
+      "support": 35,
+      "f1": 0.8387
+    },
+    "cash_atm": {
+      "support": 19,
+      "f1": 0.5185
+    },
+    "fx_fees": {
+      "support": 43,
+      "f1": 0.8056
+    },
+    "account_identity": {
+      "support": 35,
+      "f1": 0.7869
+    },
+    "fraud_security": {
+      "support": 23,
+      "f1": 0.5161
+    }
+  },
+  "coverage": [
+    {
+      "min_confidence": 0.0,
+      "auto_routed": 1.0,
+      "accuracy_on_auto": 0.6656
+    },
+    {
+      "min_confidence": 0.5,
+      "auto_routed": 0.1171,
+      "accuracy_on_auto": 1.0
+    },
+    {
+      "min_confidence": 0.7,
+      "auto_routed": 0.0234,
+      "accuracy_on_auto": 1.0
+    },
+    {
+      "min_confidence": 0.8,
+      "auto_routed": 0.0,
+      "accuracy_on_auto": null
+    },
+    {
+      "min_confidence": 0.9,
+      "auto_routed": 0.0,
+      "accuracy_on_auto": null
+    }
+  ],
+  "top_confusions": [
+    "transfers -> cards: 20",
+    "card_payments -> cards: 15",
+    "fraud_security -> cards: 13",
+    "account_identity -> cards: 11",
+    "fx_fees -> cards: 11",
+    "cash_atm -> cards: 11",
+    "top_up -> cards: 9",
+    "card_payments -> transfers: 2"
+  ],
+  "engine": "tfidf",
+  "tag": "tfidf-n300-s0-k5",
+  "seed": 0,
+  "train_size": 385,
+  "failures": [
+    {
+      "id": "test-2273",
+      "text": "How do I get my paycheck through this?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 0.3842604468508916,
+      "summary": "card_swallowed",
+      "reason": ""
+    },
+    {
+      "id": "test-2829",
+      "text": "Is it okay to use a bank card to top up",
+      "intent": "top_up_by_card_charge",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3710749498456625,
+      "summary": "topping_up_by_card",
+      "reason": ""
+    },
+    {
+      "id": "test-2136",
+      "text": "How can I change my Tholepin ?",
+      "intent": "change_pin",
+      "gold_queue": "cards",
+      "queue": "account_identity",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3596756122203666,
+      "summary": "edit_personal_details",
+      "reason": ""
+    },
+    {
+      "id": "test-1321",
+      "text": "WHERE IS MY MONEY I WAS USING MY CARD AND IT DISAPPEARED",
+      "intent": "topping_up_by_card",
+      "gold_queue": "top_up",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3418232767314574,
+      "summary": "card_arrival",
+      "reason": ""
+    },
+    {
+      "id": "test-1632",
+      "text": "How long does it take for a payment to go thru? I made one a few days ago and it has not been cleared yet.",
+      "intent": "pending_card_payment",
+      "gold_queue": "card_payments",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3407201149171459,
+      "summary": "transfer_timing",
+      "reason": ""
+    },
+    {
+      "id": "test-830",
+      "text": "Is using my card free?",
+      "intent": "card_payment_fee_charged",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3197104472871519,
+      "summary": "card_arrival",
+      "reason": ""
+    },
+    {
+      "id": "test-106",
+      "text": "The exchange rate would be?",
+      "intent": "exchange_rate",
+      "gold_queue": "fx_fees",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3175711699281919,
+      "summary": "card_payment_wrong_exchange_rate",
+      "reason": ""
+    },
+    {
+      "id": "test-1463",
+      "text": "Are there any ATM machines near me?",
+      "intent": "atm_support",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3114188243666891,
+      "summary": "card_acceptance",
+      "reason": ""
+    },
+    {
+      "id": "test-2092",
+      "text": "My card is being declined for a purchase. I bought items before and the card worked. Do you know what the problem is?",
+      "intent": "reverted_card_payment?",
+      "gold_queue": "card_payments",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3096708106615211,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-1471",
+      "text": "What are the ATMs that will accept this card?",
+      "intent": "atm_support",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.308168311221998,
+      "summary": "card_acceptance",
+      "reason": ""
+    },
+    {
+      "id": "test-1446",
+      "text": "Which ATM's accept my card?",
+      "intent": "atm_support",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 0.30797215846275106,
+      "summary": "card_swallowed",
+      "reason": ""
+    },
+    {
+      "id": "test-1678",
+      "text": "I got mugged yesterday and can't use the app.",
+      "intent": "lost_or_stolen_phone",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.30566439396907524,
+      "summary": "card_linking",
+      "reason": ""
+    },
+    {
+      "id": "test-444",
+      "text": "My card is lost! What can I do?",
+      "intent": "lost_or_stolen_card",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.3045849598518324,
+      "summary": "card_arrival",
+      "reason": ""
+    },
+    {
+      "id": "test-2246",
+      "text": "Do I need to choose GBP to get my salary deposited properly?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2909517745114359,
+      "summary": "get_physical_card",
+      "reason": ""
+    },
+    {
+      "id": "test-851",
+      "text": "Where is the transfer I started?",
+      "intent": "transfer_not_received_by_recipient",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2908158303424563,
+      "summary": "get_physical_card",
+      "reason": ""
+    },
+    {
+      "id": "test-1105",
+      "text": "What can I do about some payments on my card I didn't make.  Please put a freeze on my card till we can figure this out.",
+      "intent": "card_payment_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.2886465760470625,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-2451",
+      "text": "How do I pay by check?",
+      "intent": "top_up_by_cash_or_cheque",
+      "gold_queue": "top_up",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.28397904250913364,
+      "summary": "contactless_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-3058",
+      "text": "Where can I find your locations?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.28243917746746955,
+      "summary": "getting_virtual_card",
+      "reason": ""
+    },
+    {
+      "id": "test-2040",
+      "text": "What is the number of days I have to wait for my Europe transfer?",
+      "intent": "transfer_timing",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.28133763458099476,
+      "summary": "get_physical_card",
+      "reason": ""
+    },
+    {
+      "id": "test-2090",
+      "text": "What do I do if it says my card payment has been cancelled?",
+      "intent": "reverted_card_payment?",
+      "gold_queue": "card_payments",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 0.2725842469788433,
+      "summary": "card_swallowed",
+      "reason": ""
+    },
+    {
+      "id": "test-1532",
+      "text": "I don't remember my code to get into the app.",
+      "intent": "passcode_forgotten",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2691448482486373,
+      "summary": "card_linking",
+      "reason": ""
+    },
+    {
+      "id": "test-1426",
+      "text": "I'm not certain, but someone may be using my card.",
+      "intent": "compromised_card",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.26867527427236626,
+      "summary": "activate_my_card",
+      "reason": ""
+    },
+    {
+      "id": "test-1569",
+      "text": "I need your help to check my account, please! My card keeps being declined at the ATM, and I've already tried two different ones!",
+      "intent": "declined_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 0.26843620760626385,
+      "summary": "card_swallowed",
+      "reason": ""
+    },
+    {
+      "id": "test-893",
+      "text": "Will you accept my other card?",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.26811274472724805,
+      "summary": "card_acceptance",
+      "reason": ""
+    },
+    {
+      "id": "test-3046",
+      "text": "I'm not in the UK, can I still get a card?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2662252175096229,
+      "summary": "card_linking",
+      "reason": ""
+    },
+    {
+      "id": "test-2746",
+      "text": "How do I cancel my card? There are charges on my account that I didn't make.",
+      "intent": "cash_withdrawal_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.2653840159371338,
+      "summary": "contactless_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-2106",
+      "text": "I bought something and the money appeared back into my account? Why?",
+      "intent": "reverted_card_payment?",
+      "gold_queue": "card_payments",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2620683273880001,
+      "summary": "balance_not_updated_after_bank_transfer",
+      "reason": ""
+    },
+    {
+      "id": "test-1098",
+      "text": "I don't recognise a card payment",
+      "intent": "card_payment_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "card_payments",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.260579464804045,
+      "summary": "reverted_card_payment?",
+      "reason": ""
+    },
+    {
+      "id": "test-3072",
+      "text": "Am I able to get a card in EU?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.25933611498954506,
+      "summary": "card_arrival",
+      "reason": ""
+    },
+    {
+      "id": "test-1739",
+      "text": "When I try and to buy something using my card it keeps getting declined.",
+      "intent": "declined_transfer",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.25889393820761764,
+      "summary": "card_not_working",
+      "reason": ""
+    }
+  ],
+  "failures_by_intent": [
+    [
+      "atm_support",
+      6,
+      8
+    ],
+    [
+      "card_payment_not_recognised",
+      5,
+      6
+    ],
+    [
+      "reverted_card_payment?",
+      5,
+      6
+    ],
+    [
+      "cancel_transfer",
+      5,
+      6
+    ],
+    [
+      "country_support",
+      5,
+      5
+    ],
+    [
+      "Refund_not_showing_up",
+      4,
+      4
+    ],
+    [
+      "pending_card_payment",
+      4,
+      5
+    ],
+    [
+      "card_payment_fee_charged",
+      4,
+      6
+    ],
+    [
+      "wrong_exchange_rate_for_cash_withdrawal",
+      3,
+      4
+    ],
+    [
+      "cash_withdrawal_not_recognised",
+      3,
+      4
+    ],
+    [
+      "transfer_not_received_by_recipient",
+      3,
+      4
+    ],
+    [
+      "compromised_card",
+      3,
+      5
+    ],
+    [
+      "failed_transfer",
+      3,
+      6
+    ],
+    [
+      "declined_cash_withdrawal",
+      3,
+      3
+    ],
+    [
+      "passcode_forgotten",
+      2,
+      5
+    ]
+  ]
+}

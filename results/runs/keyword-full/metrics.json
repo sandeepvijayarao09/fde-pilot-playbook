@@ -1,0 +1,527 @@
+{
+  "n": 3080,
+  "queue_accuracy": 0.7084,
+  "queue_macro_f1": 0.7298,
+  "urgent_support": 360,
+  "urgent_recall": 0.3667,
+  "urgent_precision": 0.8627,
+  "no_answer_rate": 0.1195,
+  "latency_ms_p50": 0.0,
+  "latency_ms_p95": 0.0,
+  "total_cost_usd": 0.0,
+  "cost_per_item_usd": 0.0,
+  "per_queue": {
+    "cards": {
+      "support": 800,
+      "f1": 0.8491
+    },
+    "card_payments": {
+      "support": 280,
+      "f1": 0.6836
+    },
+    "transfers": {
+      "support": 400,
+      "f1": 0.8061
+    },
+    "top_up": {
+      "support": 360,
+      "f1": 0.7483
+    },
+    "cash_atm": {
+      "support": 200,
+      "f1": 0.6923
+    },
+    "fx_fees": {
+      "support": 440,
+      "f1": 0.6889
+    },
+    "account_identity": {
+      "support": 360,
+      "f1": 0.7206
+    },
+    "fraud_security": {
+      "support": 240,
+      "f1": 0.6491
+    }
+  },
+  "coverage": [
+    {
+      "min_confidence": 0.0,
+      "auto_routed": 0.8805,
+      "accuracy_on_auto": 0.8046
+    },
+    {
+      "min_confidence": 0.5,
+      "auto_routed": 0.8805,
+      "accuracy_on_auto": 0.8046
+    },
+    {
+      "min_confidence": 0.7,
+      "auto_routed": 0.8805,
+      "accuracy_on_auto": 0.8046
+    },
+    {
+      "min_confidence": 0.8,
+      "auto_routed": 0.8805,
+      "accuracy_on_auto": 0.8046
+    },
+    {
+      "min_confidence": 0.9,
+      "auto_routed": 0.8805,
+      "accuracy_on_auto": 0.8046
+    }
+  ],
+  "top_confusions": [
+    "account_identity -> None: 131",
+    "card_payments -> fx_fees: 71",
+    "transfers -> None: 70",
+    "fx_fees -> top_up: 61",
+    "top_up -> None: 51",
+    "fraud_security -> None: 39",
+    "cards -> cash_atm: 38",
+    "cards -> top_up: 35"
+  ],
+  "engine": "keyword",
+  "tag": "keyword-full",
+  "seed": 0,
+  "train_size": 0,
+  "failures": [
+    {
+      "id": "test-19",
+      "text": "My card still hasn't arrived after 2 weeks. Is it lost?",
+      "intent": "card_arrival",
+      "gold_queue": "cards",
+      "queue": "fraud_security",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-20",
+      "text": "I did not get my card yet, is it lost?",
+      "intent": "card_arrival",
+      "gold_queue": "cards",
+      "queue": "fraud_security",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-36",
+      "text": "I'm starting to think my card is lost because it still hasn't arrived, can you help?",
+      "intent": "card_arrival",
+      "gold_queue": "cards",
+      "queue": "fraud_security",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-64",
+      "text": "Can I reactivate my lost card that I found this morning in my jacket pocket?",
+      "intent": "card_linking",
+      "gold_queue": "cards",
+      "queue": "fraud_security",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-72",
+      "text": "Can I reactivate a card I thought I lost?",
+      "intent": "card_linking",
+      "gold_queue": "cards",
+      "queue": "fraud_security",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-75",
+      "text": "I have found my lost or stolen card. Is there a way I can link the card with my account through my app again?",
+      "intent": "card_linking",
+      "gold_queue": "cards",
+      "queue": "fraud_security",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-76",
+      "text": "Could you help me reactivate my card? It was previously lost, but I found it this morning in my jacket.",
+      "intent": "card_linking",
+      "gold_queue": "cards",
+      "queue": "fraud_security",
+      "gold_urgency": "normal",
+      "urgency": "urgent",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-120",
+      "text": "I purchased something in a foreign currency but the rate applied is wrong",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-121",
+      "text": "I made a currency exchange and think I was charged more than I should of been.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-122",
+      "text": "the card payment exchange rate is wrong",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-123",
+      "text": "The exchange rate was wrong when I bought something outside the country.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-124",
+      "text": "The exchange rate on my purchase is wrong.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-125",
+      "text": "This rate is too low. Are you sure your using the right exchange rate.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-126",
+      "text": "I bought something, but the exchange rate looks wrong.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-127",
+      "text": "The rate applied to my foreign purchase was incorrect",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-128",
+      "text": "I bought something in a foreign currency but the rate applied is wrong!",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-129",
+      "text": "My exchange went wrong. I swapped Russian Ruble for UK pounds and was charged too much.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-130",
+      "text": "You did not apply the correct exchange rate for an item that I bought.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-131",
+      "text": "The rate of exchange for my card payment is incorrect",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-132",
+      "text": "The rate for a currency exchange was wrong when I bought something.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-133",
+      "text": "Why is the exchange rate wrong when I purchase something abroad?",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-134",
+      "text": "I bought an item and noticed the exchange rate was not correct.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-135",
+      "text": "I bought something overseas and the wrong exchange rate is on my statement.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-136",
+      "text": "The exchange rate for my transaction last Saturday seems to have been wrong I got charged extra.  Please fix.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-137",
+      "text": "Why is your exchange rate for my card payment wrong",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-138",
+      "text": "Why am I being charged more ?",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-139",
+      "text": "I purchased an item and the exchange rate I was given was incorrect.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-140",
+      "text": "I don't think my card payment exchange rate is correct.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-141",
+      "text": "When I made a purchase last Saturday, I was charged extra. Did I receive the right exchange rate?",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    },
+    {
+      "id": "test-142",
+      "text": "They charged me wrong for a currency exchange on a purchase.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 1.0,
+      "summary": "",
+      "reason": ""
+    }
+  ],
+  "failures_by_intent": [
+    [
+      "card_payment_wrong_exchange_rate",
+      39,
+      40
+    ],
+    [
+      "country_support",
+      39,
+      40
+    ],
+    [
+      "top_up_by_card_charge",
+      37,
+      40
+    ],
+    [
+      "apple_pay_or_google_pay",
+      36,
+      40
+    ],
+    [
+      "transaction_charged_twice",
+      35,
+      40
+    ],
+    [
+      "receiving_money",
+      35,
+      40
+    ],
+    [
+      "card_swallowed",
+      33,
+      40
+    ],
+    [
+      "cash_withdrawal_charge",
+      31,
+      40
+    ],
+    [
+      "verify_source_of_funds",
+      30,
+      40
+    ],
+    [
+      "balance_not_updated_after_cheque_or_cash_deposit",
+      29,
+      40
+    ],
+    [
+      "age_limit",
+      28,
+      40
+    ],
+    [
+      "supported_cards_and_currencies",
+      28,
+      40
+    ],
+    [
+      "direct_debit_payment_not_recognised",
+      26,
+      40
+    ],
+    [
+      "cash_withdrawal_not_recognised",
+      26,
+      40
+    ],
+    [
+      "cancel_transfer",
+      24,
+      40
+    ]
+  ]
+}

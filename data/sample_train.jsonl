@@ -1,0 +1,1540 @@
+{"id": "train-4382", "text": "Am I limited on the amount of disposable cards I can possess?", "intent": "disposable_card_limits"}
+{"id": "train-8528", "text": "How do I know if my top up worked?", "intent": "top_up_failed"}
+{"id": "train-6852", "text": "I am not able to make a purchase because there is an issue with my card", "intent": "reverted_card_payment?"}
+{"id": "train-9054", "text": "What is the fee for a foreign currency exchange?", "intent": "exchange_charge"}
+{"id": "train-9523", "text": "What is the cost and time frame of getting a new card?", "intent": "card_about_to_expire"}
+{"id": "train-7355", "text": "What do I need to do to get my salary through this?", "intent": "receiving_money"}
+{"id": "train-2227", "text": "A transfer has been made in my account that I need to cancel.  This was a mistake on my part and I hope we can get this resolved quickly.", "intent": "cancel_transfer"}
+{"id": "train-8320", "text": "I didn't receive the correct exchange rate when I got cash.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-6106", "text": "How long does EU transfer take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet", "intent": "pending_transfer"}
+{"id": "train-5981", "text": "I've tried several times to make a payment and every time my card is declined? Could my card be locked? I don't know what to do.", "intent": "declined_card_payment"}
+{"id": "train-7232", "text": "I made a transfer and the receiver said they haven't actually received the right amount, but it's a bit less. Now I have to transfer more money to make up for the missing bit. Can you please alert me about this, what has been going on?", "intent": "transfer_fee_charged"}
+{"id": "train-1824", "text": "Can you tell me the cost of a transfer?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-4929", "text": "Where did my money go? I'm not able to withdraw it from my ATM.", "intent": "declined_cash_withdrawal"}
+{"id": "train-6289", "text": "Please help, the atm swallowed my card, what do I do?", "intent": "card_swallowed"}
+{"id": "train-3509", "text": "There's a payment that isn't mine on my app", "intent": "card_payment_not_recognised"}
+{"id": "train-3271", "text": "Why did you revert my top up?", "intent": "top_up_reverted"}
+{"id": "train-8221", "text": "I think the exchange rate for my for my cash withdrawal is wrong", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-673", "text": "There is a pending payment on my account that is very strange. I don't remember making this and it won't go away. Can you help me figure this out?", "intent": "extra_charge_on_statement"}
+{"id": "train-9629", "text": "What happens when my card expires?", "intent": "card_about_to_expire"}
+{"id": "train-7880", "text": "How many cards can I have?", "intent": "getting_spare_card"}
+{"id": "train-7156", "text": "I've been trying to make a transfer and it hasn't gone through. Now I am receiving an error message.  What is the problem?", "intent": "beneficiary_not_allowed"}
+{"id": "train-9009", "text": "What is the exchange fee that is charged?", "intent": "exchange_charge"}
+{"id": "train-1472", "text": "Does the app allow for exchanges between currencies?", "intent": "exchange_via_app"}
+{"id": "train-2344", "text": "I didn't get all the cash I asked for", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-6267", "text": "The ATM machine would not give my card back", "intent": "card_swallowed"}
+{"id": "train-2336", "text": "The ATM didn't give me enough money.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-5562", "text": "I am trying to make a transfer to a different account but they keep getting declined. I have double checked all the details and the information is correct.", "intent": "declined_transfer"}
+{"id": "train-1819", "text": "What are the charges for receiving a SEPA transfer?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-8682", "text": "Where is the transfer to my account?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-7985", "text": "What are my payment options for topping off my account?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-5650", "text": "Why would you cancel my transfer?", "intent": "declined_transfer"}
+{"id": "train-3395", "text": "I had a cheque deposited, but I don't see my money yet?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-2107", "text": "I need to stop a transaction that I made.", "intent": "cancel_transfer"}
+{"id": "train-7345", "text": "How do I transfer funds if I am paid in GBP?", "intent": "receiving_money"}
+{"id": "train-1404", "text": "Can I convert money into different currencies?", "intent": "exchange_via_app"}
+{"id": "train-3500", "text": "Just today there was a purchase on my card that wasn't done by me. Can this be reversed and my card be frozen? I can't have this continue!", "intent": "card_payment_not_recognised"}
+{"id": "train-6888", "text": "Can I change my PIN abroad?", "intent": "change_pin"}
+{"id": "train-8287", "text": "When I was abroad the exchange rate for me was wrong.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-948", "text": "Which currencies will you exchange?", "intent": "fiat_currency_support"}
+{"id": "train-4284", "text": "I tried to get gas but my money was gone!", "intent": "topping_up_by_card"}
+{"id": "train-3585", "text": "There is a vendor name I don't recognize on a payment from my account. I don't think I made this payment.", "intent": "card_payment_not_recognised"}
+{"id": "train-2949", "text": "I have a US credit card, will you accept it?", "intent": "supported_cards_and_currencies"}
+{"id": "train-5277", "text": "Please help!  I was mugged and everything stolen.  What do I do to stop them from accessing my account?", "intent": "lost_or_stolen_phone"}
+{"id": "train-3568", "text": "I saw a payment come out of my account for a merchant I don't remember.", "intent": "card_payment_not_recognised"}
+{"id": "train-3058", "text": "And do you have virtual cards instead of physical ones?", "intent": "getting_virtual_card"}
+{"id": "train-8763", "text": "What happened to the transfer I did?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-7467", "text": "Why won't my transfer go through?", "intent": "failed_transfer"}
+{"id": "train-2016", "text": "Should my top up still be pending?", "intent": "pending_top_up"}
+{"id": "train-7655", "text": "Can I use a bank transfer to add money to my account?", "intent": "transfer_into_account"}
+{"id": "train-4553", "text": "Where is the closest ATM to me?", "intent": "atm_support"}
+{"id": "train-8696", "text": "After transfering some money my balance hasn't changed.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-7113", "text": "Why is a transfer to a beneficiary not possible?", "intent": "beneficiary_not_allowed"}
+{"id": "train-117", "text": "Is my new bank card on the way and is there a way to track it?", "intent": "card_arrival"}
+{"id": "train-4144", "text": "Can I get a Visa or Mastercard?", "intent": "visa_or_mastercard"}
+{"id": "train-64", "text": "I haven't gotten my new card.", "intent": "card_arrival"}
+{"id": "train-704", "text": "Why was I charged extra on my app?", "intent": "extra_charge_on_statement"}
+{"id": "train-564", "text": "I was charged extra. Was the exchange rate for my payment last Saturday wrong?", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-5160", "text": "When will the transaction go through?", "intent": "pending_card_payment"}
+{"id": "train-9748", "text": "How can I get my Google pay top up to work?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-1308", "text": "I wasn't able to use my card today when I went out for lunch. Wondering why that is?", "intent": "card_not_working"}
+{"id": "train-6531", "text": "I need to see where my money came from.", "intent": "verify_source_of_funds"}
+{"id": "train-5869", "text": "My latest payment was declined! What happened! I was told everything had been resolved and was back to working order again.", "intent": "declined_card_payment"}
+{"id": "train-1783", "text": "How come when I tried to pay contactless at the bus it didnt work?", "intent": "contactless_not_working"}
+{"id": "train-6899", "text": "Can I change my PIN remotely?", "intent": "change_pin"}
+{"id": "train-1659", "text": "What is the age requirement?", "intent": "age_limit"}
+{"id": "train-6456", "text": "My transaction is showing several times.", "intent": "transaction_charged_twice"}
+{"id": "train-6863", "text": "Around one or two weeks ago I purchased something but there's seems to be an issue. I have already received one of the items, but today the money was placed back into my account. What is happening?", "intent": "reverted_card_payment?"}
+{"id": "train-7030", "text": "Why didn't my transfer to a beneficiary go through?", "intent": "beneficiary_not_allowed"}
+{"id": "train-7730", "text": "why verify the top up? it doesnt make sense", "intent": "verify_top_up"}
+{"id": "train-3048", "text": "where can i have a virtual card", "intent": "getting_virtual_card"}
+{"id": "train-9231", "text": "How do I activate my card to start using it?", "intent": "activate_my_card"}
+{"id": "train-3854", "text": "Can I use my account without verifying identity?", "intent": "why_verify_identity"}
+{"id": "train-1097", "text": "I would like to make sure it is delivered on a certain date.", "intent": "card_delivery_estimate"}
+{"id": "train-8178", "text": "Is there a reason why my virtual card won't work?", "intent": "virtual_card_not_working"}
+{"id": "train-4364", "text": "I have a disposable card, how many transactions can I make?", "intent": "disposable_card_limits"}
+{"id": "train-1168", "text": "I will be traveling and want money to be added automatically in certain intervals. Is this possible?", "intent": "automatic_top_up"}
+{"id": "train-7048", "text": "Why won't my transfer to another account work?", "intent": "beneficiary_not_allowed"}
+{"id": "train-2156", "text": "I want to reverse a transaction I did this morning", "intent": "cancel_transfer"}
+{"id": "train-8922", "text": "What is the strange cash withdrawal on my statement?", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-8552", "text": "I believe my top up did not work.", "intent": "top_up_failed"}
+{"id": "train-5272", "text": "I left my phone somewhere and can't use the app.", "intent": "lost_or_stolen_phone"}
+{"id": "train-8997", "text": "Is there an additional cost to exchange currencies?", "intent": "exchange_charge"}
+{"id": "train-3306", "text": "Why hasn't my cash been deposited yet?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-6495", "text": "What is my source of funds?", "intent": "verify_source_of_funds"}
+{"id": "train-426", "text": "My exchange rate was wrong for an Item I bought!", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-1380", "text": "Can I use this app for both USD and GBP?", "intent": "exchange_via_app"}
+{"id": "train-871", "text": "Hello, I tried to take out some money out of the ATM, but it's still showing that it's pending? I really don't want to be charged for this.", "intent": "pending_cash_withdrawal"}
+{"id": "train-4994", "text": "The ATM keeps rejecting my Payment. I tried two different ATMs but did not work .Can you please check if everything is okay with my account?", "intent": "declined_cash_withdrawal"}
+{"id": "train-3989", "text": "I'm still waiting on my identity verification.", "intent": "unable_to_verify_identity"}
+{"id": "train-1006", "text": "Can it specifically be delivered on a certain date?", "intent": "card_delivery_estimate"}
+{"id": "train-3978", "text": "The app failed to verify me.", "intent": "unable_to_verify_identity"}
+{"id": "train-1845", "text": "What are the fees associated with top up via transfer?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-1405", "text": "Where can i exchange between GBP and USD", "intent": "exchange_via_app"}
+{"id": "train-500", "text": "Why is the exchange rate different from what I expected?", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-5463", "text": "I ordered online weeks ago and I never received my package in the mail and I don't want to wait any more. So if I could get my money back now that would be great.", "intent": "request_refund"}
+{"id": "train-459", "text": "I purchased something abroad and the incorrect exchange rate was applied.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-7981", "text": "Where do I find how to top off with a check?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-3357", "text": "Why is the cash not showing in my account for the check I deposited?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-9887", "text": "Which countries does your service work in?", "intent": "country_support"}
+{"id": "train-5267", "text": "I can't use the app because I got mugged yesterday and they took everything. Please help.", "intent": "lost_or_stolen_phone"}
+{"id": "train-6672", "text": "How long will it take for the money to reach my account?", "intent": "transfer_timing"}
+{"id": "train-5547", "text": "Why do you keep declining my transfers? It's been working well so far, but when I just tried to buy something, the card got declined. I tried it a few times, but same thing happened every try.", "intent": "declined_transfer"}
+{"id": "train-8020", "text": "Is there a way to use a cheque to top up my account?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-910", "text": "Are all European currencies available for holding and exchange?", "intent": "fiat_currency_support"}
+{"id": "train-3603", "text": "I think that there is a payment on my card that I did not authorize.  I don't recognize the name attached to the transaction.", "intent": "card_payment_not_recognised"}
+{"id": "train-9885", "text": "Do you provide cards to people not in the UK?", "intent": "country_support"}
+{"id": "train-8571", "text": "My card keeps getting declined when I try to use it.  I would like to top-up, but it is not going though.", "intent": "top_up_failed"}
+{"id": "train-6617", "text": "Where's the money from my transfer from Europe?", "intent": "transfer_timing"}
+{"id": "train-5308", "text": "My phone has been stolen.  How can I make sure no one uses my account from it?", "intent": "lost_or_stolen_phone"}
+{"id": "train-3710", "text": "How can I edit my personal details in the app?", "intent": "edit_personal_details"}
+{"id": "train-2603", "text": "I was spending cash with my card and got a fee.", "intent": "card_payment_fee_charged"}
+{"id": "train-6654", "text": "I have a transfer from the US, How long is the wait?", "intent": "transfer_timing"}
+{"id": "train-2279", "text": "What number of times can I top-up?", "intent": "top_up_limits"}
+{"id": "train-7061", "text": "are transfers to a beneficiary possible", "intent": "beneficiary_not_allowed"}
+{"id": "train-2423", "text": "Yikes!  I didn't get the amount of money that I requested.  What do I do now?", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-3670", "text": "Why can't I edit my personal details?", "intent": "edit_personal_details"}
+{"id": "train-5684", "text": "They said I would get a refund but I don't see it on my statement.", "intent": "Refund_not_showing_up"}
+{"id": "train-5844", "text": "I was just shopping online for some tickets and the payment was declined by you.  Why has this happened?  I am certain I have the right amount of funds in my account.", "intent": "declined_card_payment"}
+{"id": "train-9281", "text": "My new card needs activating.", "intent": "activate_my_card"}
+{"id": "train-8675", "text": "When will I see an updated balance after a transfer?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-6541", "text": "How can I find the source for my available funds and money?", "intent": "verify_source_of_funds"}
+{"id": "train-246", "text": "How do I link a new card to an existing one?", "intent": "card_linking"}
+{"id": "train-9322", "text": "Just received my replacement card, what steps do i need to take to activate it?", "intent": "activate_my_card"}
+{"id": "train-1504", "text": "My card is missing!  Help!", "intent": "lost_or_stolen_card"}
+{"id": "train-9312", "text": "Could you please tell me how to activate my new card?", "intent": "activate_my_card"}
+{"id": "train-4329", "text": "Do i have to top-up with my credit card before I can transfer?", "intent": "topping_up_by_card"}
+{"id": "train-4909", "text": "I need to reset the passcode.", "intent": "passcode_forgotten"}
+{"id": "train-1614", "text": "Do you offer account services for children and teens?", "intent": "age_limit"}
+{"id": "train-6851", "text": "I did a payment but the app cancelled it.", "intent": "reverted_card_payment?"}
+{"id": "train-6455", "text": "There are duplicate transactions on my account", "intent": "transaction_charged_twice"}
+{"id": "train-7794", "text": "i don't see the top-up verification code anywhere", "intent": "verify_top_up"}
+{"id": "train-2803", "text": "Why is my transaction taking so long to complete?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-2207", "text": "Where do I go to cancel a transaction?", "intent": "cancel_transfer"}
+{"id": "train-4507", "text": "How can I tell if someone else is using my card?", "intent": "compromised_card"}
+{"id": "train-6168", "text": "How can I close my account, I don't want it.", "intent": "terminate_account"}
+{"id": "train-1204", "text": "Can I auto top up multiple times?", "intent": "automatic_top_up"}
+{"id": "train-9120", "text": "how should i add money to my card", "intent": "top_up_by_card_charge"}
+{"id": "train-3151", "text": "Where is this card accepted?", "intent": "card_acceptance"}
+{"id": "train-7698", "text": "Do I need to verify my top-up card?", "intent": "verify_top_up"}
+{"id": "train-7283", "text": "I don't appreciate the extra fees being siphoned from my account. I was helping some friends move to Japan and we were buying home decorations at the local stores. The  receipts differed greatly from what showed up in my bank account and my statement. When can I expect the extra fees to be back in my account?", "intent": "transfer_fee_charged"}
+{"id": "train-7844", "text": "Can I have a duplicate second card?", "intent": "getting_spare_card"}
+{"id": "train-7769", "text": "Why should I verify the top-up?", "intent": "verify_top_up"}
+{"id": "train-141", "text": "I'm still waiting on my new card to be delivered!", "intent": "card_arrival"}
+{"id": "train-3869", "text": "Why do you need so much information about my identity?", "intent": "why_verify_identity"}
+{"id": "train-846", "text": "My account says a withdrawal is pending - why can't I take cash out of the ATM?", "intent": "pending_cash_withdrawal"}
+{"id": "train-3132", "text": "Which merchants accept my card?", "intent": "card_acceptance"}
+{"id": "train-3644", "text": "I need to cancel my card.  There are a few charges from a couple days ago that I didn't make.  Can I get credit for these charges?", "intent": "card_payment_not_recognised"}
+{"id": "train-8023", "text": "May I transfer a cheque into my account?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-9830", "text": "can i verify my identity i the app", "intent": "verify_my_identity"}
+{"id": "train-1340", "text": "I am having problems with my physical card.", "intent": "card_not_working"}
+{"id": "train-5647", "text": "The transfer that I was trying to complete was declined. What was the cause?", "intent": "declined_transfer"}
+{"id": "train-9170", "text": "How much is it to use my US debit or credit card to top up?", "intent": "top_up_by_card_charge"}
+{"id": "train-7954", "text": "I got a cheque that I want to top up with?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-4555", "text": "Do I have to use a bank approved ATM to withdraw money?", "intent": "atm_support"}
+{"id": "train-420", "text": "This exchange rate you use is awful! Please tell me this is a mistake and not the official interbank exchange rate!", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-6141", "text": "please delete account", "intent": "terminate_account"}
+{"id": "train-9455", "text": "Why do I see extra charges for withdrawing my money?", "intent": "cash_withdrawal_charge"}
+{"id": "train-3157", "text": "I topped up recently and saw the money go through, but now it's just gone? What's going on", "intent": "top_up_reverted"}
+{"id": "train-6902", "text": "Are there any specific cash machines that I have to go to in order to change my PIN?", "intent": "change_pin"}
+{"id": "train-4232", "text": "Please tell me, do you use Visa or Mastercard?", "intent": "visa_or_mastercard"}
+{"id": "train-2790", "text": "How come my money hasn't shown up yet?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-6903", "text": "Can I change my PIN at any ATM?", "intent": "change_pin"}
+{"id": "train-5240", "text": "I tried to make a payment with my card and it was declined. Why is it pending?", "intent": "pending_card_payment"}
+{"id": "train-7116", "text": "The app won't let me transfer money to a beneficiary", "intent": "beneficiary_not_allowed"}
+{"id": "train-2999", "text": "I need to order a new virtual card, how do I do that?", "intent": "getting_virtual_card"}
+{"id": "train-1145", "text": "Is it possible to do auto top up?", "intent": "automatic_top_up"}
+{"id": "train-3349", "text": "I am worried about the amount of my cheque, which should be credited to my account few days before. As i have already sent you the cheque.", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-2841", "text": "I'm still expecting the transaction to be finished", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-3307", "text": "Hi, I want to inquire about my balance. Some cash was deposited and it hasn't updated yet.", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-9515", "text": "Are there any express fees if i want my new card faster?", "intent": "card_about_to_expire"}
+{"id": "train-8030", "text": "i have been trying to top up my account with a check but it won't work", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-1417", "text": "Does your app allow currency exchange from USD to GBP?", "intent": "exchange_via_app"}
+{"id": "train-4029", "text": "Where is my PIN located?", "intent": "get_physical_card"}
+{"id": "train-820", "text": "How long will it take for my cash withdrawal to no longer show as pending?", "intent": "pending_cash_withdrawal"}
+{"id": "train-4652", "text": "A few weeks ago, a strange transaction was made on my account by a seller I don't know. I am quite sure I didn't do it and will like for you to check it for me.", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-7600", "text": "I need to transfer money into this account from my other bank account.", "intent": "transfer_into_account"}
+{"id": "train-6246", "text": "What do I do now my credit card has been swallowed by the ATM?", "intent": "card_swallowed"}
+{"id": "train-9305", "text": "Card activation is not working. What do i do?", "intent": "activate_my_card"}
+{"id": "train-5999", "text": "When will the transaction post to my account?", "intent": "pending_transfer"}
+{"id": "train-5580", "text": "On my transfer there was a \"decline\" message", "intent": "declined_transfer"}
+{"id": "train-1989", "text": "How long does it take for my top up to clear?", "intent": "pending_top_up"}
+{"id": "train-8313", "text": "The exchange rate for case abroad is applied wrong.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-1328", "text": "When I was in a restaurant today my card was declined and payment wouldn't go through and I need help. Can you fix this?", "intent": "card_not_working"}
+{"id": "train-9948", "text": "I live in the EU.  Can I order one of your cards?", "intent": "country_support"}
+{"id": "train-3609", "text": "where is my unknown payment from?", "intent": "card_payment_not_recognised"}
+{"id": "train-4361", "text": "Are there any limits to using disposable virtual cards?", "intent": "disposable_card_limits"}
+{"id": "train-3161", "text": "I went to top up my card and it was cancelled.", "intent": "top_up_reverted"}
+{"id": "train-4910", "text": "I can't enter my passcode.", "intent": "passcode_forgotten"}
+{"id": "train-2033", "text": "Is there a reason that my top-up is still pending?", "intent": "pending_top_up"}
+{"id": "train-9770", "text": "What do you require for identity verification?", "intent": "verify_my_identity"}
+{"id": "train-2707", "text": "I transferred money but the recipient does not see the funds in their account?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-5441", "text": "I need a refund for something I bought.", "intent": "request_refund"}
+{"id": "train-8777", "text": "How long do I have to wait until the transferred money shows up?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-8704", "text": "Although I transferred some money, it has not as of yet, arrived.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-4496", "text": "am afraid someone may have gained access to the info on my card.", "intent": "compromised_card"}
+{"id": "train-9586", "text": "Can I get a new card in China?", "intent": "card_about_to_expire"}
+{"id": "train-823", "text": "Why does it still charge me even though I was unable to withdraw money from the ATM?", "intent": "pending_cash_withdrawal"}
+{"id": "train-599", "text": "What is the extra \u20ac1 on my statement for?", "intent": "extra_charge_on_statement"}
+{"id": "train-3840", "text": "I am still waiting for verification.  Can I use my account before I am verified?", "intent": "why_verify_identity"}
+{"id": "train-6805", "text": "I think a card payment I made was cancelled.", "intent": "reverted_card_payment?"}
+{"id": "train-9158", "text": "Will I be charged a fee for topping up using a European card?", "intent": "top_up_by_card_charge"}
+{"id": "train-8800", "text": "I just lost my wallet and I think someone is using my card to withdraw my money. Can you please cancel or freeze my card?!!", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-5342", "text": "I have lost my phone or it has been stolen.", "intent": "lost_or_stolen_phone"}
+{"id": "train-4715", "text": "The app is showing a direct debit payment that I never made", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-429", "text": "I purchased something overseas and the incorrect exchange rate was applied.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-1704", "text": "How do I go about unlocking a pin?", "intent": "pin_blocked"}
+{"id": "train-1732", "text": "What do I do if I have exceeded all my PIN tries?", "intent": "pin_blocked"}
+{"id": "train-9936", "text": "If I don't live in the UK, can I get a card?", "intent": "country_support"}
+{"id": "train-9375", "text": "How do I avoid a fee to use an ATM?", "intent": "cash_withdrawal_charge"}
+{"id": "train-6725", "text": "I think my card payment has been reverted", "intent": "reverted_card_payment?"}
+{"id": "train-761", "text": "I made a cash withdrawal at an ATM but it still says pending in my account.", "intent": "pending_cash_withdrawal"}
+{"id": "train-9364", "text": "Why was my account assessed a fee for an ATM transaction?", "intent": "cash_withdrawal_charge"}
+{"id": "train-7917", "text": "How do I go about ordering another card?", "intent": "getting_spare_card"}
+{"id": "train-6562", "text": "I need to verify my funds.", "intent": "verify_source_of_funds"}
+{"id": "train-5711", "text": "How can I investigate a missing refund?", "intent": "Refund_not_showing_up"}
+{"id": "train-6009", "text": "Why is my transfer still pending?", "intent": "pending_transfer"}
+{"id": "train-5619", "text": "Why are my transfers and purchases keep getting declined?", "intent": "declined_transfer"}
+{"id": "train-7274", "text": "Can you elaborate on why I have an extra charge just for transferring?", "intent": "transfer_fee_charged"}
+{"id": "train-373", "text": "I would like to know what your exchange rates are.", "intent": "exchange_rate"}
+{"id": "train-2141", "text": "I have a transaction and would like to know if I it's cancelable?", "intent": "cancel_transfer"}
+{"id": "train-4549", "text": "Which ATM's can I use to make a withdrawal?", "intent": "atm_support"}
+{"id": "train-4556", "text": "How do I withdraw money?", "intent": "atm_support"}
+{"id": "train-3625", "text": "Someone else accessed my account and made a payment.", "intent": "card_payment_not_recognised"}
+{"id": "train-1232", "text": "Will the system automatically update once there is no more money left?", "intent": "automatic_top_up"}
+{"id": "train-8786", "text": "I saw on the app that a cash withdrawal was completed on my account; however, I did not complete it.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-3781", "text": "Is the identity check part of bank policy?", "intent": "why_verify_identity"}
+{"id": "train-8642", "text": "I did a money transfer to my account and it is not showing there.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-2117", "text": "Can you help me to quickly cancel a transaction I accidentally did to the wrong account?", "intent": "cancel_transfer"}
+{"id": "train-9814", "text": "How do I verify my ID?", "intent": "verify_my_identity"}
+{"id": "train-7695", "text": "Why do you ask for top-up verification?", "intent": "verify_top_up"}
+{"id": "train-4685", "text": "There is a direct debit transaction that I did not authorize", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-8438", "text": "Where do I get a disposable virtual card?", "intent": "get_disposable_virtual_card"}
+{"id": "train-5341", "text": "How can I access my account when I have lost my phone?", "intent": "lost_or_stolen_phone"}
+{"id": "train-2872", "text": "Am I able to add money into my account using my American Express?", "intent": "supported_cards_and_currencies"}
+{"id": "train-9932", "text": "How do I sign up for a card if I'm in America?", "intent": "country_support"}
+{"id": "train-1021", "text": "How long will delivery to the US take?", "intent": "card_delivery_estimate"}
+{"id": "train-3513", "text": "A payment in my account was made by someone I don't know", "intent": "card_payment_not_recognised"}
+{"id": "train-1326", "text": "Why won't my card work anymore?", "intent": "card_not_working"}
+{"id": "train-1489", "text": "My card has been stolen. I reported it with the police, but I need to report it with you as well.", "intent": "lost_or_stolen_card"}
+{"id": "train-1187", "text": "When I travel, can it automatically add money in certain intervals?", "intent": "automatic_top_up"}
+{"id": "train-8739", "text": "Where is the transfer to my account that I made?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-7133", "text": "Why is this not letting me exchange crypto? I need help making this transaction go through.", "intent": "beneficiary_not_allowed"}
+{"id": "train-3972", "text": "I am having trouble verifying my id.", "intent": "unable_to_verify_identity"}
+{"id": "train-112", "text": "I still haven't received my card in the mail", "intent": "card_arrival"}
+{"id": "train-7743", "text": "Where is the top-up verification code?", "intent": "verify_top_up"}
+{"id": "train-3814", "text": "I want to use my account before identity verification", "intent": "why_verify_identity"}
+{"id": "train-5655", "text": "I just noticed my transfer was declined and I don't know why. Can you help me?", "intent": "declined_transfer"}
+{"id": "train-5567", "text": "How do I make my transfer go through", "intent": "declined_transfer"}
+{"id": "train-3842", "text": "Why do you need me to do an identity check?", "intent": "why_verify_identity"}
+{"id": "train-8917", "text": "I think someone might have a copy of my card because a 500 dollar withdrawal was made, and it wasn't me. Can you please help?", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-2006", "text": "How long does it take for a top up to go through", "intent": "pending_top_up"}
+{"id": "train-199", "text": "I want to reactivate my card, I found it after thinking it was lost.", "intent": "card_linking"}
+{"id": "train-9259", "text": "I have my card now how do I activate it?", "intent": "activate_my_card"}
+{"id": "train-6100", "text": "I double checked that I have the correct account details already, they're right for sure. Transfer is still pending since forever. It should not have been done so.", "intent": "pending_transfer"}
+{"id": "train-1044", "text": "I ordered my card and it isn't here yet. I need it ASAP. When can I expect to get it?", "intent": "card_delivery_estimate"}
+{"id": "train-3185", "text": "Is there a reason my top-up has been cancelled?", "intent": "top_up_reverted"}
+{"id": "train-5738", "text": "The refund I asked for isn't showing up", "intent": "Refund_not_showing_up"}
+{"id": "train-2549", "text": "Why is this fee being charged to me after using my card?", "intent": "card_payment_fee_charged"}
+{"id": "train-3666", "text": "How can I change my name because I just got married?", "intent": "edit_personal_details"}
+{"id": "train-9194", "text": "It won't let me activate my card.", "intent": "activate_my_card"}
+{"id": "train-2335", "text": "I tried to withdraw $100, all it gave me was $20.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-2688", "text": "Why am I being charged a hidden fee?", "intent": "card_payment_fee_charged"}
+{"id": "train-36", "text": "How long does it take for a new card to ship?", "intent": "card_arrival"}
+{"id": "train-2298", "text": "Do you limit my top-offs?", "intent": "top_up_limits"}
+{"id": "train-6388", "text": "I was charged twice, when I didn't purchase anything twice.", "intent": "transaction_charged_twice"}
+{"id": "train-7834", "text": "How many cards am I allowed?", "intent": "getting_spare_card"}
+{"id": "train-2054", "text": "How long should it take for my top-up to finish? I've been waiting a while.", "intent": "pending_top_up"}
+{"id": "train-3724", "text": "I moved so I need to change my address. How do I do that?", "intent": "edit_personal_details"}
+{"id": "train-5247", "text": "My card has been pending for a while, what should I do?", "intent": "pending_card_payment"}
+{"id": "train-3145", "text": "How can I know where my card will be accepted?", "intent": "card_acceptance"}
+{"id": "train-9907", "text": "Are you located in other countries?", "intent": "country_support"}
+{"id": "train-4821", "text": "I forgot my passcode. Now what?", "intent": "passcode_forgotten"}
+{"id": "train-4041", "text": "How is the PIN delivered?", "intent": "get_physical_card"}
+{"id": "train-5599", "text": "I have a transfer that was declined.", "intent": "declined_transfer"}
+{"id": "train-9179", "text": "Please help me with my card.  It won't activate.", "intent": "activate_my_card"}
+{"id": "train-2597", "text": "I was mistakenly charged a fee for using my card.", "intent": "card_payment_fee_charged"}
+{"id": "train-1808", "text": "My contactless stopped working today no matter where I try to use it. How do I get it to start working again?", "intent": "contactless_not_working"}
+{"id": "train-7536", "text": "Why has my payment not transferred?", "intent": "failed_transfer"}
+{"id": "train-6019", "text": "I sent payment with EU transfer and they still haven't received it. How long does it take?", "intent": "pending_transfer"}
+{"id": "train-8386", "text": "How does a disposable virtual card work?", "intent": "get_disposable_virtual_card"}
+{"id": "train-5093", "text": "Could you please tell me why my purchases from this morning say payment is pending?", "intent": "pending_card_payment"}
+{"id": "train-3731", "text": "How do I update my address?", "intent": "edit_personal_details"}
+{"id": "train-5953", "text": "I made a card payment but it didn't work. Why not?", "intent": "declined_card_payment"}
+{"id": "train-4261", "text": "How do I add money to my card?", "intent": "topping_up_by_card"}
+{"id": "train-2950", "text": "What currencies and cards do you support?", "intent": "supported_cards_and_currencies"}
+{"id": "train-7386", "text": "Can I transfer my salary onto here?", "intent": "receiving_money"}
+{"id": "train-8967", "text": "Do I get a discount if I exchange currencies a lot?", "intent": "exchange_charge"}
+{"id": "train-5669", "text": "I saw that my transfer was declined.", "intent": "declined_transfer"}
+{"id": "train-5370", "text": "I lost my phone.  What do I do to block someone else from using my account?", "intent": "lost_or_stolen_phone"}
+{"id": "train-7433", "text": "Your system is broken. My transfers keep failing, 5 times now.", "intent": "failed_transfer"}
+{"id": "train-6849", "text": "I notice that I have a card payment that's been cancelled.", "intent": "reverted_card_payment?"}
+{"id": "train-2026", "text": "I think something is wrong with your top up.  I've been waiting a little over an hour for this to go through, can you send it through for me?", "intent": "pending_top_up"}
+{"id": "train-6757", "text": "I would like to make a purchase, however my card has been declined. I would like to ask the reason for this. The past two weeks, the card has been working fine.", "intent": "reverted_card_payment?"}
+{"id": "train-5038", "text": "Why can't I get cash from the ATM?", "intent": "declined_cash_withdrawal"}
+{"id": "train-3778", "text": "why are all my identity details required", "intent": "why_verify_identity"}
+{"id": "train-9721", "text": "Can I top up my account with Google Pay?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-9693", "text": "how do I get top up to work for my card", "intent": "apple_pay_or_google_pay"}
+{"id": "train-7272", "text": "Why did I get charged for a transfer?", "intent": "transfer_fee_charged"}
+{"id": "train-5798", "text": "A refund for a recent return has not arrived on my card.", "intent": "Refund_not_showing_up"}
+{"id": "train-4532", "text": "How do I order a replacement for stolen card?", "intent": "compromised_card"}
+{"id": "train-128", "text": "Is it possible to track the card you sent me?", "intent": "card_arrival"}
+{"id": "train-9787", "text": "Hi! What documents can I use to verify my identity?", "intent": "verify_my_identity"}
+{"id": "train-3615", "text": "how do i dispute a payment I didnt make", "intent": "card_payment_not_recognised"}
+{"id": "train-1890", "text": "Is there a charge for receiving money?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-1153", "text": "Can I set up to my account to automatically top up?", "intent": "automatic_top_up"}
+{"id": "train-5566", "text": "I was doing a transfer and received a \"decline\" message.", "intent": "declined_transfer"}
+{"id": "train-2417", "text": "I did not ask for the amount of cash that I received.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-3312", "text": "my balance has not changed, despite depositing a cheque", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-4094", "text": "can i create my own pin right away", "intent": "get_physical_card"}
+{"id": "train-2446", "text": "You shorted me money when I tried to make a withdrawal.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-4046", "text": "wheres my pin", "intent": "get_physical_card"}
+{"id": "train-4895", "text": "For some reason I forgot the passcode I have.", "intent": "passcode_forgotten"}
+{"id": "train-187", "text": "How do I add my new card?", "intent": "card_linking"}
+{"id": "train-9430", "text": "Why did you charge me extra for withdrawing money?", "intent": "cash_withdrawal_charge"}
+{"id": "train-1599", "text": "What are the age requirements for service?", "intent": "age_limit"}
+{"id": "train-6601", "text": "I am yet to receive the money in my account how long will this take?", "intent": "transfer_timing"}
+{"id": "train-9719", "text": "Can I top-up my google pay?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-7605", "text": "How would I use a bank transfer for topping my account?", "intent": "transfer_into_account"}
+{"id": "train-1930", "text": "How long will it take for my money to be deposited?", "intent": "pending_top_up"}
+{"id": "train-7910", "text": "Is there a fee for sending additional cards?", "intent": "getting_spare_card"}
+{"id": "train-1092", "text": "I need my card right away.", "intent": "card_delivery_estimate"}
+{"id": "train-3491", "text": "I'm using the app and I noticed a payment that I didn't make.", "intent": "card_payment_not_recognised"}
+{"id": "train-4307", "text": "Can my account be topped up by my friends?", "intent": "topping_up_by_card"}
+{"id": "train-6008", "text": "My payment shows that it is pending will I be charged more money?", "intent": "pending_transfer"}
+{"id": "train-8122", "text": "What is the process for getting an actual physical card?", "intent": "order_physical_card"}
+{"id": "train-3065", "text": "I want to get a virtual card!", "intent": "getting_virtual_card"}
+{"id": "train-6094", "text": "How long do EU transfers take? I bought something online a couple of days ago , sent the money immediately online but the seller says it is still not there yet.", "intent": "pending_transfer"}
+{"id": "train-3924", "text": "I am unable to prove my identity", "intent": "unable_to_verify_identity"}
+{"id": "train-4118", "text": "I want to apply for a Visa card.", "intent": "visa_or_mastercard"}
+{"id": "train-3947", "text": "The app is telling me that I am not me.", "intent": "unable_to_verify_identity"}
+{"id": "train-2380", "text": "What do I need to do to request cash back? The ATM actually just gave me the wrong amount. The app I actually chose the right amount.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-1185", "text": "I am traveling, what can I do to set up auto top-up?", "intent": "automatic_top_up"}
+{"id": "train-747", "text": "My account shows up as pending after I received cash from the ATM earlier.  How can this be still pending? I've got the cash already.", "intent": "pending_cash_withdrawal"}
+{"id": "train-1193", "text": "I'm trying to activate the auto-top up function. Where is it?", "intent": "automatic_top_up"}
+{"id": "train-7204", "text": "Why did the person I transferred money to not receive the correct amount? What should I do to get them the right amount, do I have to transfer more money to them?", "intent": "transfer_fee_charged"}
+{"id": "train-2607", "text": "Why is there a charged fee for debit or credit card payment?", "intent": "card_payment_fee_charged"}
+{"id": "train-7178", "text": "Can you please tell me why I was charged an extra fee on my transfer?", "intent": "transfer_fee_charged"}
+{"id": "train-6272", "text": "Why did the ATM eat my card?", "intent": "card_swallowed"}
+{"id": "train-2768", "text": "My new landlord says he hasn't received the rent payment that I transferred a couple days ago. I've already checked the account numbers and they are correct. Can you tell me what's going on with this transaction that the transfer isn't showing up on my landlord's end?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-4062", "text": "How long do I wait for my PIN", "intent": "get_physical_card"}
+{"id": "train-6474", "text": "I think I was charged double for something I bought - how long should I wait before reporting this?", "intent": "transaction_charged_twice"}
+{"id": "train-7632", "text": "Whats the process of tranfering money into an account?", "intent": "transfer_into_account"}
+{"id": "train-3566", "text": "I've got charges on my account I did not authorize. Can I get this money back from the last couple of days that it's been coming out? I also need to freeze my card.", "intent": "card_payment_not_recognised"}
+{"id": "train-2361", "text": "Why did I not get the amount of money I requested?", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-4904", "text": "How do I get the passcode reset?", "intent": "passcode_forgotten"}
+{"id": "train-1594", "text": "Do you have an age limit?", "intent": "age_limit"}
+{"id": "train-536", "text": "I think I was charged extra on my payment on last Saturday.  Maybe the exchange rate was wrong?  I'd like a refund.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-9501", "text": "Why was there an extra charge with the withdrawal of my money?", "intent": "cash_withdrawal_charge"}
+{"id": "train-5147", "text": "Why is my card payment pending?", "intent": "pending_card_payment"}
+{"id": "train-5753", "text": "Card refund is not showing up in my statement.", "intent": "Refund_not_showing_up"}
+{"id": "train-8562", "text": "I'm not sure if my pop-up went through.", "intent": "top_up_failed"}
+{"id": "train-9182", "text": "How do I verify my new card?", "intent": "activate_my_card"}
+{"id": "train-5213", "text": "I purchases several items today. Why are they still showing pending?", "intent": "pending_card_payment"}
+{"id": "train-75", "text": "How long will it take for me to get my card?", "intent": "card_arrival"}
+{"id": "train-7094", "text": "the transfer to an account wasn't allowed is there any other way for me to do it", "intent": "beneficiary_not_allowed"}
+{"id": "train-8148", "text": "I still don't have a card. How do I get one?", "intent": "order_physical_card"}
+{"id": "train-8312", "text": "the exchange rate I got for cash was wrong", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-6486", "text": "Show me how to look at the source of my current funds?", "intent": "verify_source_of_funds"}
+{"id": "train-8617", "text": "After I transferred money the balance remained the same.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-1822", "text": "What is the fee to top-up my account", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-4239", "text": "I tried topping up using my card, but the money is gone?", "intent": "topping_up_by_card"}
+{"id": "train-4216", "text": "Can I have a mastercard?", "intent": "visa_or_mastercard"}
+{"id": "train-803", "text": "i withdrew cash and dont see it reflected on the balance", "intent": "pending_cash_withdrawal"}
+{"id": "train-8256", "text": "Why is the exchange rate different than expected on my transaction?", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-1946", "text": "When will my top-up happen?", "intent": "pending_top_up"}
+{"id": "train-4561", "text": "Can you tell me where I can withdraw money?", "intent": "atm_support"}
+{"id": "train-7840", "text": "My daughter would like a card from my account?  Can I do this?", "intent": "getting_spare_card"}
+{"id": "train-323", "text": "How do you decide what the exchange rates are?", "intent": "exchange_rate"}
+{"id": "train-3663", "text": "How do I edit the personal details on my account?", "intent": "edit_personal_details"}
+{"id": "train-504", "text": "The wrong exchange rate was used when I purchased an item.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-1767", "text": "I am blocked now because I entered the wrong pin, need help.", "intent": "pin_blocked"}
+{"id": "train-8388", "text": "Do I need a disposable card?", "intent": "get_disposable_virtual_card"}
+{"id": "train-634", "text": "I noticed an extra pound charge?", "intent": "extra_charge_on_statement"}
+{"id": "train-9477", "text": "Why did I get a fee from the ATM?", "intent": "cash_withdrawal_charge"}
+{"id": "train-548", "text": "My payment had a wrong exchange rate.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-2521", "text": "Why is there a fee when I thought there would be no fees?", "intent": "card_payment_fee_charged"}
+{"id": "train-8207", "text": "My Virtual card was rejected for a car rental. Why?", "intent": "virtual_card_not_working"}
+{"id": "train-4825", "text": "I can't remember my passcode.", "intent": "passcode_forgotten"}
+{"id": "train-8307", "text": "The exchange rate for me was wrong when I was abroad.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-4810", "text": "My app shows a direct debit that isn't mine.", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-529", "text": "There's an error with the rate that is charged.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-1089", "text": "Can I have my card delivered on Tuesday?", "intent": "card_delivery_estimate"}
+{"id": "train-2005", "text": "When will my top-up go through?", "intent": "pending_top_up"}
+{"id": "train-32", "text": "Has my card been lost in delivery?", "intent": "card_arrival"}
+{"id": "train-1567", "text": "How old does my daughter have to be to open an account?", "intent": "age_limit"}
+{"id": "train-9717", "text": "I can't get google pay to work right.", "intent": "apple_pay_or_google_pay"}
+{"id": "train-6035", "text": "How long does a transfer to another country normally take? I check over and over again and see that my transfer is still pending. It's 2018, nothing should take this long. I have confirmed my account information, so there is no error. What is the hold up?", "intent": "pending_transfer"}
+{"id": "train-4139", "text": "What card types can I choose from?", "intent": "visa_or_mastercard"}
+{"id": "train-1692", "text": "I tried the wrong PIN too many times.", "intent": "pin_blocked"}
+{"id": "train-8708", "text": "I can still see money in my account after making a payment", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-7438", "text": "A transfer could not be completed.", "intent": "failed_transfer"}
+{"id": "train-2917", "text": "why wont my american express work to add money", "intent": "supported_cards_and_currencies"}
+{"id": "train-9028", "text": "If I exchange currencies frequently, is there a discount?", "intent": "exchange_charge"}
+{"id": "train-4639", "text": "Is there a way for you to find out why my account was deducted from a seller when I didn't approve of it?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-7548", "text": "I need to know what is going on. I'm attempting to purchase a flat and need the money to pay on my initial mortgage payment. I'm only getting an error. Can you find out what's going on and help in making the transfer?", "intent": "failed_transfer"}
+{"id": "train-5318", "text": "I don't have my cell phone with me so I cannot access the system to complete the transaction.", "intent": "lost_or_stolen_phone"}
+{"id": "train-6052", "text": "A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear.", "intent": "pending_transfer"}
+{"id": "train-8299", "text": "The exchange rate was different when I got cash", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-9767", "text": "How can I top up with Google play?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-4020", "text": "The card PIN is not visible anywhere?", "intent": "get_physical_card"}
+{"id": "train-4396", "text": "Are there any limits if I use these virtual cards?", "intent": "disposable_card_limits"}
+{"id": "train-3718", "text": "Is there a way to modify my details?", "intent": "edit_personal_details"}
+{"id": "train-4151", "text": "What cards do you offer?", "intent": "visa_or_mastercard"}
+{"id": "train-7362", "text": "Can my friend send me money if it is not in US dollars?", "intent": "receiving_money"}
+{"id": "train-1509", "text": "I think that the card is stolen.  What are my next steps?", "intent": "lost_or_stolen_card"}
+{"id": "train-6642", "text": "What is the wait time until money reaches my account?", "intent": "transfer_timing"}
+{"id": "train-3471", "text": "Why hasn't my balance been updated? I've deposited a few cheques some days ago!", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-5864", "text": "Why are all my card payments being declined?", "intent": "declined_card_payment"}
+{"id": "train-3085", "text": "I heard you have virtual cards. How do I get one?", "intent": "getting_virtual_card"}
+{"id": "train-4324", "text": "Where did my top-up go? I can't find it in my wallet", "intent": "topping_up_by_card"}
+{"id": "train-3791", "text": "Can I still use my account without verifying my identity?", "intent": "why_verify_identity"}
+{"id": "train-8298", "text": "I did not have the right exchange rate applied to my situation of pulling out cash", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-4804", "text": "I have an unknown direct debit payment on my account", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-8960", "text": "How much will I be charged for a cross-currency exchange?", "intent": "exchange_charge"}
+{"id": "train-3973", "text": "Why am I unable verify my id?", "intent": "unable_to_verify_identity"}
+{"id": "train-7792", "text": "How do I authenticate my top-up?", "intent": "verify_top_up"}
+{"id": "train-233", "text": "Where do I scan my card?", "intent": "card_linking"}
+{"id": "train-9638", "text": "Can you give me info about what to do when my card expires?", "intent": "card_about_to_expire"}
+{"id": "train-623", "text": "There is an extra small charge on my card! What do I do?", "intent": "extra_charge_on_statement"}
+{"id": "train-2363", "text": "I got $20 when I should've gotten $100", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-5291", "text": "phone is gone, dont want others to access account information", "intent": "lost_or_stolen_phone"}
+{"id": "train-8599", "text": "Um, my top up didn't work", "intent": "top_up_failed"}
+{"id": "train-2493", "text": "The ATM I'm standing in front of only gave me 10 pounds rather than the 30 pounds I wanted. The app shows I took out 30 pounds also. What do I need to do to fix this?", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-3077", "text": "I've got to have one of those virtual cards.", "intent": "getting_virtual_card"}
+{"id": "train-0", "text": "I am still waiting on my card?", "intent": "card_arrival"}
+{"id": "train-6658", "text": "When can I expect the transfer to be complete?", "intent": "transfer_timing"}
+{"id": "train-7666", "text": "Can I withdraw money from another bank and transfer it into my empty account?", "intent": "transfer_into_account"}
+{"id": "train-9655", "text": "Can I use my American Express card with Apple Pay?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-3158", "text": "For what reason did my top-up get cancelled?", "intent": "top_up_reverted"}
+{"id": "train-3006", "text": "want to know how to get virtual card", "intent": "getting_virtual_card"}
+{"id": "train-3893", "text": "What proof do you need for my identification?", "intent": "unable_to_verify_identity"}
+{"id": "train-470", "text": "The fee charged when I changed rubles into British pounds was too much.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-2328", "text": "limits on top ups", "intent": "top_up_limits"}
+{"id": "train-3330", "text": "i need help. I updated my balance with a check yesterday and Im not seeing it. Can you look at my account to see what went wrong?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-3061", "text": "Where can I order my virtual card?", "intent": "getting_virtual_card"}
+{"id": "train-8053", "text": "what steps do i do to get a real card", "intent": "order_physical_card"}
+{"id": "train-730", "text": "How long will the $1 charge show as pending?", "intent": "extra_charge_on_statement"}
+{"id": "train-8871", "text": "I did not get the cash that is showing up in my app.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-7023", "text": "Why am I not allowed to add a certain beneficiary?", "intent": "beneficiary_not_allowed"}
+{"id": "train-1480", "text": "Can you provide information for freezing my card immediately?", "intent": "lost_or_stolen_card"}
+{"id": "train-33", "text": "My new card hasn't came in.", "intent": "card_arrival"}
+{"id": "train-4334", "text": "How do I use my card to top up?", "intent": "topping_up_by_card"}
+{"id": "train-4183", "text": "Can I choose between Visa or MasterCard?", "intent": "visa_or_mastercard"}
+{"id": "train-3256", "text": "What if my top up is reverted?", "intent": "top_up_reverted"}
+{"id": "train-919", "text": "what currencies do you accept?", "intent": "fiat_currency_support"}
+{"id": "train-5803", "text": "i need a refund from you because the merchant is refusing, can you do that?", "intent": "Refund_not_showing_up"}
+{"id": "train-3560", "text": "I have a payment that I didn't make.", "intent": "card_payment_not_recognised"}
+{"id": "train-4634", "text": "Please help my find out why there is an odd direct debit in my records.", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-8150", "text": "What are the places that you deliver cards to?", "intent": "order_physical_card"}
+{"id": "train-7499", "text": "I don't think my transfer wen through. Why?", "intent": "failed_transfer"}
+{"id": "train-1726", "text": "Why is my PIN blocked?", "intent": "pin_blocked"}
+{"id": "train-5105", "text": "Why are my payments not working and show pending?", "intent": "pending_card_payment"}
+{"id": "train-681", "text": "Can you please explain to me why there is an extra \u20ac1 fee in my statement?", "intent": "extra_charge_on_statement"}
+{"id": "train-1680", "text": "My pin needs unblocking, unblock it please?", "intent": "pin_blocked"}
+{"id": "train-5470", "text": "How do I go about getting a refund?", "intent": "request_refund"}
+{"id": "train-3591", "text": "Hello, I noticed there is a payment from my card to a business that I am not familiar with. I definitely did not make this payment.", "intent": "card_payment_not_recognised"}
+{"id": "train-4723", "text": "I see a direct debit payment on my statement that wasn't me", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-718", "text": "Why is there an additional fee showing on the statement I received?", "intent": "extra_charge_on_statement"}
+{"id": "train-2075", "text": "I've been waiting for over an hour for a top up to go through.  How long is this supposed to take?  I really need this money.", "intent": "pending_top_up"}
+{"id": "train-8683", "text": "I made a bank transfer earlier from my UK account.  I don't see it yet, can you check the status?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-9511", "text": "I noticed a different charge while I was taking my money out.", "intent": "cash_withdrawal_charge"}
+{"id": "train-9786", "text": "What documents do I need to validate my identity?", "intent": "verify_my_identity"}
+{"id": "train-8408", "text": "disposable virtual card can be ordered where?", "intent": "get_disposable_virtual_card"}
+{"id": "train-9403", "text": "Why am I being charged to make cash withdrawals? I thought they were supposed to be free!", "intent": "cash_withdrawal_charge"}
+{"id": "train-5127", "text": "My card payment is showing pending however this transaction was a couple of days ago. Is there a reason why it it still pending?", "intent": "pending_card_payment"}
+{"id": "train-1317", "text": "How do I check security settings using the app?", "intent": "card_not_working"}
+{"id": "train-8513", "text": "Can you tell me why my top-up failed?", "intent": "top_up_failed"}
+{"id": "train-2910", "text": "Do you accept credit cards from the US", "intent": "supported_cards_and_currencies"}
+{"id": "train-7665", "text": "I would like to move money from one account to another to top off my account. Can you explain how I can do that?", "intent": "transfer_into_account"}
+{"id": "train-6459", "text": "Looks like my card payment was made twice by mistake. I paid at the store earlier which rejected once, second time it worked. App stays at pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?", "intent": "transaction_charged_twice"}
+{"id": "train-1555", "text": "My card was stolen last night.", "intent": "lost_or_stolen_card"}
+{"id": "train-5988", "text": "Tell me why my card payment was declined.", "intent": "declined_card_payment"}
+{"id": "train-8609", "text": "Was there a problem with topping up?", "intent": "top_up_failed"}
+{"id": "train-1353", "text": "HOW LONG TO TAKE THE TIME TO SOLVE", "intent": "card_not_working"}
+{"id": "train-7051", "text": "I wasn't able to do a transfer to an account", "intent": "beneficiary_not_allowed"}
+{"id": "train-2605", "text": "Why have I been charged a fee for card payment?", "intent": "card_payment_fee_charged"}
+{"id": "train-3942", "text": "What am i missing to verify my id?", "intent": "unable_to_verify_identity"}
+{"id": "train-5010", "text": "My card didn't work at the ATM in Notting Hill.  Is my card working?", "intent": "declined_cash_withdrawal"}
+{"id": "train-2357", "text": "I was only given $20 after trying to withdraw $100", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-4631", "text": "Can I withdraw from any ATM?", "intent": "atm_support"}
+{"id": "train-8793", "text": "I got a message saying I made a withdrawal from the bank machine, but I did not.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-6695", "text": "I'm having money transferred from Europe, how long will this take?", "intent": "transfer_timing"}
+{"id": "train-8991", "text": "Will I get charged on a foreign currencies exchange?", "intent": "exchange_charge"}
+{"id": "train-5086", "text": "Why wouldn't my withdrawal go through?", "intent": "declined_cash_withdrawal"}
+{"id": "train-1410", "text": "How do I exchange USD to GBP?", "intent": "exchange_via_app"}
+{"id": "train-4691", "text": "My statement shows a strange direct debit.", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-4371", "text": "How can many disposable cards can I have per day?", "intent": "disposable_card_limits"}
+{"id": "train-593", "text": "Hey, I got charged extra for some reason when I purchased an app. Is this a hidden fee or something? I don't think it's very cool.", "intent": "extra_charge_on_statement"}
+{"id": "train-9376", "text": "How much can I withdrawal in one month without incurring fees?", "intent": "cash_withdrawal_charge"}
+{"id": "train-4428", "text": "i am not a premium customer but i want a virtual card, how do i get it", "intent": "disposable_card_limits"}
+{"id": "train-6480", "text": "Hello. I just noticed I was charged two times for a restaurant I visited this week. Can you reverse the additional charge?", "intent": "transaction_charged_twice"}
+{"id": "train-1205", "text": "I want to use auto top-up. Is there a limit?", "intent": "automatic_top_up"}
+{"id": "train-6880", "text": "My payment did not go through because the app reverted it", "intent": "reverted_card_payment?"}
+{"id": "train-1766", "text": "Where do I unblock my PIN?", "intent": "pin_blocked"}
+{"id": "train-7938", "text": "How do I top up with a cheque?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-9600", "text": "Do I need to order a new card before it expires?", "intent": "card_about_to_expire"}
+{"id": "train-5557", "text": "Why would my transfer be declined?", "intent": "declined_transfer"}
+{"id": "train-4525", "text": "I have some transactions on my account I did not make. Can you cancel my card and prevent further use.", "intent": "compromised_card"}
+{"id": "train-6685", "text": "Help! I need to transfer something to China.", "intent": "transfer_timing"}
+{"id": "train-3569", "text": "There's a payment with my card that I definitely didn't create. I don't know anyone by that name.", "intent": "card_payment_not_recognised"}
+{"id": "train-6776", "text": "What happens when a payment is reverted?", "intent": "reverted_card_payment?"}
+{"id": "train-9204", "text": "will you be able to activate my card", "intent": "activate_my_card"}
+{"id": "train-100", "text": "can you share card tracking number?", "intent": "card_arrival"}
+{"id": "train-2546", "text": "Is there a fee for paying by card?", "intent": "card_payment_fee_charged"}
+{"id": "train-6761", "text": "I believe my card payment were reverted", "intent": "reverted_card_payment?"}
+{"id": "train-6497", "text": "I need to know this, where do my funds come from?", "intent": "verify_source_of_funds"}
+{"id": "train-877", "text": "I needed cash today, so I used another provider's ATM, and when I attempted to withdraw, it declined. I just checked it out and I'm still showing my account with that amount pending! I didn't take any money out, it was declined, so I don't want that to be processed as a withdrawal.", "intent": "pending_cash_withdrawal"}
+{"id": "train-4278", "text": "I wasn't able to use my top up card because the money I put on there wasn't there anymore", "intent": "topping_up_by_card"}
+{"id": "train-8661", "text": "How long does it take for a bank transfer to show on my balance?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-6432", "text": "What do I do if a transaction shows up twice?", "intent": "transaction_charged_twice"}
+{"id": "train-8794", "text": "Someone has copied my card. I have my card with me, but someone just made a 500\u00a3 cash withdrawal. Please help now.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-3831", "text": "What do you need my identity details for?", "intent": "why_verify_identity"}
+{"id": "train-6043", "text": "How long will the transfer take?", "intent": "pending_transfer"}
+{"id": "train-3813", "text": "What is the first step I need to make for being able to access my account?", "intent": "why_verify_identity"}
+{"id": "train-84", "text": "If I ordered my new card last week, how much longer should I wait to receive it?", "intent": "card_arrival"}
+{"id": "train-1394", "text": "I need to get some Euros for my holiday. Am I able to exchange some of my money?", "intent": "exchange_via_app"}
+{"id": "train-4725", "text": "How do I dispute a direct debit transaction?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-7096", "text": "Why can't I use my beneficiary?", "intent": "beneficiary_not_allowed"}
+{"id": "train-3121", "text": "Is my card valid everywhere?", "intent": "card_acceptance"}
+{"id": "train-157", "text": "lost card found, want to put it back in app", "intent": "card_linking"}
+{"id": "train-4684", "text": "If I found an error in my account for a transaction I didn't make, how long to I have to dispute it?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-2995", "text": "Do you accept US credit cards?", "intent": "supported_cards_and_currencies"}
+{"id": "train-5018", "text": "Why is the ATM not allowing me to get cash?", "intent": "declined_cash_withdrawal"}
+{"id": "train-3008", "text": "Where are the virtual cards?", "intent": "getting_virtual_card"}
+{"id": "train-2462", "text": "I withdrew $100 but only received $20", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-6774", "text": "I was checking my statement and I think one of my card payments has reverted", "intent": "reverted_card_payment?"}
+{"id": "train-1910", "text": "Is there a cost to receive money?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-1702", "text": "What do I do if I forgot my PIN?", "intent": "pin_blocked"}
+{"id": "train-8628", "text": "Money that I have transferred hasn't arrived yet", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-8939", "text": "A cash withdrawal that I didn't authorize is shown on my account - can you please cancel my card as soon as possible?", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-6619", "text": "There is an urgent thing that I need to transfer from China. Approximately how long will it take?", "intent": "transfer_timing"}
+{"id": "train-6994", "text": "Can I change my card PIN?", "intent": "change_pin"}
+{"id": "train-1511", "text": "My card is stolen.  Help!", "intent": "lost_or_stolen_card"}
+{"id": "train-8603", "text": "Why has my top-up not worked?", "intent": "top_up_failed"}
+{"id": "train-5570", "text": "I tried to buy something online yesterday but it kept saying declined. Tried another time today but same thing happened. What's Broken?", "intent": "declined_transfer"}
+{"id": "train-4267", "text": "I don't understanfd how to top up", "intent": "topping_up_by_card"}
+{"id": "train-9040", "text": "Does it cost anything to do currency exchanges?", "intent": "exchange_charge"}
+{"id": "train-9820", "text": "Let me know what the steps for the identity checks are", "intent": "verify_my_identity"}
+{"id": "train-4837", "text": "I do not understand why my pass-code is not working.", "intent": "passcode_forgotten"}
+{"id": "train-9997", "text": "I just moved to the US how do I get a card?", "intent": "country_support"}
+{"id": "train-4214", "text": "Is it possible to get both Mastercard and Visa card from you?", "intent": "visa_or_mastercard"}
+{"id": "train-3604", "text": "I don't think I made this transaction on my statement", "intent": "card_payment_not_recognised"}
+{"id": "train-3588", "text": "Have a payment that I haven't done.", "intent": "card_payment_not_recognised"}
+{"id": "train-3527", "text": "I am seeing in the App a payment that its not mine", "intent": "card_payment_not_recognised"}
+{"id": "train-3455", "text": "My cheque is slow to cash", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-5709", "text": "I requested a refund from a merchant several days ago, but don't see anything showing up in my account yet.  Can you check on your end to see if the money has reached you guys?", "intent": "Refund_not_showing_up"}
+{"id": "train-7259", "text": "I used this account a lot during the last month to manage my payments for my new place abroad. Seems that suddenly fees have increased? Shouldn't you instead reward your frequent customers instead of putting an additional fee suddenly?!", "intent": "transfer_fee_charged"}
+{"id": "train-7424", "text": "My salary is in GBP. Do I need to configure this somewhere?", "intent": "receiving_money"}
+{"id": "train-5197", "text": "I made a purchase earlier today but it is still listed as pending- when will it go through?", "intent": "pending_card_payment"}
+{"id": "train-7497", "text": "What went wrong when I tried to do my transfer?", "intent": "failed_transfer"}
+{"id": "train-3698", "text": "I need to add my new address now that I've moved.", "intent": "edit_personal_details"}
+{"id": "train-1703", "text": "What is the process for unlocking the pin?", "intent": "pin_blocked"}
+{"id": "train-4836", "text": "I seem to of forgotten my passcode.", "intent": "passcode_forgotten"}
+{"id": "train-9880", "text": "Can I get a card in the EU?", "intent": "country_support"}
+{"id": "train-9842", "text": "im worried about fraud how do you protect my account", "intent": "verify_my_identity"}
+{"id": "train-9195", "text": "I tried activation my card and it didn't employment", "intent": "activate_my_card"}
+{"id": "train-3896", "text": "I am not able to verify my id. Why?", "intent": "unable_to_verify_identity"}
+{"id": "train-1836", "text": "Will I be charged for topping up by transfer?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-7240", "text": "Why would I be charged an extra fee while doing a transfer?", "intent": "transfer_fee_charged"}
+{"id": "train-8984", "text": "Will there be a charge for exchanging foreign currency?", "intent": "exchange_charge"}
+{"id": "train-7555", "text": "I tried and tried, but I could not complete my transfer. Tell me what is wrong.", "intent": "failed_transfer"}
+{"id": "train-4928", "text": "Why was my request for cash declined?", "intent": "declined_cash_withdrawal"}
+{"id": "train-2586", "text": "Let me know when you charge extra for payments please. I just checked the app earlier when I saw that there was an additional fee on one of the payments that I wasn't warned about before.", "intent": "card_payment_fee_charged"}
+{"id": "train-6815", "text": "My card payment's cancelled", "intent": "reverted_card_payment?"}
+{"id": "train-7768", "text": "Why is it necessary to verify the top up?", "intent": "verify_top_up"}
+{"id": "train-8849", "text": "Please help me figure out the reason for the odd withdrawal amount from my account?", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-498", "text": "My card payment has the wrong exchange rate", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-5444", "text": "Give me a refund", "intent": "request_refund"}
+{"id": "train-7933", "text": "Help me please, I need to top up cash.", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-4356", "text": "Is there a limit to the number of disposable cards I can have?", "intent": "disposable_card_limits"}
+{"id": "train-4108", "text": "I want a mastercard", "intent": "visa_or_mastercard"}
+{"id": "train-3769", "text": "I have a new email.", "intent": "edit_personal_details"}
+{"id": "train-4623", "text": "I need to know where I can withdraw money.", "intent": "atm_support"}
+{"id": "train-8737", "text": "I made a transfer a couple hours ago but my balance has not been updated. Why is this? Shouldnt this be instant?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-8362", "text": "Can I get money in my home currency at some ATM? I'm on holiday and am a bit concerned because I don't have any cash with me, it is possible to withdraw here already without any additional cost?", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-8051", "text": "Do I have to pay for a physical card?", "intent": "order_physical_card"}
+{"id": "train-7189", "text": "I did a transfer.  What is the extra fee?", "intent": "transfer_fee_charged"}
+{"id": "train-2421", "text": "Why didn't I receive all the cash I requested?", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-8379", "text": "Can you tell me about these disposable virtual cards?", "intent": "get_disposable_virtual_card"}
+{"id": "train-2097", "text": "How do I cancel a transaction?", "intent": "cancel_transfer"}
+{"id": "train-5402", "text": "I have an incorrect charge and would like a refund.", "intent": "request_refund"}
+{"id": "train-9886", "text": "What countries are you located in?", "intent": "country_support"}
+{"id": "train-454", "text": "Why did you charge me more for my purchase? It was a foreign currency and you didn't offer market rate", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-7296", "text": "I have a fee listed for a transfer.", "intent": "transfer_fee_charged"}
+{"id": "train-1493", "text": "My card is lost!  Please help me!", "intent": "lost_or_stolen_card"}
+{"id": "train-5209", "text": "I bought some things in the morning but the payment shows as pending", "intent": "pending_card_payment"}
+{"id": "train-2190", "text": "I paid my rent into the wrong account, could you please pay it into the right account, it needs to be done by tomorrow.", "intent": "cancel_transfer"}
+{"id": "train-6911", "text": "What cash machines will let me change my PIN?", "intent": "change_pin"}
+{"id": "train-5300", "text": "I left my phone at the hotel I was staying at so I can't use the app!", "intent": "lost_or_stolen_phone"}
+{"id": "train-163", "text": "Can you show me where to link the new card?", "intent": "card_linking"}
+{"id": "train-3164", "text": "I believe my top up was reverted.", "intent": "top_up_reverted"}
+{"id": "train-742", "text": "What does it mean if my cash withdrawal does not show up properly?", "intent": "pending_cash_withdrawal"}
+{"id": "train-7020", "text": "I tried to transfer funds to a beneficiary and was denied. Can you tell me why?", "intent": "beneficiary_not_allowed"}
+{"id": "train-4457", "text": "How many disposable  cards are available per account?", "intent": "disposable_card_limits"}
+{"id": "train-4938", "text": "The ATM keeps declining my Transaction . I tried two different ATMs already Would you please check if everything is okay with my account?", "intent": "declined_cash_withdrawal"}
+{"id": "train-136", "text": "Where is the tracking number for the card?", "intent": "card_arrival"}
+{"id": "train-7348", "text": "Can I directly deposit my salary to this account?", "intent": "receiving_money"}
+{"id": "train-3874", "text": "Why do you need to check my identity?", "intent": "why_verify_identity"}
+{"id": "train-6820", "text": "Hello, I was contacted by a seller who let me know my money didn't come through on their side. It most certainly came out of my account so I need this looked at immediately because now it has been returned to me!", "intent": "reverted_card_payment?"}
+{"id": "train-7160", "text": "Why would my beneficiary not be allowed?", "intent": "beneficiary_not_allowed"}
+{"id": "train-4149", "text": "Can both Visa and Mastercard be chosen?", "intent": "visa_or_mastercard"}
+{"id": "train-4950", "text": "Why are my withdrawals suddenly being declined?", "intent": "declined_cash_withdrawal"}
+{"id": "train-73", "text": "My card was supposed to arrive, but hasn't?", "intent": "card_arrival"}
+{"id": "train-6550", "text": "Is there a way to see my money's source?", "intent": "verify_source_of_funds"}
+{"id": "train-7105", "text": "I have made several unsuccessful attempts to make a transfer.  I'm getting frustrated at getting error messages and it not going through.", "intent": "beneficiary_not_allowed"}
+{"id": "train-3447", "text": "I deposited a check a few days ago and it's still not gone in! Please help me with this", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-219", "text": "I found my card in my jacket this morning, so can I reactivate it?", "intent": "card_linking"}
+{"id": "train-9606", "text": "If my card expires next month, will I need to order a new one?", "intent": "card_about_to_expire"}
+{"id": "train-3332", "text": "What happens if I deposit a cheque accidentally?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-8027", "text": "how can i add money to my account if you don't accept cash", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-2197", "text": "Please can you block the transaction I just sent from my account? It was a payment but I accidently typed in the wrong details and think it might have gone to the wrong place.", "intent": "cancel_transfer"}
+{"id": "train-8075", "text": "I want to request a physical card", "intent": "order_physical_card"}
+{"id": "train-7664", "text": "I want to transfer money from another account into this one.", "intent": "transfer_into_account"}
+{"id": "train-3348", "text": "the balance has not changed, but I have deposited some money", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-1570", "text": "What about my children?", "intent": "age_limit"}
+{"id": "train-6985", "text": "How can I change my PIN?  Help.", "intent": "change_pin"}
+{"id": "train-9462", "text": "Have you started charging for cash withdrawals? I always thought it was free until I noticed this fee. How much is the fee?", "intent": "cash_withdrawal_charge"}
+{"id": "train-6249", "text": "What do I do if I can't get my card out of the ATM?", "intent": "card_swallowed"}
+{"id": "train-4322", "text": "Can somebody else top up my account?", "intent": "topping_up_by_card"}
+{"id": "train-8532", "text": "The app has rejected my top up.", "intent": "top_up_failed"}
+{"id": "train-9956", "text": "Please tell me how to get a card if I reside in the US.", "intent": "country_support"}
+{"id": "train-20", "text": "On the card that is coming, what's the tracking info?", "intent": "card_arrival"}
+{"id": "train-6181", "text": "I am asking to end my account.", "intent": "terminate_account"}
+{"id": "train-8769", "text": "How long do bank transfers usually take?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-9465", "text": "I believe i was charged for making a withdrawal after i went grocery shopping. Are you guys charging for this now?", "intent": "cash_withdrawal_charge"}
+{"id": "train-5956", "text": "What is going on with it saying my card payment was declined?", "intent": "declined_card_payment"}
+{"id": "train-2948", "text": "I want to top up by using a credit card, which ones do you support?", "intent": "supported_cards_and_currencies"}
+{"id": "train-2238", "text": "What's the limit to how much I can top up?", "intent": "top_up_limits"}
+{"id": "train-8109", "text": "Can I receive my card anywhere?", "intent": "order_physical_card"}
+{"id": "train-6442", "text": "Why was I charged twice for the same thing?", "intent": "transaction_charged_twice"}
+{"id": "train-818", "text": "I'm concerned because my cash withdrawal is pending.", "intent": "pending_cash_withdrawal"}
+{"id": "train-1236", "text": "Do I have to manually top-up my account each time or will it do it on its own?", "intent": "automatic_top_up"}
+{"id": "train-8503", "text": "Why has my top up failed?", "intent": "top_up_failed"}
+{"id": "train-9681", "text": "Can you show me how to top up with Google play?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-8531", "text": "Why is my card being declined when I try to do a top-up? How can this be immediately resolved?", "intent": "top_up_failed"}
+{"id": "train-1736", "text": "How come I got blocked for entering wrong pins?", "intent": "pin_blocked"}
+{"id": "train-419", "text": "I just saw the exchange rate you use, but it's so bad that I can't believe that it's the official interbank exchange rate! Is this truly the official interbank exchange rate?", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-7635", "text": "I have zero dollars in my account. Can I submit additional funds via bank transfer?", "intent": "transfer_into_account"}
+{"id": "train-6380", "text": "there were two of the same charge to my account", "intent": "transaction_charged_twice"}
+{"id": "train-2833", "text": "Why doesn't the person I sent money to see that transfer yet?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-874", "text": "My card was declined and I did not receive money from the ATM earlier, yet it show on my account that it is pending.", "intent": "pending_cash_withdrawal"}
+{"id": "train-7010", "text": "Why was I not allowed to do a transfer to a beneficiary?", "intent": "beneficiary_not_allowed"}
+{"id": "train-446", "text": "I purchased something abroad, and the exchange rate that was applied was wrong.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-9388", "text": "Why are you charging for cash withdrawals? I went to withdraw some money earlier today after getting my groceries, and it appears there is a fee that wasn't there before", "intent": "cash_withdrawal_charge"}
+{"id": "train-8953", "text": "Does it cost extra to exchange foreign currencies?", "intent": "exchange_charge"}
+{"id": "train-362", "text": "I'd like to know what the foreign exchange rate will be.", "intent": "exchange_rate"}
+{"id": "train-6823", "text": "There's a problem - I bought something about a week or two ago but just today the payment somehow came back into my account! I already received the item though, what's going on here?", "intent": "reverted_card_payment?"}
+{"id": "train-5924", "text": "Could you explain why my card payment did not work?", "intent": "declined_card_payment"}
+{"id": "train-8972", "text": "would I need to pay extra for exchanging currencies?", "intent": "exchange_charge"}
+{"id": "train-1707", "text": "I entered in the wrong PIN.  Please help me unlock my account.", "intent": "pin_blocked"}
+{"id": "train-3955", "text": "I can get my identification verified.", "intent": "unable_to_verify_identity"}
+{"id": "train-3981", "text": "The app isn't letting me log in, but my info is correct.", "intent": "unable_to_verify_identity"}
+{"id": "train-1031", "text": "Can I choose the day it's delivered?", "intent": "card_delivery_estimate"}
+{"id": "train-9348", "text": "why has a cash withdrawal charged me?", "intent": "cash_withdrawal_charge"}
+{"id": "train-546", "text": "The exchange rate is incorrect on an item I recently purchased in a foreign country.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-2994", "text": "Top up my card please, which y'all support?", "intent": "supported_cards_and_currencies"}
+{"id": "train-4720", "text": "What can I do about a direct debit transaction on my card that I didn't make?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-6812", "text": "Why did my payment not go through why did it cancel?", "intent": "reverted_card_payment?"}
+{"id": "train-8638", "text": "How can I fix my bank transfer to show up on my bank account?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-5874", "text": "My card didn't go through.  It doesn't make sense.  You told me that everything was ok.", "intent": "declined_card_payment"}
+{"id": "train-98", "text": "I would like to track a card sent to me, how do I do that?", "intent": "card_arrival"}
+{"id": "train-5540", "text": "I no longer want this can i cancel my purchase?", "intent": "request_refund"}
+{"id": "train-2292", "text": "Is there a topping up limit?", "intent": "top_up_limits"}
+{"id": "train-5304", "text": "My cards were stolen", "intent": "lost_or_stolen_phone"}
+{"id": "train-7619", "text": "Can I transfer money to my card via bank-transfer?", "intent": "transfer_into_account"}
+{"id": "train-1327", "text": "Why won't the machine accept my card anymore?", "intent": "card_not_working"}
+{"id": "train-4166", "text": "I won't be pleased unless I get a Mastercard.", "intent": "visa_or_mastercard"}
+{"id": "train-1458", "text": "How can I trade currencies with this app?", "intent": "exchange_via_app"}
+{"id": "train-3725", "text": "I've just moved and I need to change my details", "intent": "edit_personal_details"}
+{"id": "train-5796", "text": "When will I be able to see the refund", "intent": "Refund_not_showing_up"}
+{"id": "train-7885", "text": "If I want to be able to give my daughter a card for my account, would I be allowed to get one for her?", "intent": "getting_spare_card"}
+{"id": "train-8191", "text": "What is the reason I got rejected for using my disposable virtual card to pay a subscription to the gym?", "intent": "virtual_card_not_working"}
+{"id": "train-4824", "text": "I am unaware of what my password is.", "intent": "passcode_forgotten"}
+{"id": "train-8910", "text": "Why is there a cash withdrawal I didn't make?", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-4384", "text": "Whats the maximum number of disposable cards that I can get?", "intent": "disposable_card_limits"}
+{"id": "train-1722", "text": "\nHow do I unblock my PIN?", "intent": "pin_blocked"}
+{"id": "train-241", "text": "What if I want to add a card I already have to the app?", "intent": "card_linking"}
+{"id": "train-7022", "text": "I got a message that I cannot name X as a beneficiary.", "intent": "beneficiary_not_allowed"}
+{"id": "train-4332", "text": "I topped up my account but the money isn't there now.", "intent": "topping_up_by_card"}
+{"id": "train-9107", "text": "What fees to you have for top ups?", "intent": "top_up_by_card_charge"}
+{"id": "train-6193", "text": "I need to terminate my account.", "intent": "terminate_account"}
+{"id": "train-2935", "text": "I want to add money to my card, what payments do you accept?", "intent": "supported_cards_and_currencies"}
+{"id": "train-3189", "text": "Why didn't my top up work?", "intent": "top_up_reverted"}
+{"id": "train-9472", "text": "When did you start charging to make a withdrawal? How much is it now? I always thought it was free.", "intent": "cash_withdrawal_charge"}
+{"id": "train-5862", "text": "I use this card all the time so why did it get declined at the store today?", "intent": "declined_card_payment"}
+{"id": "train-9938", "text": "What countries are you issuing cards for?", "intent": "country_support"}
+{"id": "train-6165", "text": "I am not satisfied with your company and wish to delete all accounts immediately.", "intent": "terminate_account"}
+{"id": "train-7205", "text": "Why is there a fee for my transfer?", "intent": "transfer_fee_charged"}
+{"id": "train-8918", "text": "Someone has access to my card info.  I still have the card, but someone just withdrew cash.  How do I get this corrected/stopped?!", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-2540", "text": "I got charged a service fee on my account. Can it be waived since I didn't know about it before?", "intent": "card_payment_fee_charged"}
+{"id": "train-5019", "text": "Why can I not take out cash?", "intent": "declined_cash_withdrawal"}
+{"id": "train-9977", "text": "What countries can I use the card in?", "intent": "country_support"}
+{"id": "train-610", "text": "Why do I see an extra \u20ac1 charge on my statement?", "intent": "extra_charge_on_statement"}
+{"id": "train-1084", "text": "I placed my order a week ago. Is it ok that my card isn't here yet?", "intent": "card_delivery_estimate"}
+{"id": "train-3423", "text": "I put my check in the bank, but I haven't gotten my cash yet?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-1239", "text": "Is there a limit to auto top?", "intent": "automatic_top_up"}
+{"id": "train-182", "text": "Can you please reactivate my card?", "intent": "card_linking"}
+{"id": "train-7458", "text": "Why did my transfer fail?  What can I do?", "intent": "failed_transfer"}
+{"id": "train-4385", "text": "What are some of the restrictions that the disposable cards have?", "intent": "disposable_card_limits"}
+{"id": "train-4568", "text": "What ATM machines allow this card?", "intent": "atm_support"}
+{"id": "train-8478", "text": "Hi, My card is getting declined continuously when i am trying to top-up. Request you to look into this issue or tell me any other alternatives.", "intent": "top_up_failed"}
+{"id": "train-2585", "text": "I want to see what this fee is on my card payment.", "intent": "card_payment_fee_charged"}
+{"id": "train-2828", "text": "Why is the transaction to my friend still pending?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-6098", "text": "I have a transfer waiting.", "intent": "pending_transfer"}
+{"id": "train-4852", "text": "My passcode was denied.", "intent": "passcode_forgotten"}
+{"id": "train-2889", "text": "Will my other US credit card be accepted?", "intent": "supported_cards_and_currencies"}
+{"id": "train-5092", "text": "What does it mean when a payment is pending?", "intent": "pending_card_payment"}
+{"id": "train-6157", "text": "I would like to close my account, as I'm not happy.", "intent": "terminate_account"}
+{"id": "train-7457", "text": "Can you explain why my transfer was unsuccessful?", "intent": "failed_transfer"}
+{"id": "train-6308", "text": "How can I fix this?  There is a double charge on my account.", "intent": "transaction_charged_twice"}
+{"id": "train-694", "text": "I'm pretty frustrated about a pound charge that keeps  showing up in my account statement. It's listed in the app as \"pending\", it never changes, and now I'm thinking someone's hacked my account!", "intent": "extra_charge_on_statement"}
+{"id": "train-2412", "text": "The correct amount of cash was not received.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-1818", "text": "Will there be a charge for topping up by account with a SEPA transfer?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-6450", "text": "A transaction posted twice to my account.", "intent": "transaction_charged_twice"}
+{"id": "train-2121", "text": "Please help me cancel a transaction.", "intent": "cancel_transfer"}
+{"id": "train-4951", "text": "Can you tell me why I was declined from getting cash?", "intent": "declined_cash_withdrawal"}
+{"id": "train-641", "text": "I was charged an extra pound for no reason. Why is that?", "intent": "extra_charge_on_statement"}
+{"id": "train-6663", "text": "If I need to transfer something quick from China, how long does that take?", "intent": "transfer_timing"}
+{"id": "train-3324", "text": "I can't figure out why I haven't gotten my cash, when I already put the check in the bank.", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-2572", "text": "Why am I getting a fee on a card payment?", "intent": "card_payment_fee_charged"}
+{"id": "train-8101", "text": "What do I need to do to get a card?", "intent": "order_physical_card"}
+{"id": "train-1368", "text": "How can I exchange AUD for GBP?", "intent": "exchange_via_app"}
+{"id": "train-4803", "text": "The app shows Direct Debit payments that I didn't make", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-2080", "text": "I made a mistake this morning when I did a transfer. How do I reverse it?", "intent": "cancel_transfer"}
+{"id": "train-6781", "text": "I bought something and received it, but the payment went back to my account. Is the seller okay?", "intent": "reverted_card_payment?"}
+{"id": "train-9555", "text": "When will I get a new card when I order it, and how much will it cost.", "intent": "card_about_to_expire"}
+{"id": "train-3966", "text": "Why is my identity not verified?", "intent": "unable_to_verify_identity"}
+{"id": "train-5415", "text": "I'd like to discuss an order I placed quite a long time ago. I have yet to receive it and am growing upset.  I want a refund as I now refuse to pay for the product.", "intent": "request_refund"}
+{"id": "train-7082", "text": "This is frustrating, I'm at work and my transfers are not going through. I keep getting an error message, I do not have time for this.", "intent": "beneficiary_not_allowed"}
+{"id": "train-9576", "text": "Tell me how to replace my expired card.", "intent": "card_about_to_expire"}
+{"id": "train-5269", "text": "What do I do if my phone was stolen?", "intent": "lost_or_stolen_phone"}
+{"id": "train-5035", "text": "Why do I get declined when I try to withdraw cash?", "intent": "declined_cash_withdrawal"}
+{"id": "train-2904", "text": "Can I use American Express?", "intent": "supported_cards_and_currencies"}
+{"id": "train-2633", "text": "Where can I check to see if there will be a fee added to my payment? Are there specific instances that will result in a fee added?", "intent": "card_payment_fee_charged"}
+{"id": "train-9594", "text": "If I order a new card, how much will it be and how long will it take me to get it?", "intent": "card_about_to_expire"}
+{"id": "train-5845", "text": "I am very upset that i went to use my new card today and it kept getting declined. Why is this happening and what do I do to not have it declined?", "intent": "declined_card_payment"}
+{"id": "train-9245", "text": "How can I activate the new card i got?", "intent": "activate_my_card"}
+{"id": "train-4145", "text": "Do you give out Visa or Mastercards?", "intent": "visa_or_mastercard"}
+{"id": "train-8698", "text": "The transfer on my account is not showing up.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-4738", "text": "I didn't set up a direct debit payment on my account.", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-9700", "text": "Is topping up with Apple Pay possible?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-6089", "text": "I did a transfer but it is still pending.", "intent": "pending_transfer"}
+{"id": "train-1208", "text": "Where can I find the auto-top option?", "intent": "automatic_top_up"}
+{"id": "train-8215", "text": "I think when I withdrew money when out of country the exchange rate was wrong.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-90", "text": "Is there a way to track the new card you sent me?", "intent": "card_arrival"}
+{"id": "train-9670", "text": "Can I use top-up with Apple pay?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-9502", "text": "Why did you charge a fee when I withdrew from an ATM?", "intent": "cash_withdrawal_charge"}
+{"id": "train-4930", "text": "Why was my withdrawal declined", "intent": "declined_cash_withdrawal"}
+{"id": "train-8368", "text": "You applied the wrong exchange rate while I was traveling outside the country.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-1224", "text": "how can i get it to add money automatically while travelling", "intent": "automatic_top_up"}
+{"id": "train-2377", "text": "Why did I only get $20 now the full amount I wanted?", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-2271", "text": "What is the highest amount I can top-up?", "intent": "top_up_limits"}
+{"id": "train-2702", "text": "I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number definitely is the right one, I've checked that already.", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-7694", "text": "I am having trouble finding the top-up card verification code.", "intent": "verify_top_up"}
+{"id": "train-964", "text": "In the exchange and holding, what fiat is allowed?", "intent": "fiat_currency_support"}
+{"id": "train-5692", "text": "Why is my refund not visible on my statement?", "intent": "Refund_not_showing_up"}
+{"id": "train-7760", "text": "What's the deal with verifying the top-up?", "intent": "verify_top_up"}
+{"id": "train-3468", "text": "I haven't received the money from the check I deposited.", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-8511", "text": "The app rejected my top up", "intent": "top_up_failed"}
+{"id": "train-7948", "text": "Can I mail in a check to top up?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-6610", "text": "How long will an urgent transfer from China take?", "intent": "transfer_timing"}
+{"id": "train-8076", "text": "Is there a charge for a physical card?", "intent": "order_physical_card"}
+{"id": "train-1627", "text": "How old do kids have to be to open an account?", "intent": "age_limit"}
+{"id": "train-7562", "text": "When I attempted to make a transfer, it failed.", "intent": "failed_transfer"}
+{"id": "train-5080", "text": "I can't get the ATM to give me any cash", "intent": "declined_cash_withdrawal"}
+{"id": "train-7930", "text": "Is there any way I can get more physical cards to use with my account?", "intent": "getting_spare_card"}
+{"id": "train-7125", "text": "Why can't you allow my beneficiary?", "intent": "beneficiary_not_allowed"}
+{"id": "train-3673", "text": "How can I change my name in my profile?", "intent": "edit_personal_details"}
+{"id": "train-4415", "text": "I must make several disposable cards every day.", "intent": "disposable_card_limits"}
+{"id": "train-1886", "text": "I want to top up my account by a bank transfer, but will I be charged?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-268", "text": "How do I link the new card that I just got from you guys?", "intent": "card_linking"}
+{"id": "train-4109", "text": "I prefer mastercard.", "intent": "visa_or_mastercard"}
+{"id": "train-8720", "text": "I do not see the money I transferred into this account", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-4031", "text": "What can you tell me about the card PIN?", "intent": "get_physical_card"}
+{"id": "train-4063", "text": "still need to get card pin", "intent": "get_physical_card"}
+{"id": "train-5430", "text": "I made a purchase and would like to get a refund for what I bought can you have the money put back in my account?", "intent": "request_refund"}
+{"id": "train-2737", "text": "I need to check status as my friend hasn't got money I sent.", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-9301", "text": "With my new card, how may I activate it?", "intent": "activate_my_card"}
+{"id": "train-134", "text": "It's been two weeks and I haven't gotten my card, what do I do?", "intent": "card_arrival"}
+{"id": "train-9490", "text": "Hello, I have noticed a problem on my recent withdrawal at the banks atm machine.  I made a transaction and upon receiving my funds from the machine, a fee was assessed to my withdrawal.  Are these types of transactions free of charge?", "intent": "cash_withdrawal_charge"}
+{"id": "train-726", "text": "Why is it showing that my account has been charged a dollar that is showing as pending?", "intent": "extra_charge_on_statement"}
+{"id": "train-8728", "text": "How long does an international transfer take? I made the transfer from France 2 days ago, but it is not showing up in my bank yet.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-9320", "text": "The activation process did not work, please help?", "intent": "activate_my_card"}
+{"id": "train-3479", "text": "I made a cash deposit to my account but it is not there", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-899", "text": "How many different currencies can I have my money in?", "intent": "fiat_currency_support"}
+{"id": "train-6741", "text": "My card payment has been cancelled", "intent": "reverted_card_payment?"}
+{"id": "train-8946", "text": "If I exchange currencies on a frequent basis can I receive a discount?", "intent": "exchange_charge"}
+{"id": "train-4632", "text": "Hi, i found a large amount payment in my old statements which i am sure was not made by me. I am aware that the time has passed but is there a way to raise a dispute for this payment now?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-793", "text": "I tried to get some money but the machine was not working .The transaction still seems in progress! Can you please check what's going on.I don't want to be charged for money that I did not received.", "intent": "pending_cash_withdrawal"}
+{"id": "train-8761", "text": "Are bank transfers immediate?", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-5794", "text": "My statement does not reflect that a refund has been issued", "intent": "Refund_not_showing_up"}
+{"id": "train-2254", "text": "Is there a limit for the amount I can top up?", "intent": "top_up_limits"}
+{"id": "train-406", "text": "I think the currency exchange that's been applied is wrong.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-1267", "text": "Why can't I use my card?", "intent": "card_not_working"}
+{"id": "train-8892", "text": "I am seeing in the App a some cash withdrawal that I did not do", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-4526", "text": "Someone besides me might be using my card.", "intent": "compromised_card"}
+{"id": "train-2992", "text": "What kind of cards an currency do you support?", "intent": "supported_cards_and_currencies"}
+{"id": "train-1572", "text": "Is there an age limit to open an account", "intent": "age_limit"}
+{"id": "train-2476", "text": "My cash withdrawal was not entirely complete", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-4984", "text": "I tried using my ATM card at your Notting Hill location today.  It did not work.  Am I doing something wrong?", "intent": "declined_cash_withdrawal"}
+{"id": "train-4742", "text": "I just went through a old statement and noticed that a very large payment went through and i did not make it. It was from a few months ago, can I still dispute the payment?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-4354", "text": "What are the disposable cards restrictions?", "intent": "disposable_card_limits"}
+{"id": "train-1300", "text": "I can't seem to use my card. Can you help?", "intent": "card_not_working"}
+{"id": "train-2314", "text": "I need someone to assist me with explaining how much I can top-up.", "intent": "top_up_limits"}
+{"id": "train-9262", "text": "Explain the activation method for this card", "intent": "activate_my_card"}
+{"id": "train-4605", "text": "Where are the ATMs that I can use Mastercard?", "intent": "atm_support"}
+{"id": "train-2747", "text": "I transferred some cash and it has not arrived yet.", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-4696", "text": "I see a direct debit that isn't mine? How can I get my money back?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-6096", "text": "My money transfer has not happened yet", "intent": "pending_transfer"}
+{"id": "train-784", "text": "I'm expecting to see a cash withdrawal but I'm still waiting.", "intent": "pending_cash_withdrawal"}
+{"id": "train-9912", "text": "Is it possible for a person who lives in the US to get a card?", "intent": "country_support"}
+{"id": "train-7529", "text": "Why are my transfers not going through.  I have tried over 4 times to get it to work.  This is just a simple transfer.  Is something else causing this in the system?  Is it broken?", "intent": "failed_transfer"}
+{"id": "train-502", "text": "Please check the exchange rate for my payment last Saturday. I believe I have been overcharged.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-460", "text": "Your exchange rate was off.  I was charged extra on my payment that I made last Saturday.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-9605", "text": "I have a card that expires in the coming month, do I have to specifically ask for the updated card?", "intent": "card_about_to_expire"}
+{"id": "train-1083", "text": "What is the delivery time for US?", "intent": "card_delivery_estimate"}
+{"id": "train-8940", "text": "Cash I did not get showed up in my account", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-8602", "text": "I added funds to my account but the app didn't process it.", "intent": "top_up_failed"}
+{"id": "train-1226", "text": "Can I setup top ups in advance?", "intent": "automatic_top_up"}
+{"id": "train-9122", "text": "Will I be charged any fees if I want to add money with an international card?", "intent": "top_up_by_card_charge"}
+{"id": "train-6229", "text": "I'd like my account to be deleted. I'm not satisfied with the service you provide.", "intent": "terminate_account"}
+{"id": "train-3456", "text": "I attempted to deposit a cheque yesterday but the balance isn't showing today. Is it still pending?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-5333", "text": "Can I still access the app even though my phone was stolen?", "intent": "lost_or_stolen_phone"}
+{"id": "train-9994", "text": "Do you work in Greece?", "intent": "country_support"}
+{"id": "train-4759", "text": "I didn't make the direct debit payment on my account.", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-9290", "text": "Card activation steps", "intent": "activate_my_card"}
+{"id": "train-4341", "text": "Can I have more disposable cards?", "intent": "disposable_card_limits"}
+{"id": "train-9092", "text": "Are there any charges for European bank card for top up?", "intent": "top_up_by_card_charge"}
+{"id": "train-7926", "text": "Can I have a spare card for this account please?", "intent": "getting_spare_card"}
+{"id": "train-8410", "text": "In what way can I use the disposable cards?", "intent": "get_disposable_virtual_card"}
+{"id": "train-5758", "text": "My refund is still pending", "intent": "Refund_not_showing_up"}
+{"id": "train-7493", "text": "Hi, I have been transferring money to my friends since morning, but all my transactions were getting failed. Can you please look into this issue.", "intent": "failed_transfer"}
+{"id": "train-4569", "text": "Where can I do a cash withdrawal?", "intent": "atm_support"}
+{"id": "train-1336", "text": "I seem to be unable to make any transactions.", "intent": "card_not_working"}
+{"id": "train-6114", "text": "there is a transfer pending.", "intent": "pending_transfer"}
+{"id": "train-4900", "text": "Instruct me how to reset the passcode.", "intent": "passcode_forgotten"}
+{"id": "train-4367", "text": "I need to make several disposable cards per day.", "intent": "disposable_card_limits"}
+{"id": "train-9393", "text": "I thought it was free to make a withdrawal. So how much does it cost now?", "intent": "cash_withdrawal_charge"}
+{"id": "train-3275", "text": "What happened to the money that I deposited?", "intent": "top_up_reverted"}
+{"id": "train-5822", "text": "Can you tell me if a credit/refund is coming from a seller? I asked for refund directly from them and am still waiting. It's been a week now and i still havn't seen my refund yet.", "intent": "Refund_not_showing_up"}
+{"id": "train-7300", "text": "Why do I have an unexpected fee on my bill?", "intent": "transfer_fee_charged"}
+{"id": "train-1806", "text": "My contactless is non-functional.", "intent": "contactless_not_working"}
+{"id": "train-5202", "text": "I was wondering how long does it take for a payment to go thru? It seems my last payment is stuck and hasn't moved.", "intent": "pending_card_payment"}
+{"id": "train-2264", "text": "Can I top-up any amount I wish on any given day?", "intent": "top_up_limits"}
+{"id": "train-3222", "text": "I think my top up was reversed.", "intent": "top_up_reverted"}
+{"id": "train-6521", "text": "I would like to know where the funds are at.", "intent": "verify_source_of_funds"}
+{"id": "train-3228", "text": "Why did you revert my top-up?", "intent": "top_up_reverted"}
+{"id": "train-5085", "text": "Why wouldn't the ATM give me cash?", "intent": "declined_cash_withdrawal"}
+{"id": "train-425", "text": "Why was the exchange rate so wrong when I bought something!", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-1322", "text": "Today I used my card at a restaurant and it was declined. Why?", "intent": "card_not_working"}
+{"id": "train-4527", "text": "Someone hacked into my cards account.", "intent": "compromised_card"}
+{"id": "train-9836", "text": "Explain how to verify my identity?", "intent": "verify_my_identity"}
+{"id": "train-3243", "text": "Why didnt my top up go through", "intent": "top_up_reverted"}
+{"id": "train-8656", "text": "I had transferred some money but the balance hasn't changed.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-301", "text": "Do you know what your exchange rates are?", "intent": "exchange_rate"}
+{"id": "train-5804", "text": "I returned an item but don't see it on my account?", "intent": "Refund_not_showing_up"}
+{"id": "train-753", "text": "Hello. I looked at my account and see that a transaction I tried to do is pending, but I did not complete that transaction. When I was at the ATM, the machine declined my card. Can you make sure that transaction does not go through because I definitely did not receive the money.", "intent": "pending_cash_withdrawal"}
+{"id": "train-3861", "text": "Why is verifaction required for my Identity?", "intent": "why_verify_identity"}
+{"id": "train-5338", "text": "My phone got stolen, how can I use the app?", "intent": "lost_or_stolen_phone"}
+{"id": "train-7401", "text": "How can I receive my salary in another currency?", "intent": "receiving_money"}
+{"id": "train-4093", "text": "How do I find my new pin?", "intent": "get_physical_card"}
+{"id": "train-5648", "text": "I got declined when attempting a transfer", "intent": "declined_transfer"}
+{"id": "train-4807", "text": "I know this very late, but I just went through my statements from the last couple months and there's one quite large-ish payment that I definitely haven't made. Is it still possible to dispute it?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-9368", "text": "Do you charge for making a withdrawal? I took some money out of my account earlier and I was charged for this.", "intent": "cash_withdrawal_charge"}
+{"id": "train-6232", "text": "Tell me how to delete my account.", "intent": "terminate_account"}
+{"id": "train-2176", "text": "I wish to cancel a transfer", "intent": "cancel_transfer"}
+{"id": "train-6299", "text": "The ATM ate my card; how do I get a new one?", "intent": "card_swallowed"}
+{"id": "train-6381", "text": "I was charged more than once in a single transaction", "intent": "transaction_charged_twice"}
+{"id": "train-9227", "text": "I need my card activated.", "intent": "activate_my_card"}
+{"id": "train-3788", "text": "Why do you require identification documents", "intent": "why_verify_identity"}
+{"id": "train-3511", "text": "I'm not sure where this charge came from.", "intent": "card_payment_not_recognised"}
+{"id": "train-1847", "text": "How much does a transfer cost?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-5076", "text": "My ATM withdrawal was cancelled", "intent": "declined_cash_withdrawal"}
+{"id": "train-685", "text": "In my statement, there was an extra \u20ac1 fee", "intent": "extra_charge_on_statement"}
+{"id": "train-6884", "text": "What are the steps to change my PIN to something else?", "intent": "change_pin"}
+{"id": "train-512", "text": "The exchange rate you're using is terrible - this can't be the official interbank exchange rate, can it?", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-6416", "text": "Looks like my card payment was duplicated after all. I went to pay at the store earlier, got declined once,second time it works. App still stays pending for one of the payments. Can you remove one of them as it's wrong and clearly was declined?", "intent": "transaction_charged_twice"}
+{"id": "train-7633", "text": "I would like to top up my account with a bank transfer, is that allowed?", "intent": "transfer_into_account"}
+{"id": "train-6636", "text": "How long is the transfer?", "intent": "transfer_timing"}
+{"id": "train-7411", "text": "Can I receive payment in another currency?", "intent": "receiving_money"}
+{"id": "train-6176", "text": "This place has been too much work so I'd just like to close out my account & be done.", "intent": "terminate_account"}
+{"id": "train-3437", "text": "I deposited money but my balance hasn't been updated yet.", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-9713", "text": "Am I able to Top Up with Apply Pay?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-5509", "text": "I bought something and now I want a refund.", "intent": "request_refund"}
+{"id": "train-5293", "text": "I think my phone was stolen. What can I do?", "intent": "lost_or_stolen_phone"}
+{"id": "train-5208", "text": "Why has my card payment not yet been applied to my account?", "intent": "pending_card_payment"}
+{"id": "train-2253", "text": "Is there a limit to how much I can top-up?", "intent": "top_up_limits"}
+{"id": "train-8911", "text": "The app says I made a cash withdrawal that I didn't make", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-9109", "text": "Do I get charged if I top up with my European bank card?", "intent": "top_up_by_card_charge"}
+{"id": "train-8866", "text": "There is a cash withdrawal on my statement that I did not make", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-8505", "text": "Why has my top-up failed?", "intent": "top_up_failed"}
+{"id": "train-3290", "text": "I tried to add a topup to my account but the money isn't there, anymore. Did I do something wrong?", "intent": "top_up_reverted"}
+{"id": "train-5217", "text": "The payment on my card shows as pending.", "intent": "pending_card_payment"}
+{"id": "train-5077", "text": "I might need a new card because it's not working at any of the ATMs. I don't think ive used all my money. Why is it doing this?", "intent": "declined_cash_withdrawal"}
+{"id": "train-3567", "text": "There is a payment made with my card that I don't recognize at all.", "intent": "card_payment_not_recognised"}
+{"id": "train-6874", "text": "I noticed my card payment was cancelled, can you tell me why?", "intent": "reverted_card_payment?"}
+{"id": "train-2967", "text": "Is American Express accepted?", "intent": "supported_cards_and_currencies"}
+{"id": "train-2416", "text": "Why did I not get all the money that I asked for? I asked for all the cash in my my account, but I only got about half. Why is that??", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-5166", "text": "I made a payment a while ago and it is still showing as \"pending\" in the account. How long will this payment take to complete?", "intent": "pending_card_payment"}
+{"id": "train-8227", "text": "The exchange rate for my withdrawal was wrong.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-339", "text": "What is your opinion on the exchange rate?", "intent": "exchange_rate"}
+{"id": "train-274", "text": "Where in the app do I link a new card?", "intent": "card_linking"}
+{"id": "train-6572", "text": "Where can I find out where my funds came from?", "intent": "verify_source_of_funds"}
+{"id": "train-8358", "text": "I am travelling and I tried to withdraw cash but didn't get what I was supposed to get.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-9434", "text": "Why am I being charge a fee when using an ATM?", "intent": "cash_withdrawal_charge"}
+{"id": "train-5856", "text": "Apparently, I went out today to use my new card and was informed my payment was decline. This is really embarrassing, what happen?", "intent": "declined_card_payment"}
+{"id": "train-7201", "text": "Why was a fee changed for my transfer?", "intent": "transfer_fee_charged"}
+{"id": "train-8070", "text": "tell me how I can order my card.", "intent": "order_physical_card"}
+{"id": "train-1148", "text": "I want to set up an auto top-up", "intent": "automatic_top_up"}
+{"id": "train-6028", "text": "How long do you expect me to wait for the transfer? It finally worked out, but has been pending for a long time and it's quite urgent.", "intent": "pending_transfer"}
+{"id": "train-8949", "text": "Do you charge a fee on currency exchange?", "intent": "exchange_charge"}
+{"id": "train-1738", "text": "My PIN isn't working.", "intent": "pin_blocked"}
+{"id": "train-7934", "text": "Do you have any options to top up with a cheque on my account?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-5494", "text": "Give me back my money, I'm not paying the sellers. It has been a long time ago that I made an order and it just isn't coming.", "intent": "request_refund"}
+{"id": "train-8137", "text": "How do I go about ordering a card?", "intent": "order_physical_card"}
+{"id": "train-8840", "text": "I AM MISSING CASH FROM MY BANK ACCOUNT ACCORDING TO MY APP", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-7367", "text": "Can I receive payments in another currency?", "intent": "receiving_money"}
+{"id": "train-8669", "text": "Tell me why my balance did not change when I tranferred cash.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-2756", "text": "How long do I have  to wait for my transaction to be completed?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-4231", "text": "Is it acceptable to use either Visa or Mastercard?", "intent": "visa_or_mastercard"}
+{"id": "train-6871", "text": "I an not sure but it looks as if a card payment I made was cancelled.", "intent": "reverted_card_payment?"}
+{"id": "train-2410", "text": "I tried to withdraw some money from an ATM this morning but wasn't able to get the amount of cash I needed. The amount in the app says what I was trying to withdraw was deducted, but I don't have any money. What do I do about this?", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-7505", "text": "What stopped my transfer, from being accepted?", "intent": "failed_transfer"}
+{"id": "train-5014", "text": "Why was I not able to take cash from the ATM?", "intent": "declined_cash_withdrawal"}
+{"id": "train-8224", "text": "I think I was charged a different exchange rate than what was posted at the time.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-5306", "text": "my phone has been stolen by someone", "intent": "lost_or_stolen_phone"}
+{"id": "train-4784", "text": "There is a direct debit charge that I don't recognize, what can I do?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-6319", "text": "I was charged for the same thing twice", "intent": "transaction_charged_twice"}
+{"id": "train-4485", "text": "Should I order a new card before I freeze my original one?", "intent": "compromised_card"}
+{"id": "train-3098", "text": "How do I know where I can use my card?", "intent": "card_acceptance"}
+{"id": "train-9292", "text": "I have a new card and I need to activate it.", "intent": "activate_my_card"}
+{"id": "train-6021", "text": "How long is the wait for a money transfer to show up?", "intent": "pending_transfer"}
+{"id": "train-4721", "text": "I need assistance addressing a direct debit that I did not do myself.", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-7193", "text": "Please explain the fee on a transfer I made.", "intent": "transfer_fee_charged"}
+{"id": "train-5670", "text": "Why do you keep declining my transfers? it's always been working really well so far but when I tried to buy something just now the card got declined, I tried couple of times already  but same thing is happening.", "intent": "declined_transfer"}
+{"id": "train-7229", "text": "I transferred 7,000 to a receiver outside the EU and they received a lesser amount than what I sent, Unfortunately, now I must send an additional transfer to the receiver so that they can receive the full amount I initially sent.  I'm not sure why they received a lesser amount than what I initially sen, but can you please look into this and let me know what happened?", "intent": "transfer_fee_charged"}
+{"id": "train-5224", "text": "I made a payment that is not yet complete.", "intent": "pending_card_payment"}
+{"id": "train-1796", "text": "Help me to set up contactless payments.", "intent": "contactless_not_working"}
+{"id": "train-4447", "text": "Are there any restrictions on the disposable cards?", "intent": "disposable_card_limits"}
+{"id": "train-1358", "text": "I need to exchange between different currencies, like GBP and USD. Can I do that with your app?", "intent": "exchange_via_app"}
+{"id": "train-3762", "text": "Editing my personal details", "intent": "edit_personal_details"}
+{"id": "train-2816", "text": "I have a friend who needs money as soon as possibly. If I were to transfer it how long will it take to get to her?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-9441", "text": "The ATM charged me an extra fee, Why?", "intent": "cash_withdrawal_charge"}
+{"id": "train-7290", "text": "Why do I see a fee when I do a transfer?", "intent": "transfer_fee_charged"}
+{"id": "train-4663", "text": "What is this direct debit in my statement?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-2842", "text": "I transferred some money to a friend of mine who urgently needs some money right now. How long will it take to get to her?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-615", "text": "My statement shows a 1\u00a3 purchase pending. I do not remember making this purchase, please let me know what this is about.", "intent": "extra_charge_on_statement"}
+{"id": "train-5005", "text": "I tried to pull cash from an ATM but it wouldn't let me.", "intent": "declined_cash_withdrawal"}
+{"id": "train-2365", "text": "I didn't receive the amount of cash I requested for the ATM.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-5941", "text": "Could you please tell me why my card payment didn't work?", "intent": "declined_card_payment"}
+{"id": "train-8001", "text": "What is the procedure for topping up with a cheque?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-3887", "text": "why and how soon do I have to have proof of identity to you?", "intent": "why_verify_identity"}
+{"id": "train-6398", "text": "There is the same transaction showing more than once.", "intent": "transaction_charged_twice"}
+{"id": "train-2060", "text": "new customer and filling gas for the first time today, not working,", "intent": "pending_top_up"}
+{"id": "train-5955", "text": "Do you know the reason why my card payment was declined?", "intent": "declined_card_payment"}
+{"id": "train-3092", "text": "Is there an alternative to a physical card?", "intent": "getting_virtual_card"}
+{"id": "train-8035", "text": "Can I top up my balance with a cheque?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-6709", "text": "If I get a transfer from Europe, how long until it is in my account?", "intent": "transfer_timing"}
+{"id": "train-4843", "text": "I need a new login code", "intent": "passcode_forgotten"}
+{"id": "train-3991", "text": "Help my prove my identity.", "intent": "unable_to_verify_identity"}
+{"id": "train-8402", "text": "What can I do with a disposable virtual card?", "intent": "get_disposable_virtual_card"}
+{"id": "train-9082", "text": "I am wanting to refill my card, is there a charge?", "intent": "top_up_by_card_charge"}
+{"id": "train-2245", "text": "what is the most money i can top up?", "intent": "top_up_limits"}
+{"id": "train-5384", "text": "I need a refund and cancel a transaction on an item I purchased and i need it as soon as possible, please!", "intent": "request_refund"}
+{"id": "train-6703", "text": "What's the transfer time from Europe?", "intent": "transfer_timing"}
+{"id": "train-3354", "text": "Where did the money I deposit go??", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-8251", "text": "Hello,  In my most recent ATM transaction, I didn't receive nearly as much cash as I thought I would - what is your exchange rate policy?", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-6180", "text": "I hate this company! Can you delete my account?", "intent": "terminate_account"}
+{"id": "train-9389", "text": "What's up with the fee for getting cash?", "intent": "cash_withdrawal_charge"}
+{"id": "train-6050", "text": "A transfer is pending.", "intent": "pending_transfer"}
+{"id": "train-337", "text": "What are your exchange rates calculated from?", "intent": "exchange_rate"}
+{"id": "train-478", "text": "I bought an item then noticed the exchange rate was wrong.", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-6566", "text": "I want to know the source of my funds.", "intent": "verify_source_of_funds"}
+{"id": "train-5232", "text": "What's the pending length for credit transactions? I've had one in my pending category now for days and it won't move to processed.", "intent": "pending_card_payment"}
+{"id": "train-8404", "text": "What are disposable virtual cards?", "intent": "get_disposable_virtual_card"}
+{"id": "train-8361", "text": "The exchange rate for foreign ATM currency is wrong.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-7925", "text": "Physical cards are what I need more of", "intent": "getting_spare_card"}
+{"id": "train-4352", "text": "Whats the maximum disposable virtual cards?", "intent": "disposable_card_limits"}
+{"id": "train-8140", "text": "Show me where to order my card.", "intent": "order_physical_card"}
+{"id": "train-2520", "text": "I had to pay a fee when buying items with my card.", "intent": "card_payment_fee_charged"}
+{"id": "train-9319", "text": "I have a new card. How do I activate it?", "intent": "activate_my_card"}
+{"id": "train-2651", "text": "What are the fees imposed when I make a transaction?", "intent": "card_payment_fee_charged"}
+{"id": "train-7966", "text": "can i top up with check?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-7589", "text": "Can you transfer money to your card by bank transfer?", "intent": "transfer_into_account"}
+{"id": "train-8488", "text": "My credit card for was not approved for a top-up transaction.  What happened?", "intent": "top_up_failed"}
+{"id": "train-8634", "text": "Im going to need to make a transfer from a UK account but I need it to go through ASAP. Is that going to be possible or will it take forever?? Im hoping it will be a couple hours and not a couple weeks.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-386", "text": "Could you tell me what your exchange rates are?", "intent": "exchange_rate"}
+{"id": "train-3687", "text": "I am looking to change my adress.", "intent": "edit_personal_details"}
+{"id": "train-5926", "text": "I don't know why my card payment did not work", "intent": "declined_card_payment"}
+{"id": "train-744", "text": "Why is my ATM withdrawal still pending?", "intent": "pending_cash_withdrawal"}
+{"id": "train-205", "text": "I have one of your cards, but I don't know how to link it.", "intent": "card_linking"}
+{"id": "train-8506", "text": "I need to top-up my card today urgently but my card keeps getting declined!! Can you please resolve this problem or let me know if you have any alternatives", "intent": "top_up_failed"}
+{"id": "train-2875", "text": "I want to use my American Express for adding money into my account.", "intent": "supported_cards_and_currencies"}
+{"id": "train-1438", "text": "How do I switch to a different currency?", "intent": "exchange_via_app"}
+{"id": "train-5934", "text": "My payment for my card is not working", "intent": "declined_card_payment"}
+{"id": "train-1475", "text": "Has there been any activity on my card today?", "intent": "lost_or_stolen_card"}
+{"id": "train-6014", "text": "Why is it taking so long for my pending transaction to post as cleared?", "intent": "pending_transfer"}
+{"id": "train-3319", "text": "I put some money in my account the other day and it's not gone in yet, can you help with this?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-6170", "text": "I would like to cancel my account.", "intent": "terminate_account"}
+{"id": "train-6782", "text": "Looks like my card payment was cancelled.", "intent": "reverted_card_payment?"}
+{"id": "train-4677", "text": "there is a debit i dont recognize", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-4468", "text": "There are strange transactions on my account.  What should I do if I think someone stole my details?", "intent": "compromised_card"}
+{"id": "train-8975", "text": "how much do I have to pay for exchange of currency?", "intent": "exchange_charge"}
+{"id": "train-3507", "text": "I have a charge for something I didn't buy.", "intent": "card_payment_not_recognised"}
+{"id": "train-5511", "text": "Are purchases returnable for full refund?", "intent": "request_refund"}
+{"id": "train-6222", "text": "I am looking to delete my account. I'm not happy with the service provided by you.", "intent": "terminate_account"}
+{"id": "train-9564", "text": "The expiration date on my card is very soon, and I need to get a new one.  What are the price and delivery options for my replacement card?", "intent": "card_about_to_expire"}
+{"id": "train-3338", "text": "My account balance doesn't reflect an update I made by cheque yesterday. Is something wrong or is the system slow?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-6941", "text": "I really need to know how to change my pin.", "intent": "change_pin"}
+{"id": "train-6947", "text": "Are there cash machines where I can change my PIN?", "intent": "change_pin"}
+{"id": "train-106", "text": "My card hasn't came in the mail yet?", "intent": "card_arrival"}
+{"id": "train-5481", "text": "Would I be able to refund an item?", "intent": "request_refund"}
+{"id": "train-9500", "text": "that fee should not be there, you charged my cash for an unnecessary thing.", "intent": "cash_withdrawal_charge"}
+{"id": "train-4167", "text": "Can I select my card scheme or do you choose it for me?", "intent": "visa_or_mastercard"}
+{"id": "train-8865", "text": "There is a cash withdrawal in my account that isn't mine.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-8424", "text": "Are there any disposable virtual cards?", "intent": "get_disposable_virtual_card"}
+{"id": "train-6484", "text": "What are the sources for the funds in my account?", "intent": "verify_source_of_funds"}
+{"id": "train-2040", "text": "It's been some time since refilled the top-up.", "intent": "pending_top_up"}
+{"id": "train-6297", "text": "How can I get my card out of the ATM?", "intent": "card_swallowed"}
+{"id": "train-9780", "text": "What are the requirements to verify my identity?", "intent": "verify_my_identity"}
+{"id": "train-5777", "text": "Can I check my recent refund in my statement?", "intent": "Refund_not_showing_up"}
+{"id": "train-4892", "text": "I want to reset my passcode, how can I do that?", "intent": "passcode_forgotten"}
+{"id": "train-646", "text": "What is this extra \u20ac1 fee about?", "intent": "extra_charge_on_statement"}
+{"id": "train-4850", "text": "I can't find my code", "intent": "passcode_forgotten"}
+{"id": "train-2440", "text": "My cash withdrawal was short.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-2759", "text": "I sent money for my rent to my landlord but she is claiming it hasn't arrived in her account  Can you trace the transfer I made to make sure it arrived so I can provide proof I sent it and that it has been deposited?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-6394", "text": "I was charged two times for the same thing.", "intent": "transaction_charged_twice"}
+{"id": "train-7729", "text": "Why are top-ups being verified?", "intent": "verify_top_up"}
+{"id": "train-9917", "text": "Which countries do you work with?", "intent": "country_support"}
+{"id": "train-5467", "text": "I want a refund, but I haven't received the item yet. Can I cancel it and get my funds back? How do I do that.", "intent": "request_refund"}
+{"id": "train-9811", "text": "Can you tell me what i need for the identity check?", "intent": "verify_my_identity"}
+{"id": "train-330", "text": "Why is your exchange rate different on different days?", "intent": "exchange_rate"}
+{"id": "train-3401", "text": "I still do not see the cash deposit in my account from last week. Why?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-906", "text": "Can I change or hold different currency?", "intent": "fiat_currency_support"}
+{"id": "train-9944", "text": "are there any country restrictions?", "intent": "country_support"}
+{"id": "train-1521", "text": "Who can I speak with regarding a lost card?", "intent": "lost_or_stolen_card"}
+{"id": "train-69", "text": "How can I check on the delivery status of my card?", "intent": "card_arrival"}
+{"id": "train-302", "text": "How do I know what exchange rate I will get?", "intent": "exchange_rate"}
+{"id": "train-5102", "text": "I made a payment with my card and it hasn't changed. How long do you think this will take?", "intent": "pending_card_payment"}
+{"id": "train-2925", "text": "Can I top off with a debit card?", "intent": "supported_cards_and_currencies"}
+{"id": "train-2062", "text": "What is wrong with my top-up?", "intent": "pending_top_up"}
+{"id": "train-5182", "text": "I was wondering why my payment hasn't gone through yet, its been a while.", "intent": "pending_card_payment"}
+{"id": "train-83", "text": "Can I track the card that was just sent to me?", "intent": "card_arrival"}
+{"id": "train-6728", "text": "I didn't cancel my card payment.", "intent": "reverted_card_payment?"}
+{"id": "train-2194", "text": "Please help me, there is a transaction in the incorrect account.", "intent": "cancel_transfer"}
+{"id": "train-3138", "text": "Which merchants accept this card?", "intent": "card_acceptance"}
+{"id": "train-9149", "text": "What top up charges are there for US cards?", "intent": "top_up_by_card_charge"}
+{"id": "train-6390", "text": "I think I was double charged", "intent": "transaction_charged_twice"}
+{"id": "train-3875", "text": "Why do you need to verify my identity?", "intent": "why_verify_identity"}
+{"id": "train-6252", "text": "I can't get my card out of the ATM, what should I do now?", "intent": "card_swallowed"}
+{"id": "train-3660", "text": "How can I change my address?", "intent": "edit_personal_details"}
+{"id": "train-7620", "text": "How can I transfer some money into a foreign account?", "intent": "transfer_into_account"}
+{"id": "train-970", "text": "Do you hold money and if so, what currencies do you accept?", "intent": "fiat_currency_support"}
+{"id": "train-1111", "text": "How long does it take for something to be delivered to the U.S?", "intent": "card_delivery_estimate"}
+{"id": "train-224", "text": "How do I link my new card?", "intent": "card_linking"}
+{"id": "train-1587", "text": "are there age requirements", "intent": "age_limit"}
+{"id": "train-5078", "text": "Please check my Card. As Withdrawal was working fine so far, but this morning suddenly got declined. Can you please check the problem?", "intent": "declined_cash_withdrawal"}
+{"id": "train-5455", "text": "I need a refund. This is not what i wanted.", "intent": "request_refund"}
+{"id": "train-2168", "text": "I am trying to revert a transcation I did this morning", "intent": "cancel_transfer"}
+{"id": "train-9975", "text": "I live in the EU, can I get one of your cards?", "intent": "country_support"}
+{"id": "train-6144", "text": "I would like to invalidate my account.  I am very disappointed with your services.", "intent": "terminate_account"}
+{"id": "train-5388", "text": "Hey I want to get a refund on something I bought, but not sure how to go about it. Can you please just cancel the payment, I have not received the item yet.", "intent": "request_refund"}
+{"id": "train-1007", "text": "I need to get my card quickly", "intent": "card_delivery_estimate"}
+{"id": "train-5178", "text": "When is a payment I made with my card going to clear>", "intent": "pending_card_payment"}
+{"id": "train-310", "text": "How are exchange rates calculated at this bank?", "intent": "exchange_rate"}
+{"id": "train-8169", "text": "Why won't my virtual card work?", "intent": "virtual_card_not_working"}
+{"id": "train-2825", "text": "My new landlord is a lier and is trying to rip me off by saying I've not paid my rent when I have paid my rent.  What is going on?  They say the money hasn't got to them but I see it going out of my account.  Can you check that the money went to the right place?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-1619", "text": "I'd like to open an account for my children. How can I do that?", "intent": "age_limit"}
+{"id": "train-2844", "text": "I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number definitely is the right one, I've checked that several times already.", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-6708", "text": "what is the time frame for transfers", "intent": "transfer_timing"}
+{"id": "train-9165", "text": "European bank card for top up will come with any extra fees?", "intent": "top_up_by_card_charge"}
+{"id": "train-9497", "text": "Why am I charged whenever I withdraw cash?", "intent": "cash_withdrawal_charge"}
+{"id": "train-8072", "text": "Is a physical card also available", "intent": "order_physical_card"}
+{"id": "train-5772", "text": "Would you please tell me the status of my refund request for a large purchase I made not long ago? I contacted the merchant nearly a week ago, but haven't received it.", "intent": "Refund_not_showing_up"}
+{"id": "train-2051", "text": "I just made a top-up but it shows as pending! I use your service all the time and have never had a problem before. Why does it keep showing up as pending?", "intent": "pending_top_up"}
+{"id": "train-1004", "text": "Which flat currencies do you support for holding and exchange?", "intent": "fiat_currency_support"}
+{"id": "train-6756", "text": "why did my payment revert", "intent": "reverted_card_payment?"}
+{"id": "train-7982", "text": "Can I write a cheque to top up?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-6925", "text": "Can I change my PIN in Austria?", "intent": "change_pin"}
+{"id": "train-6706", "text": "What are the time frames for the money to be available in my account?", "intent": "transfer_timing"}
+{"id": "train-8773", "text": "Balance is not up to date.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-1525", "text": "What is the first step that I should take after my card has been stolen?", "intent": "lost_or_stolen_card"}
+{"id": "train-5445", "text": "I want a refund on this.", "intent": "request_refund"}
+{"id": "train-6163", "text": "if im not using my account should i close it or just let it sit", "intent": "terminate_account"}
+{"id": "train-569", "text": "I made a purchase but the exchange rate is wrong?", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-802", "text": "My cash withdrawal shows as pending still.", "intent": "pending_cash_withdrawal"}
+{"id": "train-3350", "text": "I need my account checked because it appears there is a problem. I attempted to update my balance yesterday using cheque but it doesn't seem to have worked.  Should this not be faster than this?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-9087", "text": "Does it cost to top up my card?", "intent": "top_up_by_card_charge"}
+{"id": "train-9611", "text": "If my card is going to expire this month, do I need to order a new one?", "intent": "card_about_to_expire"}
+{"id": "train-7685", "text": "Can you show me how to verify the top-up card?", "intent": "verify_top_up"}
+{"id": "train-5765", "text": "I contacted the seller and he won't respond.  Please just refund me my  money.", "intent": "Refund_not_showing_up"}
+{"id": "train-883", "text": "Is the EUR accepted for exchanges?", "intent": "fiat_currency_support"}
+{"id": "train-5698", "text": "I have a missing refund", "intent": "Refund_not_showing_up"}
+{"id": "train-4629", "text": "What ATM locations are near me?", "intent": "atm_support"}
+{"id": "train-6940", "text": "Is it possible to change my PIN?", "intent": "change_pin"}
+{"id": "train-1622", "text": "How can I open an account for my children?", "intent": "age_limit"}
+{"id": "train-7739", "text": "I'm trying to verify my top up card, how do I do that?", "intent": "verify_top_up"}
+{"id": "train-6317", "text": "I think there is a mistake.  I am being charged twice.", "intent": "transaction_charged_twice"}
+{"id": "train-9535", "text": "Will I be sent a new card before mine expires?", "intent": "card_about_to_expire"}
+{"id": "train-3558", "text": "There are a couple of payments with my card shown in the app that I really didn't make myself. What's going on with this?", "intent": "card_payment_not_recognised"}
+{"id": "train-8974", "text": "Are there any discounts for frequent currency exchanges?", "intent": "exchange_charge"}
+{"id": "train-6257", "text": "The ATM stole my card!", "intent": "card_swallowed"}
+{"id": "train-5986", "text": "Please help to explain to me why my new card was declined when I tried to use it at my grocery store this morning to pay for the items I needed.  I tried three times to use it and it kept being declined.  I was very embarrassed standing there trying to buy my groceries.", "intent": "declined_card_payment"}
+{"id": "train-7056", "text": "Why can't my beneficiary get access?", "intent": "beneficiary_not_allowed"}
+{"id": "train-7301", "text": "I just transferred some money. Why was I charged a fee?", "intent": "transfer_fee_charged"}
+{"id": "train-9775", "text": "I'm not sure how to complete the identity checks process.", "intent": "verify_my_identity"}
+{"id": "train-9805", "text": "What works for identity verification?", "intent": "verify_my_identity"}
+{"id": "train-2745", "text": "My friend says he hasn't received my transaction", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-8904", "text": "Someone else used my card to withdraw cash from an ATM", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-3255", "text": "Why isn't my top up showing?  Was the money reversed?", "intent": "top_up_reverted"}
+{"id": "train-3720", "text": "I got a new address and need to change my old one.", "intent": "edit_personal_details"}
+{"id": "train-1992", "text": "Is there a problem with the top up system? My transaction hasn't gone through properly", "intent": "pending_top_up"}
+{"id": "train-2237", "text": "Can I top-up any amount?", "intent": "top_up_limits"}
+{"id": "train-5740", "text": "I'm supposed to have a refund but it isn't there", "intent": "Refund_not_showing_up"}
+{"id": "train-5450", "text": "How do I begin the process of a refund?", "intent": "request_refund"}
+{"id": "train-4380", "text": "Please provide me with the restrictions of the disposable cards.", "intent": "disposable_card_limits"}
+{"id": "train-6980", "text": "Am I allowed to change my PIN anywhere?", "intent": "change_pin"}
+{"id": "train-6345", "text": "There is a transaction showing up several times.", "intent": "transaction_charged_twice"}
+{"id": "train-8005", "text": "Help, I need to top up my account. Where do I send a check?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-7366", "text": "What are the steps for my friend to send me money?", "intent": "receiving_money"}
+{"id": "train-7835", "text": "Can my daughter also have a card issued in her name, but linked to my account?", "intent": "getting_spare_card"}
+{"id": "train-8835", "text": "My app is showing a cash balance that I did not receive.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-853", "text": "Why does my account show as pending a cash withdrawal from the ATM that I have already made?", "intent": "pending_cash_withdrawal"}
+{"id": "train-2351", "text": "The cash I wanted wasn't there.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-819", "text": "What is the reason my cash withdrawal is still pending?", "intent": "pending_cash_withdrawal"}
+{"id": "train-8437", "text": "What can you use the disposable cards for?", "intent": "get_disposable_virtual_card"}
+{"id": "train-8439", "text": "How do I use disposable cards?", "intent": "get_disposable_virtual_card"}
+{"id": "train-2738", "text": "How long do transfers typically take? Is there a way of speeding the process up? My friend needs the money I sent her desperately.", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-9072", "text": "How much are the fees for adding funds using an international card?", "intent": "top_up_by_card_charge"}
+{"id": "train-1723", "text": "What happens if I forget my PIN?", "intent": "pin_blocked"}
+{"id": "train-346", "text": "How can I find your exchange rates?", "intent": "exchange_rate"}
+{"id": "train-3521", "text": "There is  a charge I don't recognize.", "intent": "card_payment_not_recognised"}
+{"id": "train-4513", "text": "What do I do if someone used my card without my permission?", "intent": "compromised_card"}
+{"id": "train-1409", "text": "I am trying to exchange AUD for GBP, how do I do that?", "intent": "exchange_via_app"}
+{"id": "train-7209", "text": "How much do I have to pay if I want to transfer money?", "intent": "transfer_fee_charged"}
+{"id": "train-4879", "text": "Help! I've forgot my app passcode!", "intent": "passcode_forgotten"}
+{"id": "train-3141", "text": "In what places can I use my card?", "intent": "card_acceptance"}
+{"id": "train-6613", "text": "How long will I have to wait for my money to be in my account?", "intent": "transfer_timing"}
+{"id": "train-3163", "text": "I have a reverted top up I made and wanted to know why it didn't go through.", "intent": "top_up_reverted"}
+{"id": "train-2223", "text": "Help please!  My rent payment is coming out tomorrow and I made a payment mistake yesterday! Can you put in in the correct account?", "intent": "cancel_transfer"}
+{"id": "train-9083", "text": "Is there a fee to add money to an international card?", "intent": "top_up_by_card_charge"}
+{"id": "train-7906", "text": "Is there a fee for sending out more cards?", "intent": "getting_spare_card"}
+{"id": "train-4161", "text": "I'd like to apply for a Visa Card.", "intent": "visa_or_mastercard"}
+{"id": "train-5032", "text": "The atm wouldn't give out cash", "intent": "declined_cash_withdrawal"}
+{"id": "train-8091", "text": "Where will I get my card?", "intent": "order_physical_card"}
+{"id": "train-2430", "text": "I asked for a certain amount of money from the ATM, but it gave me a different amount. Less than what I asked for.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-987", "text": "I want to hold and exchange fiat currencies, what can I use to do so?", "intent": "fiat_currency_support"}
+{"id": "train-6347", "text": "Looks like my card payment was made twice by mistake. I went to pay at the store earlier which rejected once, second time it worked. App is on pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?", "intent": "transaction_charged_twice"}
+{"id": "train-6516", "text": "where can I see who sent me funds", "intent": "verify_source_of_funds"}
+{"id": "train-1744", "text": "What do I do to unblock my PIN?", "intent": "pin_blocked"}
+{"id": "train-678", "text": "There is an extra charge on my account I didn't authorise, it's just \u00a31, what is it?", "intent": "extra_charge_on_statement"}
+{"id": "train-7923", "text": "I need a second card, can I have more than one?", "intent": "getting_spare_card"}
+{"id": "train-3122", "text": "Which establishments will accept my card?", "intent": "card_acceptance"}
+{"id": "train-109", "text": "When will my new card be delivered?", "intent": "card_arrival"}
+{"id": "train-8414", "text": "How can I get a disposable virtual card?", "intent": "get_disposable_virtual_card"}
+{"id": "train-5596", "text": "Transfer was declined, could not complete request.", "intent": "declined_transfer"}
+{"id": "train-661", "text": "What is the fee on my statement for?", "intent": "extra_charge_on_statement"}
+{"id": "train-6589", "text": "is there a way i can see source of money?", "intent": "verify_source_of_funds"}
+{"id": "train-570", "text": "Why on earth is the exchange rate so bad?   Can I get a rate closer to the actual interbank rate?", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-7598", "text": "How can I transfer money into my account?", "intent": "transfer_into_account"}
+{"id": "train-6921", "text": "I have been travelling overseas and I need to change my PIN. Can you tell me how this is done?", "intent": "change_pin"}
+{"id": "train-223", "text": "In the app, how can I make it show the new card that arrived?", "intent": "card_linking"}
+{"id": "train-950", "text": "What type of fiat currencies do you support?", "intent": "fiat_currency_support"}
+{"id": "train-7451", "text": "Hi, I'm in progress of purchasing a flat and am trying to make to make a payment.  An error is appearing, and I need assistance.", "intent": "failed_transfer"}
+{"id": "train-3876", "text": "I'm waiting for the ID verification to go through still, so is it too soon to use my account?", "intent": "why_verify_identity"}
+{"id": "train-5309", "text": "Can I use your services without access to the app?", "intent": "lost_or_stolen_phone"}
+{"id": "train-4633", "text": "what is the word?", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-3448", "text": "I made a check and cash deposit that wasn't credited to my account.", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-7124", "text": "Why is my beneficiary not working?", "intent": "beneficiary_not_allowed"}
+{"id": "train-372", "text": "How are the exchange rates determined?", "intent": "exchange_rate"}
+{"id": "train-5373", "text": "Please tell me how to get a refund for something I bought.", "intent": "request_refund"}
+{"id": "train-618", "text": "An extra pound was charged!", "intent": "extra_charge_on_statement"}
+{"id": "train-8352", "text": "In a recent withdrawal I received less cash than I expected to receive.  Did someone make an error with the exchange rate?", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-5810", "text": "Why hasn't my return cleared my account?", "intent": "Refund_not_showing_up"}
+{"id": "train-6578", "text": "Where is my top-up generated from?", "intent": "verify_source_of_funds"}
+{"id": "train-5083", "text": "I tried to withdraw cash from your ATM but my transaction was cancelled.", "intent": "declined_cash_withdrawal"}
+{"id": "train-4399", "text": "What limits are there on the virtual cards?", "intent": "disposable_card_limits"}
+{"id": "train-1758", "text": "Would you please unblock my pin? I don't know why, but it's blocked.", "intent": "pin_blocked"}
+{"id": "train-8859", "text": "I believe my card has been compromised because of a strange withdrawal", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-4470", "text": "It looks like someone besides me ordered something with my card, what should I do?", "intent": "compromised_card"}
+{"id": "train-7226", "text": "A receiver let me know that they didn't receive the full transfer I completed and that it was actually a bit less than what I sent. At this point I have to make another transfer to make up for the amount missing. Can you please follow up with what's going  on here?", "intent": "transfer_fee_charged"}
+{"id": "train-2118", "text": "I don't think the transaction has gone through, so can I cancel a transfer?", "intent": "cancel_transfer"}
+{"id": "train-1364", "text": "Can money be exchanged from one currency to another?", "intent": "exchange_via_app"}
+{"id": "train-1383", "text": "With this app, will I be able to exchange currency?", "intent": "exchange_via_app"}
+{"id": "train-1825", "text": "Do you receive SWIFT transfers?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-3281", "text": "I want to know why my top-up was reverted", "intent": "top_up_reverted"}
+{"id": "train-2088", "text": "I accidentally made a payment from the wrong account yesterday. It's my rent payment, and it's very large, so the account I paid from won't be able to cover the amount. It's really important that the payment be made from the right account?", "intent": "cancel_transfer"}
+{"id": "train-3234", "text": "I was under the impression that you offer crypto top up; however,  it doesn't appear to be working. The money has now disappeared from my account so I need to know what the deal is?", "intent": "top_up_reverted"}
+{"id": "train-1900", "text": "For SEPA transfers, what kind of charge will be applied?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-7929", "text": "I need another card for a member of my family. Is this possible? How soon can I get one?", "intent": "getting_spare_card"}
+{"id": "train-2436", "text": "I did not get all the cash at ATM.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-5746", "text": "Please update me on whether you have received the funds for the refund of the large purchase I made recently. I have requested this from the merchant days ago but still haven't got anything.", "intent": "Refund_not_showing_up"}
+{"id": "train-562", "text": "Exchange rate on a purchase was incorrect", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-1858", "text": "Would I be able to use SWIFT transfers?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-1073", "text": "How long is US delivery?", "intent": "card_delivery_estimate"}
+{"id": "train-1223", "text": "What about a auto top-up?", "intent": "automatic_top_up"}
+{"id": "train-2699", "text": "What is the time frame that it usually takes for a transfer to come through? I have a friend needing it immediately but it has yet to come through.", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-7155", "text": "Payment did not process", "intent": "beneficiary_not_allowed"}
+{"id": "train-689", "text": "There's a \u20ac1 fee on my statement, why?", "intent": "extra_charge_on_statement"}
+{"id": "train-1117", "text": "When will it be delivered to the US?", "intent": "card_delivery_estimate"}
+{"id": "train-4650", "text": "Please tell me what this direct debit in my statement is", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-6306", "text": "A transaction shows duplicate times.", "intent": "transaction_charged_twice"}
+{"id": "train-6677", "text": "When can I expect my transfer to reach my account?", "intent": "transfer_timing"}
+{"id": "train-6101", "text": "How long do I wait for a transfer to take?", "intent": "pending_transfer"}
+{"id": "train-3224", "text": "My money's disappeared from my account! I topped up the other day and it was there, but now it's not. Help?", "intent": "top_up_reverted"}
+{"id": "train-7015", "text": "It's not letting me transfer money to my beneficiery.", "intent": "beneficiary_not_allowed"}
+{"id": "train-1820", "text": "Is there a charge for SEPA transfers?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-7269", "text": "I need to know how much it costs to transfer funds.", "intent": "transfer_fee_charged"}
+{"id": "train-7717", "text": "How many digits identify the top-up verification code?", "intent": "verify_top_up"}
+{"id": "train-3951", "text": "What's wrong with my ID? I can't verify it.", "intent": "unable_to_verify_identity"}
+{"id": "train-2045", "text": "Even though I added money ey to the card, I couldn't use it", "intent": "pending_top_up"}
+{"id": "train-2319", "text": "What's the amount that I can top-up?", "intent": "top_up_limits"}
+{"id": "train-8770", "text": "Hello I have a UK account.  Can you please check if everything is alright with it?  I made a transfer a couple hours ago but it doesn't show up yet.", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-5181", "text": "Why are my purchases from this morning still pending?", "intent": "pending_card_payment"}
+{"id": "train-254", "text": "I found my card that I thought I had lost, I need to reactive it, please help.", "intent": "card_linking"}
+{"id": "train-4668", "text": "I'm seeing a direct debit payment that is not me.", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-1313", "text": "What can I do to make my physical card work?", "intent": "card_not_working"}
+{"id": "train-7504", "text": "I couldnt transfer money from my account.", "intent": "failed_transfer"}
+{"id": "train-2971", "text": "How can I pay for top-ups?", "intent": "supported_cards_and_currencies"}
+{"id": "train-6891", "text": "Do I have to go into the bank to change my PIN?", "intent": "change_pin"}
+{"id": "train-3605", "text": "There is a weird payment in my statement.", "intent": "card_payment_not_recognised"}
+{"id": "train-5918", "text": "My card did not work at store.", "intent": "declined_card_payment"}
+{"id": "train-6705", "text": "Estimated time arrival for transfers?", "intent": "transfer_timing"}
+{"id": "train-4045", "text": "How do I set my physical card PIN?", "intent": "get_physical_card"}
+{"id": "train-6139", "text": "Are you able to delete my account?", "intent": "terminate_account"}
+{"id": "train-6045", "text": "the transfer went through but now it has been pending for quite a while. i need this to go through already", "intent": "pending_transfer"}
+{"id": "train-7364", "text": "How do I get money from friends?", "intent": "receiving_money"}
+{"id": "train-5851", "text": "What is the reason my payment was not accepted?", "intent": "declined_card_payment"}
+{"id": "train-2181", "text": "Help! I made a transfer in error and need to cancel it before it's complete!", "intent": "cancel_transfer"}
+{"id": "train-1940", "text": "Seems like my top-up has not gone through", "intent": "pending_top_up"}
+{"id": "train-9684", "text": "I got my American Express in Apple Pay, why is top up not working on my device?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-5103", "text": "Why is the payment showing as pending from things I bought this morning?", "intent": "pending_card_payment"}
+{"id": "train-7426", "text": "Do you support direct deposits from my employer?", "intent": "receiving_money"}
+{"id": "train-6991", "text": "Your card pin can be changed at any Visa or MasterCard ATM with Pin services, excluding countries such as Belgium, Luxembourg, Austria, Germany, Spain, and France.", "intent": "change_pin"}
+{"id": "train-308", "text": "What's the process for exchanges?", "intent": "exchange_rate"}
+{"id": "train-4272", "text": "Can a credit card be used to transfer money?", "intent": "topping_up_by_card"}
+{"id": "train-2282", "text": "How can I information on my limit for top-ups?", "intent": "top_up_limits"}
+{"id": "train-7071", "text": "Why won't you let me name X as a beneficiary?", "intent": "beneficiary_not_allowed"}
+{"id": "train-7788", "text": "Where is the verification code display?", "intent": "verify_top_up"}
+{"id": "train-1184", "text": "Are there any hidden limit on the auto top-up?", "intent": "automatic_top_up"}
+{"id": "train-3837", "text": "Why do you need me to verify who I am?", "intent": "why_verify_identity"}
+{"id": "train-4860", "text": "Where can I get a new passcode?", "intent": "passcode_forgotten"}
+{"id": "train-2612", "text": "There was a charge applied when I used my card.", "intent": "card_payment_fee_charged"}
+{"id": "train-8407", "text": "Please can i get a disposable virtual card as well?", "intent": "get_disposable_virtual_card"}
+{"id": "train-2788", "text": "I have not received the completed transaction.", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-8561", "text": "My top-up does not seem to have worked, what  went wrong?", "intent": "top_up_failed"}
+{"id": "train-8239", "text": "I was abroad and needed some cash, but I think the wrong exchange rate was applied to the transaction.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-5841", "text": "If my card payment isn't working what do I do?", "intent": "declined_card_payment"}
+{"id": "train-7932", "text": "Is it possible to give a second card from my account to my daughter?", "intent": "getting_spare_card"}
+{"id": "train-8162", "text": "What's the procedure for getting a card?", "intent": "order_physical_card"}
+{"id": "train-2857", "text": "Why hasn't the transaction I did arrive yet?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-4309", "text": "How do I top up using my card?", "intent": "topping_up_by_card"}
+{"id": "train-7669", "text": "can i transfer money i the app", "intent": "transfer_into_account"}
+{"id": "train-7233", "text": "I was informed that transfers were free. I noticed I have a fee but why?", "intent": "transfer_fee_charged"}
+{"id": "train-2669", "text": "Why was I charged a fee for debit or credit card payment?", "intent": "card_payment_fee_charged"}
+{"id": "train-1626", "text": "At what age can a person open an account?", "intent": "age_limit"}
+{"id": "train-2690", "text": "Why did I get charged a fee on my card?", "intent": "card_payment_fee_charged"}
+{"id": "train-7360", "text": "Can I transfer my payroll to the bank?", "intent": "receiving_money"}
+{"id": "train-2796", "text": "i accidentally entered in my retailers information, what should i do next", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-6701", "text": "Can I transfer something urgently from China? How long does it take?", "intent": "transfer_timing"}
+{"id": "train-9119", "text": "I topped off my card is that something you will charge me for?", "intent": "top_up_by_card_charge"}
+{"id": "train-3917", "text": "Hearing back from us regarding your important verification results may take 10 minutes to one hour time.  If verification results do fail, double-check to make sure all of your images are clear --  make sure your photos have no glare or blurring. Note: These photos need to be readable as well.  You also need to be 18 years of age or older.  You must be a resident of Switzerland or the European Economic Area to open a new account.", "intent": "unable_to_verify_identity"}
+{"id": "train-8916", "text": "How can I verify if a cash withdrawal was made from my account? I still have my card with me but I did not authorize the withdrawal that just occurred.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-6134", "text": "I need to know why a money transfer is available.", "intent": "pending_transfer"}
+{"id": "train-9903", "text": "What are the countries that you operate in?", "intent": "country_support"}
+{"id": "train-8585", "text": "Top up keeps failing", "intent": "top_up_failed"}
+{"id": "train-7531", "text": "The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue?", "intent": "failed_transfer"}
+{"id": "train-5157", "text": "I don't understand why my card payment is pending.  It has been pending for too long.  Why is this and when might it go through?", "intent": "pending_card_payment"}
+{"id": "train-9549", "text": "What happens after my card expires?", "intent": "card_about_to_expire"}
+{"id": "train-3691", "text": "I want to change my account details.", "intent": "edit_personal_details"}
+{"id": "train-2053", "text": "I topped up last night but don't have any funds, why not?", "intent": "pending_top_up"}
+{"id": "train-571", "text": "Why is there an extra fee on my statement?", "intent": "extra_charge_on_statement"}
+{"id": "train-9572", "text": "My card will expire next month, will I need to order a new one?", "intent": "card_about_to_expire"}
+{"id": "train-5699", "text": "i need a refund right away but the funds aren't available in my account", "intent": "Refund_not_showing_up"}
+{"id": "train-9714", "text": "How do i top up my google pay?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-7144", "text": "Why cant I send money to a beneficiary?", "intent": "beneficiary_not_allowed"}
+{"id": "train-930", "text": "Can my account have different types of currency in it.", "intent": "fiat_currency_support"}
+{"id": "train-2552", "text": "I payed with the card and there was an extra fee?", "intent": "card_payment_fee_charged"}
+{"id": "train-6368", "text": "I made a payment and it is showing up twice", "intent": "transaction_charged_twice"}
+{"id": "train-5885", "text": "Explain why my card payment wouldn't go through.", "intent": "declined_card_payment"}
+{"id": "train-9548", "text": "What do I do if my card is about to expire?", "intent": "card_about_to_expire"}
+{"id": "train-5516", "text": "I need to have an item refunded.", "intent": "request_refund"}
+{"id": "train-3300", "text": "Why did my top-up not get approved this time?", "intent": "top_up_reverted"}
+{"id": "train-3241", "text": "What caused my top up to be reverted?", "intent": "top_up_reverted"}
+{"id": "train-9453", "text": "How come I got charged extra for withdrawing cash?", "intent": "cash_withdrawal_charge"}
+{"id": "train-9773", "text": "How do I verify my identity?", "intent": "verify_my_identity"}
+{"id": "train-5504", "text": "Can you please help me in canceling my order.", "intent": "request_refund"}
+{"id": "train-3258", "text": "I got notified that my top up has been reverted. Why?", "intent": "top_up_reverted"}
+{"id": "train-8577", "text": "I need information explaining why my top-up failed to go through", "intent": "top_up_failed"}
+{"id": "train-5823", "text": "Why can't I see my refund in my statement?", "intent": "Refund_not_showing_up"}
+{"id": "train-4121", "text": "I am looking to get a Visa credit card, what must I do to achieve this?", "intent": "visa_or_mastercard"}
+{"id": "train-2342", "text": "I didn't get the correct amount of money from the ATM machine", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-2164", "text": "I made a rent payment from the wrong account yesterday. It absolutely has to go through tomorrow, so can you please reroute the payment to the right account?", "intent": "cancel_transfer"}
+{"id": "train-7819", "text": "Can I have more physical cards?", "intent": "getting_spare_card"}
+{"id": "train-3025", "text": "Where's my virtual card", "intent": "getting_virtual_card"}
+{"id": "train-4426", "text": "How many disposable cards can I have at one time?", "intent": "disposable_card_limits"}
+{"id": "train-5403", "text": "I want a refund on the things i bought", "intent": "request_refund"}
+{"id": "train-2346", "text": "how come when i asked for 100 it only gave me 20.00 in the app", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-4060", "text": "How do I know what my PIN is?", "intent": "get_physical_card"}
+{"id": "train-1398", "text": "Where can I get my currencies exchanged?", "intent": "exchange_via_app"}
+{"id": "train-985", "text": "What are my options for holding money in multiple currencies?", "intent": "fiat_currency_support"}
+{"id": "train-6993", "text": "Can I change my pin at ATMs?  If so, what ones?", "intent": "change_pin"}
+{"id": "train-4707", "text": "Someone else charged my card!", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-1879", "text": "Am I able to do a SWIFT transfer with you?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-887", "text": "What currencies can my account be in?", "intent": "fiat_currency_support"}
+{"id": "train-158", "text": "I just got a card, how can I add it to the app?", "intent": "card_linking"}
+{"id": "train-6866", "text": "Hi, I am facing issue with my card payment while shopping online as payment is getting reverted. I am struggling with this issue around two weeks. Please advise.", "intent": "reverted_card_payment?"}
+{"id": "train-9020", "text": "What fee will be charged for exchanges?", "intent": "exchange_charge"}
+{"id": "train-7414", "text": "I have obtained the salary in GBP, will it need to be configured?", "intent": "receiving_money"}
+{"id": "train-7248", "text": "Why have I been charged a fee for transferring money?", "intent": "transfer_fee_charged"}
+{"id": "train-1424", "text": "Is it possible to exchange USD and GBP on the app?", "intent": "exchange_via_app"}
+{"id": "train-1292", "text": "Help.  My card is broken.", "intent": "card_not_working"}
+{"id": "train-5848", "text": "Why has my card been declined?", "intent": "declined_card_payment"}
+{"id": "train-3004", "text": "i need a virtual card", "intent": "getting_virtual_card"}
+{"id": "train-3140", "text": "At what places accept my card?", "intent": "card_acceptance"}
+{"id": "train-345", "text": "What is the exchange rate for EUR?", "intent": "exchange_rate"}
+{"id": "train-5649", "text": "What are the reasons for a declined transfer?", "intent": "declined_transfer"}
+{"id": "train-6409", "text": "Please delete the duplicate payment that was made to my account. One payment is still pending and I do not want to pay twice.", "intent": "transaction_charged_twice"}
+{"id": "train-2862", "text": "I completed a transfer within the UK two days ago, but it is still not showing received.  I have verified the account number is correct already.  Is there anything else I need to do or is there a problem?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-1712", "text": "What is the procedure of unblocking my PIN?", "intent": "pin_blocked"}
+{"id": "train-1102", "text": "Please send my card as quickly as possible.", "intent": "card_delivery_estimate"}
+{"id": "train-6755", "text": "The card payment didn't work", "intent": "reverted_card_payment?"}
+{"id": "train-1595", "text": "How old do you have to be?", "intent": "age_limit"}
+{"id": "train-8805", "text": "I have a cash withdrawal on my statement that I am unsure of.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-2596", "text": "I have a fee and I don't know why", "intent": "card_payment_fee_charged"}
+{"id": "train-9439", "text": "Is there a fee when I get cash from an ATM? Is there a limit I can take out? If there is a fee, what is it?", "intent": "cash_withdrawal_charge"}
+{"id": "train-4188", "text": "I want to get a Visa card", "intent": "visa_or_mastercard"}
+{"id": "train-2691", "text": "Do you have charges now when you pay with a card?", "intent": "card_payment_fee_charged"}
+{"id": "train-1030", "text": "can I choose delivery times to suite me?", "intent": "card_delivery_estimate"}
+{"id": "train-8254", "text": "I was needing you to see if the exchange rate is correct from when i got cash", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-6177", "text": "do i have to talk to someone to close an account or can i in the app", "intent": "terminate_account"}
+{"id": "train-5365", "text": "Help!  What should I do?  My phone was stolen yesterday.", "intent": "lost_or_stolen_phone"}
+{"id": "train-3331", "text": "When will my cheque be processed?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-7656", "text": "I want to top up by transfering accounts, What do I do?", "intent": "transfer_into_account"}
+{"id": "train-3476", "text": "Please, tell me why I can't have the funds I deposited a week ago? I need the money now.", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-758", "text": "Why is my cash withdrawal still pending?", "intent": "pending_cash_withdrawal"}
+{"id": "train-3771", "text": "Why do you have an identity check?", "intent": "why_verify_identity"}
+{"id": "train-7997", "text": "Do you accept cheques for top-up?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-5367", "text": "Everything was stolen from me.  I can't use the app.  Please advise.", "intent": "lost_or_stolen_phone"}
+{"id": "train-1647", "text": "Am I allowed to get an account for my daughter?", "intent": "age_limit"}
+{"id": "train-2534", "text": "Why did I get charged a fee for my card payment?", "intent": "card_payment_fee_charged"}
+{"id": "train-687", "text": "What is this extra fee on my statement.", "intent": "extra_charge_on_statement"}
+{"id": "train-4249", "text": "Can I get my friends to add money to my account?", "intent": "topping_up_by_card"}
+{"id": "train-9588", "text": "Can I order a new card with the app?", "intent": "card_about_to_expire"}
+{"id": "train-53", "text": "why hasnt my card come in yet?", "intent": "card_arrival"}
+{"id": "train-1033", "text": "When shipped to the US how long is delivery time?", "intent": "card_delivery_estimate"}
+{"id": "train-1413", "text": "Can I use this app to exchange currencies?", "intent": "exchange_via_app"}
+{"id": "train-9391", "text": "Why are fees charged for cash withdrawals? I went to withdraw some money earlier today after shopping. There's a new fee that there.", "intent": "cash_withdrawal_charge"}
+{"id": "train-924", "text": "Is it possible to hold money in multiple currencies?", "intent": "fiat_currency_support"}
+{"id": "train-5075", "text": "I attempted to get money in cash but it was refused!", "intent": "declined_cash_withdrawal"}
+{"id": "train-3001", "text": "I haven't received my virtual card yet!!", "intent": "getting_virtual_card"}
+{"id": "train-9746", "text": "My Google pay top up isn't working. Help.", "intent": "apple_pay_or_google_pay"}
+{"id": "train-7696", "text": "Where can I find the top up verification code?", "intent": "verify_top_up"}
+{"id": "train-1862", "text": "Can I transfer money using the SWIFT service?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-5548", "text": "why was a transfer declined", "intent": "declined_transfer"}
+{"id": "train-9667", "text": "In regards to top-ups, can I do them via Google Pay?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-7177", "text": "Should I be seeing a fee applied for my money transfer?", "intent": "transfer_fee_charged"}
+{"id": "train-990", "text": "Which fiat currencies are compatible for exchange and holding?", "intent": "fiat_currency_support"}
+{"id": "train-4722", "text": "I see a direct debit transaction in my app that I didn't make.", "intent": "direct_debit_payment_not_recognised"}
+{"id": "train-9046", "text": "Would you be able to offer me a discount, since I need to exchange currencies frequently?", "intent": "exchange_charge"}
+{"id": "train-4180", "text": "What type of card can I get?", "intent": "visa_or_mastercard"}
+{"id": "train-8232", "text": "When I made a cash transfer abroad the wrong exchange rate was applied", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-5961", "text": "Why wasn't my card payment accepted?", "intent": "declined_card_payment"}
+{"id": "train-518", "text": "I believe you charged me too much to exchange my money", "intent": "card_payment_wrong_exchange_rate"}
+{"id": "train-1221", "text": "I heard you have an auto-top up option, where do I find that?", "intent": "automatic_top_up"}
+{"id": "train-5431", "text": "Hey, I ordered a thing but changed my mind and want a refund on it. Since I haven't received the thing, would you just go ahead and cancel the payment for me?", "intent": "request_refund"}
+{"id": "train-7317", "text": "I did a transfer and was charged a fee that should not have been charged!", "intent": "transfer_fee_charged"}
+{"id": "train-2007", "text": "i have a pending top-up", "intent": "pending_top_up"}
+{"id": "train-658", "text": "A pending charge of 1L appears on my statement.  Please explain as I have not made a purchase for that amount", "intent": "extra_charge_on_statement"}
+{"id": "train-7163", "text": "I didn't know there was a charge for tranferring. What is the charge?", "intent": "transfer_fee_charged"}
+{"id": "train-178", "text": "How do I link an existing card?", "intent": "card_linking"}
+{"id": "train-1450", "text": "What do I need to do to exchange my money?", "intent": "exchange_via_app"}
+{"id": "train-7487", "text": "Why can't I complete my transfer?", "intent": "failed_transfer"}
+{"id": "train-9621", "text": "Does it cost anything and how long would it take to get a card if I need a new one? My card is about to expire.", "intent": "card_about_to_expire"}
+{"id": "train-7335", "text": "Salary in GBP has been received. Does it need to be configured into another place?", "intent": "receiving_money"}
+{"id": "train-5564", "text": "I have no idea why but my transfers keep getting declined. I have double checked all the recipient details several times already and they're definitely correct.", "intent": "declined_transfer"}
+{"id": "train-2297", "text": "What is the top-up limit?", "intent": "top_up_limits"}
+{"id": "train-2427", "text": "I was not given the amount of cash I withdrew", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-3043", "text": "how many virtual cards can i have, i want 8", "intent": "getting_virtual_card"}
+{"id": "train-9816", "text": "why do I have to show my ID", "intent": "verify_my_identity"}
+{"id": "train-348", "text": "Is there an exchange rate?", "intent": "exchange_rate"}
+{"id": "train-2660", "text": "Is it normal to get charged extra when i use my card?", "intent": "card_payment_fee_charged"}
+{"id": "train-2661", "text": "This fee shouldn't be there after I paid with a card.", "intent": "card_payment_fee_charged"}
+{"id": "train-786", "text": "How long does it take for cash withdrawals to hit my account?", "intent": "pending_cash_withdrawal"}
+{"id": "train-7775", "text": "My top up card needs verification and I don't know how to do it", "intent": "verify_top_up"}
+{"id": "train-838", "text": "I made a cash withdrawal and it is still listed as a pending transaction.", "intent": "pending_cash_withdrawal"}
+{"id": "train-2116", "text": "I stupidly initiated a rent payment from the wrong account yesterday. It can't be paid from that account, but it really needs to get paid on time. Am I able to move the payment to the right account?", "intent": "cancel_transfer"}
+{"id": "train-8096", "text": "Is a physical charge extra", "intent": "order_physical_card"}
+{"id": "train-4075", "text": "I haven't been sent my new pin!", "intent": "get_physical_card"}
+{"id": "train-1488", "text": "A fee shouldn't apply to me if my card was stolen.", "intent": "lost_or_stolen_card"}
+{"id": "train-8202", "text": "Why is my disposable card not working?", "intent": "virtual_card_not_working"}
+{"id": "train-4007", "text": "How will I know my pin number?", "intent": "get_physical_card"}
+{"id": "train-173", "text": "I would like to re-activate my card, it was previously reported  lost but I found it this morning.", "intent": "card_linking"}
+{"id": "train-1207", "text": "How do I activate auto top-up when traveling?", "intent": "automatic_top_up"}
+{"id": "train-2960", "text": "Help me use American Express to add money to the account.", "intent": "supported_cards_and_currencies"}
+{"id": "train-2162", "text": "I need urgent help. I realize I sent my payment to the wrong account number. I made a typo. Please cancel the transfer immediately. I cannot do anything from the app.", "intent": "cancel_transfer"}
+{"id": "train-6451", "text": "I noticed a duplicate charge on my statement.", "intent": "transaction_charged_twice"}
+{"id": "train-4074", "text": "How do I get a PIN?", "intent": "get_physical_card"}
+{"id": "train-3689", "text": "after i got married i need to change my name", "intent": "edit_personal_details"}
+{"id": "train-4302", "text": "Can I add other people to my account, so they can top up?", "intent": "topping_up_by_card"}
+{"id": "train-9674", "text": "I would like to know if I can top up with Google Pay.", "intent": "apple_pay_or_google_pay"}
+{"id": "train-4967", "text": "A withdraw I tried to make at the ATM was declined I don't know why.", "intent": "declined_cash_withdrawal"}
+{"id": "train-6966", "text": "May I change my PIN?", "intent": "change_pin"}
+{"id": "train-1993", "text": "How long will my top-up be pending?", "intent": "pending_top_up"}
+{"id": "train-4120", "text": "I would like a Visa card.", "intent": "visa_or_mastercard"}
+{"id": "train-3297", "text": "Reverted top up", "intent": "top_up_reverted"}
+{"id": "train-9241", "text": "I am having trouble activating my card.", "intent": "activate_my_card"}
+{"id": "train-2943", "text": "What currencies do you accept for adding money to my account?", "intent": "supported_cards_and_currencies"}
+{"id": "train-7428", "text": "What is happening?  I have tried to transfer money 5x already.  Is the system down?  This shouldnt be happening as this is a basic transfer.", "intent": "failed_transfer"}
+{"id": "train-6767", "text": "Is my card payment reverted?", "intent": "reverted_card_payment?"}
+{"id": "train-5051", "text": "The ATM wouldn't let me have my money.", "intent": "declined_cash_withdrawal"}
+{"id": "train-9969", "text": "i want to get a card but i live in the US", "intent": "country_support"}
+{"id": "train-8722", "text": "How long do transfers take to go though", "intent": "balance_not_updated_after_bank_transfer"}
+{"id": "train-8473", "text": "For what reason did my top-up fail?", "intent": "top_up_failed"}
+{"id": "train-4050", "text": "When do I set up my card PIN?", "intent": "get_physical_card"}
+{"id": "train-6115", "text": "The wait for this transfer seems to be taking a very long time.  It is very important that it goes through quickly. Can you please tell me how long it may take?", "intent": "pending_transfer"}
+{"id": "train-7608", "text": "How does a bank transfer for topping my account work?", "intent": "transfer_into_account"}
+{"id": "train-4523", "text": "What do I do if I think someone has used my card without permission? I can see a few transactions I don't recognize.", "intent": "compromised_card"}
+{"id": "train-4088", "text": "Is my PIN the same thing as my passcode?", "intent": "get_physical_card"}
+{"id": "train-8821", "text": "Somebody made a withdrawal from my account for 500. I have my card so how can this be? Does somebody have a duplicate card or something? Help please.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-884", "text": "Is it okay to hold money in multiple currencies?", "intent": "fiat_currency_support"}
+{"id": "train-1976", "text": "Tell my why my top-up is pending.", "intent": "pending_top_up"}
+{"id": "train-1812", "text": "Why wouldn't my contactless work for the metro?", "intent": "contactless_not_working"}
+{"id": "train-8200", "text": "My disposable virtual card won't work.", "intent": "virtual_card_not_working"}
+{"id": "train-8103", "text": "I need to get hold of a physical card?", "intent": "order_physical_card"}
+{"id": "train-2091", "text": "Is there any way to cancel my transfer", "intent": "cancel_transfer"}
+{"id": "train-8214", "text": "Over the holiday I withdrew cash from the ATM and it seems that I was severely overcharged. Had I known that I would be charged those fees, I would not have used the ATM!", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-2761", "text": "Still waiting for transfer to be completed.", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-9148", "text": "Where can i top my card for free?", "intent": "top_up_by_card_charge"}
+{"id": "train-3093", "text": "Please tell me how I can get a virtual card.", "intent": "getting_virtual_card"}
+{"id": "train-57", "text": "I don't have my card after 1 week. What are my next steps?", "intent": "card_arrival"}
+{"id": "train-3463", "text": "I deposited a cheque, but the balance hasn't changed yet.", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-7901", "text": "I'm looking to get an additional card.", "intent": "getting_spare_card"}
+{"id": "train-2896", "text": "why don't you accept american express for adding money to my account", "intent": "supported_cards_and_currencies"}
+{"id": "train-9482", "text": "I have never been charged for making an ATM cash withdrawal before, but I am now being charged a fee to withdraw cash. What happened?", "intent": "cash_withdrawal_charge"}
+{"id": "train-4164", "text": "Are you Visa or Mastercard?", "intent": "visa_or_mastercard"}
+{"id": "train-7483", "text": "The transfer I tried to make failed.", "intent": "failed_transfer"}
+{"id": "train-3829", "text": "What happens if I use my account and my identity verification hasn't finished?", "intent": "why_verify_identity"}
+{"id": "train-10000", "text": "What countries are getting support?", "intent": "country_support"}
+{"id": "train-8994", "text": "what is the cost for exchanging currencies?", "intent": "exchange_charge"}
+{"id": "train-6489", "text": "who can put money in my account?", "intent": "verify_source_of_funds"}
+{"id": "train-9160", "text": "If I add money with an international card, are there any fees?", "intent": "top_up_by_card_charge"}
+{"id": "train-8073", "text": "Do physical cards cost money?", "intent": "order_physical_card"}
+{"id": "train-1512", "text": "I lost track of my card", "intent": "lost_or_stolen_card"}
+{"id": "train-1568", "text": "What is minimum age for an account?", "intent": "age_limit"}
+{"id": "train-960", "text": "I'm interested in holding and exchange for flat currencies, what do you support?", "intent": "fiat_currency_support"}
+{"id": "train-3941", "text": "What do I have to do to prove my identity?", "intent": "unable_to_verify_identity"}
+{"id": "train-1250", "text": "My card was working but now it doesn't.", "intent": "card_not_working"}
+{"id": "train-286", "text": "I received my card, how do I get it to work in the app?", "intent": "card_linking"}
+{"id": "train-4301", "text": "what happened to the money after i put in the wrong info and it got declined", "intent": "topping_up_by_card"}
+{"id": "train-7992", "text": "can i deposit a check here?", "intent": "top_up_by_cash_or_cheque"}
+{"id": "train-9614", "text": "My card is due to expire soon.", "intent": "card_about_to_expire"}
+{"id": "train-4564", "text": "Where can money withdrawals be made?", "intent": "atm_support"}
+{"id": "train-9720", "text": "Can I use American express with apple pay? Why does it make my top up not work?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-5751", "text": "I requested a refund directly from the seller but I still don't have it. I just want you to send me my money back. I did what you said to do and I still don't have it.", "intent": "Refund_not_showing_up"}
+{"id": "train-5503", "text": "What is the refund process?", "intent": "request_refund"}
+{"id": "train-3668", "text": "I just moved. How do I give you my new address?", "intent": "edit_personal_details"}
+{"id": "train-1575", "text": "I'd like to open an account for my kids can I do that?", "intent": "age_limit"}
+{"id": "train-9202", "text": "How can I activate my new card? I didn't recieve any information with it about how to do so.", "intent": "activate_my_card"}
+{"id": "train-192", "text": "May I reactivate my card? I previously reported it lost, but have now found it safe and sound.", "intent": "card_linking"}
+{"id": "train-2544", "text": "I received an extra charge for using the card. Why?", "intent": "card_payment_fee_charged"}
+{"id": "train-8444", "text": "How can I get a virtual card for a one-time transaction?", "intent": "get_disposable_virtual_card"}
+{"id": "train-6505", "text": "How can I look at where my available cash is coming from?", "intent": "verify_source_of_funds"}
+{"id": "train-5729", "text": "Hurry and refund me, I am waiting", "intent": "Refund_not_showing_up"}
+{"id": "train-8494", "text": "I got my card a few days ago but am unable to top up. I'm thinking about closing my account because of this. What is going on?", "intent": "top_up_failed"}
+{"id": "train-2513", "text": "Why am I being a charged for using my card?", "intent": "card_payment_fee_charged"}
+{"id": "train-8275", "text": "I believe that the rate of exchange for my cash withdrawl is incorrect.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-9110", "text": "How much is the charge to top up via credit card?", "intent": "top_up_by_card_charge"}
+{"id": "train-8391", "text": "how do I get a disposable virtual card?", "intent": "get_disposable_virtual_card"}
+{"id": "train-1018", "text": "I need my card soon.", "intent": "card_delivery_estimate"}
+{"id": "train-9104", "text": "What is the charge for topping up a card?", "intent": "top_up_by_card_charge"}
+{"id": "train-7429", "text": "Is there a reason that my transfer failed?", "intent": "failed_transfer"}
+{"id": "train-763", "text": "Why hasn't my withdrawal shown on my statement?", "intent": "pending_cash_withdrawal"}
+{"id": "train-1499", "text": "I think my card is stolen!", "intent": "lost_or_stolen_card"}
+{"id": "train-2580", "text": "why is there a fee for a payment on my card?", "intent": "card_payment_fee_charged"}
+{"id": "train-8823", "text": "I saw there is a cash withdrawal from my account via the app which I did not complete.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-713", "text": "Why is there a fee added to my statement?", "intent": "extra_charge_on_statement"}
+{"id": "train-6930", "text": "Where do I need to go to change my PIN?", "intent": "change_pin"}
+{"id": "train-2694", "text": "Why am I being charged a fee for using my card? If there is some print out of places that charge me can you please send me that?", "intent": "card_payment_fee_charged"}
+{"id": "train-2486", "text": "How can I get my money that I didn't get from the ATM?", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-5043", "text": "The ATM wouldn't let me withdraw cash.", "intent": "declined_cash_withdrawal"}
+{"id": "train-7309", "text": "Next time maybe let people know that buying things from another country costs extra. I used my card to purchase an item from another country and I was charged for the item and also an extra fee it looks like. I wasnt aware of this and I think I should get a refund.", "intent": "transfer_fee_charged"}
+{"id": "train-4463", "text": "I just got an email in confirming my purchase with my card. I login to the mobile app on the card and found out there are several purchase were made without me aware of it. Evidently someone had stole my card information and made these fraudulent purchase. I need the transaction to be reverse and have my card suspended.", "intent": "compromised_card"}
+{"id": "train-8881", "text": "The app shows a withdrawal that I did not make or authorize.", "intent": "cash_withdrawal_not_recognised"}
+{"id": "train-4578", "text": "Can I use my card at an ATM?", "intent": "atm_support"}
+{"id": "train-7839", "text": "My daughter need a card from this account. Is that possible?", "intent": "getting_spare_card"}
+{"id": "train-9815", "text": "If I don't have all my documents can they still verify my identity?", "intent": "verify_my_identity"}
+{"id": "train-2507", "text": "The amount of money I pushed at the atm machine did not come out of the machine.", "intent": "wrong_amount_of_cash_received"}
+{"id": "train-6010", "text": "Tell me why my transfer is pending.", "intent": "pending_transfer"}
+{"id": "train-9235", "text": "When are you going to activate my card?", "intent": "activate_my_card"}
+{"id": "train-8981", "text": "I exchange my currency quite a bit.  Do I get an exchange price break?", "intent": "exchange_charge"}
+{"id": "train-6349", "text": "I have duplicate charges for the same transaction", "intent": "transaction_charged_twice"}
+{"id": "train-4535", "text": "I think my card has been compromised in some way.", "intent": "compromised_card"}
+{"id": "train-9860", "text": "why do I need to show ID", "intent": "verify_my_identity"}
+{"id": "train-7566", "text": "How do I transfer money into my account?", "intent": "transfer_into_account"}
+{"id": "train-1356", "text": "The card that I have isn't working. This is the physical card.", "intent": "card_not_working"}
+{"id": "train-3494", "text": "I have an unusual payment in my statement", "intent": "card_payment_not_recognised"}
+{"id": "train-2564", "text": "There was an extra charge when I used my card", "intent": "card_payment_fee_charged"}
+{"id": "train-218", "text": "How do I add a card on to the app?", "intent": "card_linking"}
+{"id": "train-7754", "text": "What  is the verification process for a top up card?", "intent": "verify_top_up"}
+{"id": "train-6221", "text": "I'm dissatisfied with the service and would like to terminate the account.", "intent": "terminate_account"}
+{"id": "train-1303", "text": "I can't use my card for anything", "intent": "card_not_working"}
+{"id": "train-367", "text": "Is the exchange rate the same on weekends as the weekdays?", "intent": "exchange_rate"}
+{"id": "train-969", "text": "Which fiat currencies can I use through this app?", "intent": "fiat_currency_support"}
+{"id": "train-5781", "text": "Hello. Please, would you tell me if you have or have not received funds for a refund that I recently requested for a big purchase? I've contacted the merchant, but I can't tell that they have taken any action on it.", "intent": "Refund_not_showing_up"}
+{"id": "train-9680", "text": "How can I set up Google Pay on my device?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-5578", "text": "I need to make a transfer but it keeps getting declined I need Help!", "intent": "declined_transfer"}
+{"id": "train-6342", "text": "I think I got charged twice for the same thing", "intent": "transaction_charged_twice"}
+{"id": "train-5433", "text": "What do I need to do for a refund?", "intent": "request_refund"}
+{"id": "train-1334", "text": "I tried to purchase airline tickets online this morning and my card information isn't working. Is there something going on with my account?", "intent": "card_not_working"}
+{"id": "train-9762", "text": "Can I use google play as my primary app to Top up?", "intent": "apple_pay_or_google_pay"}
+{"id": "train-1979", "text": "My top-up seems to be pending for a long time?", "intent": "pending_top_up"}
+{"id": "train-2212", "text": "I didn't mean to do the transfer, is there any way to cancel it?", "intent": "cancel_transfer"}
+{"id": "train-607", "text": "There is an odd 1\u00a3 charge that appears as pending on my statement. What's the reason for that? I haven't purchased anything for a pound.", "intent": "extra_charge_on_statement"}
+{"id": "train-381", "text": "How do I know how much money I will have when I travel abroad?", "intent": "exchange_rate"}
+{"id": "train-8273", "text": "I didn't receive the correct amount of cash when I exchanged it overseas.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-2129", "text": "Help! I need to cancel a transaction.", "intent": "cancel_transfer"}
+{"id": "train-5428", "text": "I would like to cancel my previous purchase.", "intent": "request_refund"}
+{"id": "train-2734", "text": "Why hasn't my transaction arrived?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-1597", "text": "Can I open an account for my children?", "intent": "age_limit"}
+{"id": "train-5861", "text": "My card was rejected", "intent": "declined_card_payment"}
+{"id": "train-7894", "text": "If I get another card, what kind of fees am I looking at?", "intent": "getting_spare_card"}
+{"id": "train-2985", "text": "What currency can I use to pay for a top up?", "intent": "supported_cards_and_currencies"}
+{"id": "train-1225", "text": "What about an auto top-up, is that a option?", "intent": "automatic_top_up"}
+{"id": "train-3310", "text": "The cheque I sent a few days ago has not been deposited yet, what is the hold up?", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"id": "train-1939", "text": "My top up did not go through yet.", "intent": "pending_top_up"}
+{"id": "train-1745", "text": "I entered my pin wrong  too many times.", "intent": "pin_blocked"}
+{"id": "train-7763", "text": "Please tell me how to verify my top up card.", "intent": "verify_top_up"}
+{"id": "train-8324", "text": "When I received my cash; they had my exchange rate incorrect.", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"id": "train-1897", "text": "Do you take SWIFT transfers?", "intent": "top_up_by_bank_transfer_charge"}
+{"id": "train-5133", "text": "I tried to pay through my account but the payment is not going through. What's going on?", "intent": "pending_card_payment"}
+{"id": "train-3764", "text": "How can I change my account details?", "intent": "edit_personal_details"}
+{"id": "train-9269", "text": "what are the steps to activate my card?", "intent": "activate_my_card"}
+{"id": "train-2855", "text": "I just sent money but the person I sent it to doesn't see it. What happened?", "intent": "transfer_not_received_by_recipient"}
+{"id": "train-6588", "text": "How can I check to see where my funds come from?", "intent": "verify_source_of_funds"}
+{"id": "train-6396", "text": "Can you help me? I have a duplicate transaction on my account and I don't understand why.", "intent": "transaction_charged_twice"}
+{"id": "train-7859", "text": "How do I obtain a second card?", "intent": "getting_spare_card"}
+{"id": "train-3559", "text": "Why is there a payment I didn't do in my app?", "intent": "card_payment_not_recognised"}
+{"id": "train-9264", "text": "What is the process for activating my new card?", "intent": "activate_my_card"}
+{"id": "train-598", "text": "I checked my account today and saw that I was charged an extra pound that I did not spend.", "intent": "extra_charge_on_statement"}
