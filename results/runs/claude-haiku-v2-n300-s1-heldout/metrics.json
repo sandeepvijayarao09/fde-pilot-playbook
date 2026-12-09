@@ -1,0 +1,531 @@
+{
+  "n": 300,
+  "queue_accuracy": 0.89,
+  "queue_macro_f1": 0.8897,
+  "urgent_support": 35,
+  "urgent_recall": 0.9429,
+  "urgent_precision": 0.9706,
+  "no_answer_rate": 0.0,
+  "latency_ms_p50": 2297.7,
+  "latency_ms_p95": 3439.3,
+  "total_cost_usd": 0.0643,
+  "cost_per_item_usd": 0.00021,
+  "per_queue": {
+    "cards": {
+      "support": 78,
+      "f1": 0.9396
+    },
+    "card_payments": {
+      "support": 27,
+      "f1": 0.8197
+    },
+    "transfers": {
+      "support": 39,
+      "f1": 0.7941
+    },
+    "top_up": {
+      "support": 35,
+      "f1": 0.8767
+    },
+    "cash_atm": {
+      "support": 20,
+      "f1": 0.9231
+    },
+    "fx_fees": {
+      "support": 43,
+      "f1": 0.8454
+    },
+    "account_identity": {
+      "support": 35,
+      "f1": 0.9412
+    },
+    "fraud_security": {
+      "support": 23,
+      "f1": 0.9778
+    }
+  },
+  "coverage": [
+    {
+      "min_confidence": 0.0,
+      "auto_routed": 1.0,
+      "accuracy_on_auto": 0.89
+    },
+    {
+      "min_confidence": 0.5,
+      "auto_routed": 0.9867,
+      "accuracy_on_auto": 0.8986
+    },
+    {
+      "min_confidence": 0.7,
+      "auto_routed": 0.8467,
+      "accuracy_on_auto": 0.9173
+    },
+    {
+      "min_confidence": 0.8,
+      "auto_routed": 0.79,
+      "accuracy_on_auto": 0.9241
+    },
+    {
+      "min_confidence": 0.9,
+      "auto_routed": 0.5633,
+      "accuracy_on_auto": 0.9408
+    }
+  ],
+  "top_confusions": [
+    "transfers -> fx_fees: 5",
+    "cards -> fx_fees: 4",
+    "transfers -> top_up: 4",
+    "cards -> card_payments: 4",
+    "transfers -> card_payments: 3",
+    "fx_fees -> top_up: 2",
+    "account_identity -> fx_fees: 2",
+    "account_identity -> cards: 1"
+  ],
+  "engine": "claude:haiku",
+  "tag": "claude-haiku-v2-n300-s1-heldout",
+  "seed": 1,
+  "prompt": "v2",
+  "excluded_from": [
+    "claude-haiku-v1-n300-s0"
+  ],
+  "train_size": 0,
+  "failures": [
+    {
+      "id": "test-2353",
+      "text": "I want to use bank transfer for topping up my account. How is it handled?",
+      "intent": "transfer_into_account",
+      "gold_queue": "transfers",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.95,
+      "summary": "Customer asks how topping up their account by bank transfer works.",
+      "reason": ""
+    },
+    {
+      "id": "test-775",
+      "text": "My cash withdrawal was partly declined",
+      "intent": "wrong_amount_of_cash_received",
+      "gold_queue": "cash_atm",
+      "queue": "cash_atm",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer's cash withdrawal was only partly declined; check ATM or withdrawal decline reason.",
+      "reason": ""
+    },
+    {
+      "id": "test-2489",
+      "text": "Is there a charge for physical cards",
+      "intent": "order_physical_card",
+      "gold_queue": "cards",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks whether physical cards carry a charge or fee.",
+      "reason": ""
+    },
+    {
+      "id": "test-2323",
+      "text": "I don't understand how to top up my account, can you please explain the process?",
+      "intent": "transfer_into_account",
+      "gold_queue": "transfers",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks how to top up their account; needs guidance on top-up process.",
+      "reason": ""
+    },
+    {
+      "id": "test-1283",
+      "text": "Do you guys accept Visa or Mastercard?",
+      "intent": "visa_or_mastercard",
+      "gold_queue": "cards",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks whether Visa and Mastercard are accepted; supported card networks question.",
+      "reason": ""
+    },
+    {
+      "id": "test-2321",
+      "text": "I'm out of money, can I add money with my bank?",
+      "intent": "transfer_into_account",
+      "gold_queue": "transfers",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks how to add money to account; top-up methods and limits question.",
+      "reason": ""
+    },
+    {
+      "id": "test-3041",
+      "text": "Are your cards available in Europe?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks if cards work in Europe; currency/country support question.",
+      "reason": ""
+    },
+    {
+      "id": "test-2597",
+      "text": "I used the ATM machine to get money out for Holiday shopping and saw the outrageous charges. Why is that? I would not have used the ATM if I had known!",
+      "intent": "wrong_exchange_rate_for_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer surprised by high ATM withdrawal fees on holiday cash withdrawal; asks why.",
+      "reason": ""
+    },
+    {
+      "id": "test-894",
+      "text": "I would like to add money to my account through my American Express.",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer wants to add money to account using their American Express card.",
+      "reason": ""
+    },
+    {
+      "id": "test-3067",
+      "text": "What countries will my card be supported in?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks which countries their card is supported in; supported cards/currencies question.",
+      "reason": ""
+    },
+    {
+      "id": "test-1730",
+      "text": "The card got declined twice when I tried to use it to buy something online yesterday.",
+      "intent": "declined_transfer",
+      "gold_queue": "transfers",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer's online card purchase was declined twice yesterday; asks why.",
+      "reason": ""
+    },
+    {
+      "id": "test-2271",
+      "text": "I receive my salary in GBP. Do I need to configure this somehwere?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.85,
+      "summary": "Customer asks whether they must set up their account to receive GBP salary.",
+      "reason": ""
+    },
+    {
+      "id": "test-147",
+      "text": "Hi, I don't think your exchange rate is right. I need you to check the official interbank exchange please.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.85,
+      "summary": "Customer disputes the bank's exchange rate and wants it checked against the official interbank rate.",
+      "reason": ""
+    },
+    {
+      "id": "test-2262",
+      "text": "Is it possible to deposit money in GBP?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.85,
+      "summary": "Customer asks if GBP deposits are possible; checking currency support for the account.",
+      "reason": ""
+    },
+    {
+      "id": "test-2245",
+      "text": "Is there a problem with receiving my salary in GBP?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.85,
+      "summary": "Customer asks whether they can receive salary in GBP; currency support question.",
+      "reason": ""
+    },
+    {
+      "id": "test-2548",
+      "text": "My transaction was just declined when I was using my disposable virtual card. What can I do?",
+      "intent": "virtual_card_not_working",
+      "gold_queue": "cards",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.85,
+      "summary": "Customer's disposable virtual card payment was declined; asks what they can do.",
+      "reason": ""
+    },
+    {
+      "id": "test-2500",
+      "text": "How much does it cost in fees to use your card?",
+      "intent": "order_physical_card",
+      "gold_queue": "cards",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer asks about card usage fees; fee question, not a card issue.",
+      "reason": ""
+    },
+    {
+      "id": "test-2532",
+      "text": "Why was my virtual card declined when attempting to setup automatic billing?",
+      "intent": "virtual_card_not_working",
+      "gold_queue": "cards",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Virtual card declined during automatic billing setup; check decline reason and merchant.",
+      "reason": ""
+    },
+    {
+      "id": "test-898",
+      "text": "How do I transfer funds from my American Express into my account?",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer asks how to move funds from American Express card into account; top-up question.",
+      "reason": ""
+    },
+    {
+      "id": "test-565",
+      "text": "I tried to pay contactless at the bus today and it didn't work. Any ideas why?",
+      "intent": "contactless_not_working",
+      "gold_queue": "cards",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.75,
+      "summary": "Customer's contactless bus card payment was declined; asks why it failed.",
+      "reason": ""
+    },
+    {
+      "id": "test-3075",
+      "text": "If i'm not in the UK, can I still get a card?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.7,
+      "summary": "Customer asks if they can order a card while living outside the UK.",
+      "reason": ""
+    },
+    {
+      "id": "test-1114",
+      "text": "Some of my card payments look different than where I purchased products from. Why is that?",
+      "intent": "card_payment_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "card_payments",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.7,
+      "summary": "Customer asks why card payment merchant names differ from where they bought; likely descriptor display question.",
+      "reason": ""
+    },
+    {
+      "id": "test-1330",
+      "text": "I followed the instructions to transfer money using my card, but then the money disappeared and I don't know what happened.",
+      "intent": "topping_up_by_card",
+      "gold_queue": "top_up",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.6,
+      "summary": "Customer sent money by card but says the funds vanished; cause unknown, needs investigation.",
+      "reason": ""
+    },
+    {
+      "id": "test-216",
+      "text": "how long til my cash out goes through?",
+      "intent": "pending_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.6,
+      "summary": "Customer asks how long a cash out takes to go through; unclear if ATM or transfer.",
+      "reason": ""
+    },
+    {
+      "id": "test-2189",
+      "text": "I am trying to exchange crypto and it's not working. Tell me how to fix this.",
+      "intent": "beneficiary_not_allowed",
+      "gold_queue": "transfers",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.6,
+      "summary": "Customer cannot exchange crypto and wants steps to fix it; unclear if fees, rates or support.",
+      "reason": ""
+    },
+    {
+      "id": "test-397",
+      "text": "Nothing goes through on my card.",
+      "intent": "card_not_working",
+      "gold_queue": "cards",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.6,
+      "summary": "Customer says all card payments are failing; could be declined payments or a card problem.",
+      "reason": ""
+    },
+    {
+      "id": "test-1336",
+      "text": "Can I give my friends access to my account so they can top it up for me?",
+      "intent": "topping_up_by_card",
+      "gold_queue": "top_up",
+      "queue": "account_identity",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.6,
+      "summary": "Customer asks if friends can get account access to top up on their behalf.",
+      "reason": ""
+    },
+    {
+      "id": "test-2268",
+      "text": "Can i deposit my salary to this account?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.6,
+      "summary": "Customer asks whether salary can be deposited into this account; methods and limits unclear.",
+      "reason": ""
+    },
+    {
+      "id": "test-2119",
+      "text": "Why has payment been returned?",
+      "intent": "reverted_card_payment?",
+      "gold_queue": "card_payments",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.6,
+      "summary": "Customer asks why a payment was returned; may be a bounced transfer or card refund.",
+      "reason": ""
+    },
+    {
+      "id": "test-2675",
+      "text": "I really need money from my card today, but my card is getting declined. Please help!!",
+      "intent": "top_up_failed",
+      "gold_queue": "top_up",
+      "queue": "cash_atm",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.5,
+      "summary": "Customer says card keeps declining, needs money today; unclear if ATM withdrawal or payment",
+      "reason": ""
+    }
+  ],
+  "failures_by_intent": [
+    [
+      "receiving_money",
+      4,
+      5
+    ],
+    [
+      "country_support",
+      3,
+      4
+    ],
+    [
+      "transfer_into_account",
+      3,
+      4
+    ],
+    [
+      "cancel_transfer",
+      2,
+      3
+    ],
+    [
+      "order_physical_card",
+      2,
+      3
+    ],
+    [
+      "topping_up_by_card",
+      2,
+      4
+    ],
+    [
+      "virtual_card_not_working",
+      2,
+      2
+    ],
+    [
+      "visa_or_mastercard",
+      2,
+      2
+    ],
+    [
+      "beneficiary_not_allowed",
+      2,
+      4
+    ],
+    [
+      "supported_cards_and_currencies",
+      2,
+      5
+    ],
+    [
+      "top_up_failed",
+      1,
+      3
+    ],
+    [
+      "card_not_working",
+      1,
+      11
+    ],
+    [
+      "card_payment_not_recognised",
+      1,
+      6
+    ],
+    [
+      "wrong_exchange_rate_for_cash_withdrawal",
+      1,
+      5
+    ],
+    [
+      "contactless_not_working",
+      1,
+      6
+    ]
+  ]
+}

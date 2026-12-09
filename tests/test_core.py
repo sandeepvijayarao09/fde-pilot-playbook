@@ -138,6 +138,25 @@ def test_time_study_empty_is_none(tmp_path):
     assert ts["manual"]["n"] == 0 and ts["median_time_saved_pct"] is None
 
 
+def test_paired_mcnemar():
+    def p(i, ok):
+        return {"id": str(i), "queue": "cards" if ok else "top_up", "gold_queue": "cards"}
+    a = [p(i, i < 5) for i in range(20)]
+    b = [p(i, True) for i in range(20)]
+    r = evaluate.paired(a, b)
+    assert r["shared"] == 20 and r["a_right_b_wrong"] == 0 and r["b_right_a_wrong"] == 15
+    assert r["mcnemar_p"] < 0.001
+    assert evaluate.paired(a, a)["mcnemar_p"] == 1.0
+
+
+def test_prompt_versions():
+    from intake_triage.triage import PROMPTS
+    assert "Routing rules" in PROMPTS["v2"] and "Routing rules" not in PROMPTS["v1"]
+    fb = FakeBackend(['{"queue":"cards","urgency":"normal","confidence":0.9}'])
+    t = LLMTriager(fb, prompt="v1")
+    assert t.name.endswith("promptv1") and t.triage("x").queue == "cards"
+
+
 def test_demo_runs(tmp_path, monkeypatch):
     from intake_triage import cli
     monkeypatch.chdir(ROOT)

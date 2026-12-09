@@ -1,0 +1,531 @@
+{
+  "n": 300,
+  "queue_accuracy": 0.9,
+  "queue_macro_f1": 0.8908,
+  "urgent_support": 35,
+  "urgent_recall": 0.8,
+  "urgent_precision": 1.0,
+  "no_answer_rate": 0.0,
+  "latency_ms_p50": 0.2,
+  "latency_ms_p95": 0.2,
+  "total_cost_usd": 0.0,
+  "cost_per_item_usd": 0.0,
+  "per_queue": {
+    "cards": {
+      "support": 78,
+      "f1": 0.9167
+    },
+    "card_payments": {
+      "support": 27,
+      "f1": 0.8462
+    },
+    "transfers": {
+      "support": 39,
+      "f1": 0.8608
+    },
+    "top_up": {
+      "support": 35,
+      "f1": 0.9275
+    },
+    "cash_atm": {
+      "support": 20,
+      "f1": 0.8571
+    },
+    "fx_fees": {
+      "support": 43,
+      "f1": 0.8966
+    },
+    "account_identity": {
+      "support": 35,
+      "f1": 0.9714
+    },
+    "fraud_security": {
+      "support": 23,
+      "f1": 0.85
+    }
+  },
+  "coverage": [
+    {
+      "min_confidence": 0.0,
+      "auto_routed": 1.0,
+      "accuracy_on_auto": 0.9
+    },
+    {
+      "min_confidence": 0.5,
+      "auto_routed": 0.58,
+      "accuracy_on_auto": 0.9885
+    },
+    {
+      "min_confidence": 0.7,
+      "auto_routed": 0.33,
+      "accuracy_on_auto": 0.9899
+    },
+    {
+      "min_confidence": 0.8,
+      "auto_routed": 0.2133,
+      "accuracy_on_auto": 1.0
+    },
+    {
+      "min_confidence": 0.9,
+      "auto_routed": 0.0867,
+      "accuracy_on_auto": 1.0
+    }
+  ],
+  "top_confusions": [
+    "fraud_security -> cards: 4",
+    "cash_atm -> transfers: 3",
+    "card_payments -> cards: 3",
+    "transfers -> cards: 3",
+    "fx_fees -> transfers: 2",
+    "fraud_security -> fx_fees: 2",
+    "cards -> fx_fees: 1",
+    "transfers -> top_up: 1"
+  ],
+  "engine": "tfidf",
+  "tag": "tfidf-n300-s1-heldout-k20",
+  "seed": 1,
+  "prompt": null,
+  "excluded_from": [
+    "claude-haiku-v1-n300-s0"
+  ],
+  "train_size": 1540,
+  "failures": [
+    {
+      "id": "test-2813",
+      "text": "What are the top-up fees?",
+      "intent": "top_up_by_card_charge",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.7395549830556697,
+      "summary": "verify_top_up",
+      "reason": ""
+    },
+    {
+      "id": "test-775",
+      "text": "My cash withdrawal was partly declined",
+      "intent": "wrong_amount_of_cash_received",
+      "gold_queue": "cash_atm",
+      "queue": "cash_atm",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.6263975925214762,
+      "summary": "declined_cash_withdrawal",
+      "reason": ""
+    },
+    {
+      "id": "test-2453",
+      "text": "What type of deposits do you accept into my account?",
+      "intent": "top_up_by_cash_or_cheque",
+      "gold_queue": "top_up",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.5183734763917696,
+      "summary": "supported_cards_and_currencies",
+      "reason": ""
+    },
+    {
+      "id": "test-427",
+      "text": "Where do I go to change GBP?",
+      "intent": "exchange_via_app",
+      "gold_queue": "fx_fees",
+      "queue": "account_identity",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.44975153789847505,
+      "summary": "edit_personal_details",
+      "reason": ""
+    },
+    {
+      "id": "test-147",
+      "text": "Hi, I don't think your exchange rate is right. I need you to check the official interbank exchange please.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.424139454637613,
+      "summary": "exchange_rate",
+      "reason": ""
+    },
+    {
+      "id": "test-1596",
+      "text": "My cash withdrawl was declined why?",
+      "intent": "declined_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.41214576631009187,
+      "summary": "declined_transfer",
+      "reason": ""
+    },
+    {
+      "id": "test-1451",
+      "text": "What ATMs is the card okay to use at?",
+      "intent": "atm_support",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3923213626410797,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-2323",
+      "text": "I don't understand how to top up my account, can you please explain the process?",
+      "intent": "transfer_into_account",
+      "gold_queue": "transfers",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.38660500294919947,
+      "summary": "topping_up_by_card",
+      "reason": ""
+    },
+    {
+      "id": "test-1858",
+      "text": "Why hasn't my transfer gone through yet?",
+      "intent": "pending_transfer",
+      "gold_queue": "transfers",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.3668956363543466,
+      "summary": "pending_card_payment",
+      "reason": ""
+    },
+    {
+      "id": "test-898",
+      "text": "How do I transfer funds from my American Express into my account?",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.340992506493623,
+      "summary": "transfer_into_account",
+      "reason": ""
+    },
+    {
+      "id": "test-467",
+      "text": "My card was taken from me",
+      "intent": "lost_or_stolen_card",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "urgent",
+      "confidence": 0.3345245845253964,
+      "summary": "card_swallowed",
+      "reason": ""
+    },
+    {
+      "id": "test-2675",
+      "text": "I really need money from my card today, but my card is getting declined. Please help!!",
+      "intent": "top_up_failed",
+      "gold_queue": "top_up",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.31614194776260707,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-1101",
+      "text": "I think my statement has a fraudulent charge",
+      "intent": "card_payment_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "fx_fees",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.3123303898201963,
+      "summary": "extra_charge_on_statement",
+      "reason": ""
+    },
+    {
+      "id": "test-2500",
+      "text": "How much does it cost in fees to use your card?",
+      "intent": "order_physical_card",
+      "gold_queue": "cards",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.30941612132691526,
+      "summary": "top_up_by_bank_transfer_charge",
+      "reason": ""
+    },
+    {
+      "id": "test-2738",
+      "text": "I'm unsure of a withdrawl in my statement.",
+      "intent": "cash_withdrawal_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "fx_fees",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.2916524047438895,
+      "summary": "extra_charge_on_statement",
+      "reason": ""
+    },
+    {
+      "id": "test-1730",
+      "text": "The card got declined twice when I tried to use it to buy something online yesterday.",
+      "intent": "declined_transfer",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.29043185301955815,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-2102",
+      "text": "I am attempting to make a purchase online, but my card is not working.  I know there are funds available, is this an issue on the banks end?",
+      "intent": "reverted_card_payment?",
+      "gold_queue": "card_payments",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.29029538400779625,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-2204",
+      "text": "I had to pay in order to do a transfer",
+      "intent": "transfer_fee_charged",
+      "gold_queue": "fx_fees",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2714391950502879,
+      "summary": "failed_transfer",
+      "reason": ""
+    },
+    {
+      "id": "test-2749",
+      "text": "What do I do if I notice a strange withdrawl in my statement?",
+      "intent": "cash_withdrawal_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.27036397591916544,
+      "summary": "card_about_to_expire",
+      "reason": ""
+    },
+    {
+      "id": "test-1114",
+      "text": "Some of my card payments look different than where I purchased products from. Why is that?",
+      "intent": "card_payment_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.26780810030964486,
+      "summary": "card_acceptance",
+      "reason": ""
+    },
+    {
+      "id": "test-2592",
+      "text": "The see the rate applied to my transaction was wrong at the atm.",
+      "intent": "wrong_exchange_rate_for_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.26021058250925216,
+      "summary": "card_payment_wrong_exchange_rate",
+      "reason": ""
+    },
+    {
+      "id": "test-1577",
+      "text": "Why was I declined at the ATM today when I was trying to make a withdraw?",
+      "intent": "declined_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2577998515010725,
+      "summary": "declined_transfer",
+      "reason": ""
+    },
+    {
+      "id": "test-1576",
+      "text": "I was declined when I tried to get cash.",
+      "intent": "declined_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.25634573525926535,
+      "summary": "declined_transfer",
+      "reason": ""
+    },
+    {
+      "id": "test-1973",
+      "text": "It looks like this week I was double charged for a couple things. Is there any way that you can look into this for me and return the double charged items back to my card?",
+      "intent": "transaction_charged_twice",
+      "gold_queue": "card_payments",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.23321810001151788,
+      "summary": "card_arrival",
+      "reason": ""
+    },
+    {
+      "id": "test-1236",
+      "text": "The app won't let me log in as myself.",
+      "intent": "unable_to_verify_identity",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.23217181753196073,
+      "summary": "card_linking",
+      "reason": ""
+    },
+    {
+      "id": "test-1027",
+      "text": "The app reverted my action when I topped up.",
+      "intent": "top_up_reverted",
+      "gold_queue": "top_up",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.2205097189263957,
+      "summary": "reverted_card_payment?",
+      "reason": ""
+    },
+    {
+      "id": "test-1485",
+      "text": "im so mad right now. theres several charges that I think my x boyfriend made on my card. the companys on the website wouldn't refund me my money, they told me to contact my bank. DO something please.",
+      "intent": "direct_debit_payment_not_recognised",
+      "gold_queue": "fraud_security",
+      "queue": "cards",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.21488539972208806,
+      "summary": "card_not_working",
+      "reason": ""
+    },
+    {
+      "id": "test-2262",
+      "text": "Is it possible to deposit money in GBP?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.21261541583056065,
+      "summary": "getting_spare_card",
+      "reason": ""
+    },
+    {
+      "id": "test-1822",
+      "text": "Why is my debit card being declined when I have money?",
+      "intent": "declined_card_payment",
+      "gold_queue": "card_payments",
+      "queue": "transfers",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.21241707827743367,
+      "summary": "declined_transfer",
+      "reason": ""
+    },
+    {
+      "id": "test-2101",
+      "text": "what happens to the funds if a merchant refuses the payment",
+      "intent": "reverted_card_payment?",
+      "gold_queue": "card_payments",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.21084058539058687,
+      "summary": "card_about_to_expire",
+      "reason": ""
+    }
+  ],
+  "failures_by_intent": [
+    [
+      "declined_cash_withdrawal",
+      3,
+      4
+    ],
+    [
+      "card_payment_not_recognised",
+      2,
+      6
+    ],
+    [
+      "cash_withdrawal_not_recognised",
+      2,
+      2
+    ],
+    [
+      "reverted_card_payment?",
+      2,
+      6
+    ],
+    [
+      "top_up_failed",
+      1,
+      3
+    ],
+    [
+      "declined_card_payment",
+      1,
+      3
+    ],
+    [
+      "transfer_fee_charged",
+      1,
+      4
+    ],
+    [
+      "transaction_charged_twice",
+      1,
+      5
+    ],
+    [
+      "receiving_money",
+      1,
+      5
+    ],
+    [
+      "order_physical_card",
+      1,
+      3
+    ],
+    [
+      "top_up_reverted",
+      1,
+      6
+    ],
+    [
+      "transfer_into_account",
+      1,
+      4
+    ],
+    [
+      "unable_to_verify_identity",
+      1,
+      2
+    ],
+    [
+      "exchange_via_app",
+      1,
+      5
+    ],
+    [
+      "wrong_exchange_rate_for_cash_withdrawal",
+      1,
+      5
+    ]
+  ]
+}

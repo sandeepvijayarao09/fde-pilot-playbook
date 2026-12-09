@@ -78,7 +78,8 @@ class TfidfTriager:
 
     Predicting the fine intent and mapping it to queue + urgency beats training separate queue and
     urgency classifiers: urgent items are rare (~10%), and a stand-alone urgency model learned to
-    say "normal" (urgent recall 0.44 on the sample vs the intent route; see RESULTS.md).
+    say "normal" (urgent recall 0.444 vs 0.611 for the intent route on the 154-item committed
+    sample, both trained on the 1,540-item sample).
     Queue confidence = summed probability of the intents in the chosen queue.
     """
 
@@ -134,6 +135,24 @@ customer does not recognise; a transaction charged twice; an ATM that kept the c
 paid out the wrong amount. Everything else is "normal".
 If the message fits no queue, use the closest one and a low confidence.""" % "\n".join(
     f"- {k}: {v}" for k, v in QUEUES.items())
+
+# v2 = v1 + the routing rules a support lead gives a new hire for the boundary cases. Written after
+# reading v1's confusions (fees vs product queues, ATM card retention, wallets); scored on a
+# disjoint held-out sample so the rules are not graded on the items they were written from.
+ROUTING_RULES_V2 = """
+
+Routing rules for boundary cases (these override the queue descriptions):
+1. Any question about a fee, charge, commission or exchange rate goes to fx_fees, whatever product
+   it is about (transfer fee, top-up fee, ATM withdrawal fee, an unexplained extra charge on the
+   statement) - EXCEPT a wrong exchange rate on a specific card payment, which is card_payments,
+   and a wrong exchange rate on a specific cash withdrawal, which is cash_atm.
+2. An ATM that kept/swallowed the card is cards (the customer needs a replacement card), urgent.
+3. Apple Pay / Google Pay setup or use, including topping up via a wallet, is cards.
+4. Which cards or currencies are supported, and whether a currency can be held, is fx_fees.
+5. Proving where money came from (source of funds) is account_identity.
+6. General questions about where ATMs can be used are cash_atm."""
+
+PROMPTS = {"v1": SYSTEM_PROMPT, "v2": SYSTEM_PROMPT + ROUTING_RULES_V2}
 
 
 class LLMBackend(Protocol):
@@ -200,9 +219,10 @@ def parse_llm_json(text: str) -> dict:
 
 
 class LLMTriager:
-    def __init__(self, backend: LLMBackend, min_confidence: float = 0.0, retries: int = 1):
+    def __init__(self, backend: LLMBackend, min_confidence: float = 0.0, retries: int = 1, prompt: str = "v2"):
         self.backend, self.min_confidence, self.retries = backend, min_confidence, retries
-        self.name = backend.name
+        self.prompt_version, self.system = prompt, PROMPTS[prompt]
+        self.name = f"{backend.name}-prompt{prompt}"
 
     def triage(self, text: str) -> TriageResult:
         t0 = time.perf_counter()
@@ -210,7 +230,7 @@ class LLMTriager:
         user = f"Customer message:\n<<<\n{text}\n>>>"
         for _ in range(self.retries + 1):
             try:
-                raw, c = self.backend.complete(SYSTEM_PROMPT, user)
+                raw, c = self.backend.complete(self.system, user)
                 cost += c
                 d = parse_llm_json(raw)
                 low = d["confidence"] < self.min_confidence
@@ -225,7 +245,8 @@ class LLMTriager:
                             cost_usd=cost, raw=raw)
 
 
-def make_triager(engine: str, train_items: Iterable | None = None, min_confidence: float = 0.0) -> Triager:
+def make_triager(engine: str, train_items: Iterable | None = None, min_confidence: float = 0.0,
+                 prompt: str = "v2") -> Triager:
     if engine == "keyword":
         return KeywordTriager()
     if engine == "tfidf":
@@ -237,10 +258,10 @@ def make_triager(engine: str, train_items: Iterable | None = None, min_confidenc
         if not shutil.which("claude"):
             raise RuntimeError("claude CLI not on PATH")
         model = engine.split(":", 1)[1] if ":" in engine else "haiku"
-        return LLMTriager(ClaudeCLIBackend(model), min_confidence)
+        return LLMTriager(ClaudeCLIBackend(model), min_confidence, prompt=prompt)
     if engine.startswith("openai"):
         if not os.environ.get("OPENAI_API_KEY"):
             raise RuntimeError("OPENAI_API_KEY not set")
         model = engine.split(":", 1)[1] if ":" in engine else "gpt-4o-mini"
-        return LLMTriager(OpenAIBackend(model), min_confidence)
+        return LLMTriager(OpenAIBackend(model), min_confidence, prompt=prompt)
     raise ValueError(f"unknown engine {engine!r}")

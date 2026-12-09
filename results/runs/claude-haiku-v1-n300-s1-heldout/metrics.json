@@ -1,0 +1,531 @@
+{
+  "n": 300,
+  "queue_accuracy": 0.82,
+  "queue_macro_f1": 0.8117,
+  "urgent_support": 35,
+  "urgent_recall": 0.9429,
+  "urgent_precision": 0.9706,
+  "no_answer_rate": 0.0033,
+  "latency_ms_p50": 2098.3,
+  "latency_ms_p95": 3363.9,
+  "total_cost_usd": 0.0575,
+  "cost_per_item_usd": 0.00019,
+  "per_queue": {
+    "cards": {
+      "support": 78,
+      "f1": 0.915
+    },
+    "card_payments": {
+      "support": 27,
+      "f1": 0.8571
+    },
+    "transfers": {
+      "support": 39,
+      "f1": 0.7895
+    },
+    "top_up": {
+      "support": 35,
+      "f1": 0.7561
+    },
+    "cash_atm": {
+      "support": 20,
+      "f1": 0.6667
+    },
+    "fx_fees": {
+      "support": 43,
+      "f1": 0.6494
+    },
+    "account_identity": {
+      "support": 35,
+      "f1": 0.8824
+    },
+    "fraud_security": {
+      "support": 23,
+      "f1": 0.9778
+    }
+  },
+  "coverage": [
+    {
+      "min_confidence": 0.0,
+      "auto_routed": 0.9967,
+      "accuracy_on_auto": 0.8227
+    },
+    {
+      "min_confidence": 0.5,
+      "auto_routed": 0.97,
+      "accuracy_on_auto": 0.8316
+    },
+    {
+      "min_confidence": 0.7,
+      "auto_routed": 0.83,
+      "accuracy_on_auto": 0.8434
+    },
+    {
+      "min_confidence": 0.8,
+      "auto_routed": 0.7333,
+      "accuracy_on_auto": 0.8636
+    },
+    {
+      "min_confidence": 0.9,
+      "auto_routed": 0.5233,
+      "accuracy_on_auto": 0.8981
+    }
+  ],
+  "top_confusions": [
+    "fx_fees -> top_up: 7",
+    "fx_fees -> cash_atm: 6",
+    "transfers -> top_up: 4",
+    "cash_atm -> fx_fees: 4",
+    "cards -> top_up: 4",
+    "account_identity -> cards: 3",
+    "card_payments -> fx_fees: 3",
+    "fx_fees -> transfers: 3"
+  ],
+  "engine": "claude:haiku",
+  "tag": "claude-haiku-v1-n300-s1-heldout",
+  "seed": 1,
+  "prompt": "v1",
+  "excluded_from": [
+    "claude-haiku-v1-n300-s0"
+  ],
+  "train_size": 0,
+  "failures": [
+    {
+      "id": "test-2323",
+      "text": "I don't understand how to top up my account, can you please explain the process?",
+      "intent": "transfer_into_account",
+      "gold_queue": "transfers",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.95,
+      "summary": "Customer asks how to top up their account; needs process explanation",
+      "reason": ""
+    },
+    {
+      "id": "test-2321",
+      "text": "I'm out of money, can I add money with my bank?",
+      "intent": "transfer_into_account",
+      "gold_queue": "transfers",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.95,
+      "summary": "Customer asks how to add money to their account; wants top-up methods.",
+      "reason": ""
+    },
+    {
+      "id": "test-2353",
+      "text": "I want to use bank transfer for topping up my account. How is it handled?",
+      "intent": "transfer_into_account",
+      "gold_queue": "transfers",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.95,
+      "summary": "Customer asks how bank transfer top-ups are processed.",
+      "reason": ""
+    },
+    {
+      "id": "test-147",
+      "text": "Hi, I don't think your exchange rate is right. I need you to check the official interbank exchange please.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.93,
+      "summary": "Customer disputes exchange rate applied; wants comparison against official interbank rate.",
+      "reason": ""
+    },
+    {
+      "id": "test-1730",
+      "text": "The card got declined twice when I tried to use it to buy something online yesterday.",
+      "intent": "declined_transfer",
+      "gold_queue": "transfers",
+      "queue": "card_payments",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.93,
+      "summary": "Customer's online card purchase was declined twice yesterday; needs investigation of the declines.",
+      "reason": ""
+    },
+    {
+      "id": "test-2800",
+      "text": "Is there a fee for using a European bank card to top up?",
+      "intent": "top_up_by_card_charge",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks whether topping up with a European bank card incurs a fee.",
+      "reason": ""
+    },
+    {
+      "id": "test-1935",
+      "text": "The ATM ate my card.",
+      "intent": "card_swallowed",
+      "gold_queue": "cards",
+      "queue": "cash_atm",
+      "gold_urgency": "urgent",
+      "urgency": "urgent",
+      "confidence": 0.9,
+      "summary": "Customer says ATM kept their card; needs immediate retrieval or card-capture handling.",
+      "reason": ""
+    },
+    {
+      "id": "test-2813",
+      "text": "What are the top-up fees?",
+      "intent": "top_up_by_card_charge",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks about fees charged when topping up their account.",
+      "reason": ""
+    },
+    {
+      "id": "test-2884",
+      "text": "Why are fees charged on cash withdrawals? I went to withdraw some money earlier today after shopping. There's a fee that wasn't there before.",
+      "intent": "cash_withdrawal_charge",
+      "gold_queue": "fx_fees",
+      "queue": "cash_atm",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks why a fee was charged on today's cash withdrawal; fee is new.",
+      "reason": ""
+    },
+    {
+      "id": "test-2838",
+      "text": "What are the fees for top ups?",
+      "intent": "top_up_by_card_charge",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks about fees charged for account top-ups.",
+      "reason": ""
+    },
+    {
+      "id": "test-2897",
+      "text": "Did you start charging for cash withdrawals? I thought it was free so far but noticed suddendly there is a fee. How much do I need to pay?",
+      "intent": "cash_withdrawal_charge",
+      "gold_queue": "fx_fees",
+      "queue": "cash_atm",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks why ATM withdrawals now show a fee and what amount they owe.",
+      "reason": ""
+    },
+    {
+      "id": "test-2262",
+      "text": "Is it possible to deposit money in GBP?",
+      "intent": "receiving_money",
+      "gold_queue": "transfers",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks whether GBP deposits or top-ups are possible on the account.",
+      "reason": ""
+    },
+    {
+      "id": "test-885",
+      "text": "What kind of currencies can I use to add money?",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks which currencies they can use to add money to their account.",
+      "reason": ""
+    },
+    {
+      "id": "test-894",
+      "text": "I would like to add money to my account through my American Express.",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer wants to add funds to account using their American Express card.",
+      "reason": ""
+    },
+    {
+      "id": "test-3067",
+      "text": "What countries will my card be supported in?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks which countries their card is supported in; general card usage question.",
+      "reason": ""
+    },
+    {
+      "id": "test-154",
+      "text": "Why was the exchange rate incorrect for an item I recently bought?",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.9,
+      "summary": "Customer asks why exchange rate was incorrect on a recent purchase; explain rate applied.",
+      "reason": ""
+    },
+    {
+      "id": "test-2570",
+      "text": "The exchange rate you gave me for my cash withdrawal is wrong",
+      "intent": "wrong_exchange_rate_for_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.85,
+      "summary": "Customer disputes exchange rate applied to a cash withdrawal; check rate used.",
+      "reason": ""
+    },
+    {
+      "id": "test-2903",
+      "text": "I thought cash withdrawals didn't have a fee",
+      "intent": "cash_withdrawal_charge",
+      "gold_queue": "fx_fees",
+      "queue": "cash_atm",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.85,
+      "summary": "Customer believes cash withdrawals are fee-free and is asking about a fee charged.",
+      "reason": ""
+    },
+    {
+      "id": "test-1440",
+      "text": "Do all ATMs take this card?",
+      "intent": "atm_support",
+      "gold_queue": "cash_atm",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.85,
+      "summary": "Customer asks whether their card works at all ATMs; likely card usage question.",
+      "reason": ""
+    },
+    {
+      "id": "test-3075",
+      "text": "If i'm not in the UK, can I still get a card?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer asks if they can get a card while living outside the UK.",
+      "reason": ""
+    },
+    {
+      "id": "test-775",
+      "text": "My cash withdrawal was partly declined",
+      "intent": "wrong_amount_of_cash_received",
+      "gold_queue": "cash_atm",
+      "queue": "cash_atm",
+      "gold_urgency": "urgent",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer reports cash withdrawal partly declined; may involve ATM amount or pending issue.",
+      "reason": ""
+    },
+    {
+      "id": "test-2593",
+      "text": "The rate of exchange isn't right for my cash withdrawal.",
+      "intent": "wrong_exchange_rate_for_cash_withdrawal",
+      "gold_queue": "cash_atm",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer says the exchange rate applied to their cash withdrawal is incorrect.",
+      "reason": ""
+    },
+    {
+      "id": "test-2998",
+      "text": "How do I use the top up app with my apple watch?",
+      "intent": "apple_pay_or_google_pay",
+      "gold_queue": "cards",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer asks how to top up via Apple Watch app; likely setup/usage question",
+      "reason": ""
+    },
+    {
+      "id": "test-2964",
+      "text": "Can I use my Apple Watch to to top up?",
+      "intent": "apple_pay_or_google_pay",
+      "gold_queue": "cards",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer asks whether Apple Watch can be used to top up the account.",
+      "reason": ""
+    },
+    {
+      "id": "test-2978",
+      "text": "My American express is experiencing a problem with apple play with top up, can you fix it?",
+      "intent": "apple_pay_or_google_pay",
+      "gold_queue": "cards",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer reports Apple Pay top-up problem with their American Express card; asks for a fix.",
+      "reason": ""
+    },
+    {
+      "id": "test-898",
+      "text": "How do I transfer funds from my American Express into my account?",
+      "intent": "supported_cards_and_currencies",
+      "gold_queue": "fx_fees",
+      "queue": "top_up",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer asks how to move funds from their American Express card into their account.",
+      "reason": ""
+    },
+    {
+      "id": "test-126",
+      "text": "I bought something, but the exchange rate looks wrong.",
+      "intent": "card_payment_wrong_exchange_rate",
+      "gold_queue": "card_payments",
+      "queue": "fx_fees",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer thinks exchange rate applied to a purchase is wrong; check rate and conversion.",
+      "reason": ""
+    },
+    {
+      "id": "test-3041",
+      "text": "Are your cards available in Europe?",
+      "intent": "country_support",
+      "gold_queue": "account_identity",
+      "queue": "cards",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer asks whether cards can be used or ordered in Europe; general card availability question.",
+      "reason": ""
+    },
+    {
+      "id": "test-1336",
+      "text": "Can I give my friends access to my account so they can top it up for me?",
+      "intent": "topping_up_by_card",
+      "gold_queue": "top_up",
+      "queue": "account_identity",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Asks if friends can get account access to top up; sharing access raises account security questions.",
+      "reason": ""
+    },
+    {
+      "id": "test-2906",
+      "text": "Using an ATM caused me to incur an additional fee. Why?",
+      "intent": "cash_withdrawal_charge",
+      "gold_queue": "fx_fees",
+      "queue": "cash_atm",
+      "gold_urgency": "normal",
+      "urgency": "normal",
+      "confidence": 0.8,
+      "summary": "Customer asks why an ATM use incurred an extra fee; check ATM fee breakdown.",
+      "reason": ""
+    }
+  ],
+  "failures_by_intent": [
+    [
+      "cash_withdrawal_charge",
+      7,
+      7
+    ],
+    [
+      "supported_cards_and_currencies",
+      5,
+      5
+    ],
+    [
+      "wrong_exchange_rate_for_cash_withdrawal",
+      4,
+      5
+    ],
+    [
+      "apple_pay_or_google_pay",
+      4,
+      4
+    ],
+    [
+      "country_support",
+      3,
+      4
+    ],
+    [
+      "receiving_money",
+      3,
+      5
+    ],
+    [
+      "transfer_into_account",
+      3,
+      4
+    ],
+    [
+      "topping_up_by_card",
+      3,
+      4
+    ],
+    [
+      "top_up_by_card_charge",
+      3,
+      3
+    ],
+    [
+      "card_payment_wrong_exchange_rate",
+      3,
+      3
+    ],
+    [
+      "transfer_fee_charged",
+      2,
+      4
+    ],
+    [
+      "verify_source_of_funds",
+      2,
+      4
+    ],
+    [
+      "top_up_failed",
+      1,
+      3
+    ],
+    [
+      "cancel_transfer",
+      1,
+      3
+    ],
+    [
+      "order_physical_card",
+      1,
+      3
+    ]
+  ]
+}

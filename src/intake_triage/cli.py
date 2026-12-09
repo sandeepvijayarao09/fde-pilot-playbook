@@ -42,17 +42,28 @@ def cmd_eval(a):
         test = data.load(SAMPLE_TEST)
     else:
         full = data.load(data.download("test"))
+        if a.exclude_from:
+            seen = set()
+            for tag in a.exclude_from:
+                for line in (Path(a.results) / tag / "predictions.jsonl").read_text().splitlines():
+                    seen.add(json.loads(line)["id"])
+            full = [i for i in full if i.id not in seen]
         test = full if a.n <= 0 or a.n >= len(full) else data.stratified_sample(full, a.n, seed=a.seed)
     trainer = _train_items(full=not a.sample) if a.engine == "tfidf" else None
     if trainer and a.train_per_intent:
         trainer = data.per_intent_sample(trainer, a.train_per_intent, seed=a.seed)
-    t = make_triager(a.engine, trainer, a.min_confidence)
-    tag = a.tag or f"{a.engine.replace(':', '-')}{'-sample' if a.sample else f'-n{a.n}-s{a.seed}'}"
+    t = make_triager(a.engine, trainer, a.min_confidence, prompt=a.prompt)
+    is_llm = a.engine.startswith(("claude", "openai"))
+    eng_tag = a.engine.replace(":", "-") + (f"-{a.prompt}" if is_llm else "")
+    tag = a.tag or f"{eng_tag}{'-sample' if a.sample else f'-n{a.n}-s{a.seed}'}"
+    if a.exclude_from and not a.tag:
+        tag += "-heldout"
     if a.train_per_intent and not a.tag:
         tag += f"-k{a.train_per_intent}"
     out = Path(a.results) / tag
     preds = evaluate.run(t, test, out, workers=a.workers)
     m = evaluate.save(out, preds, {"engine": a.engine, "tag": tag, "seed": a.seed,
+                                   "prompt": a.prompt if is_llm else None, "excluded_from": a.exclude_from,
                                    "train_size": len(trainer) if trainer else 0})
     brief = {k: m[k] for k in ("n", "queue_accuracy", "queue_macro_f1", "urgent_recall", "urgent_precision",
                                "no_answer_rate", "latency_ms_p50", "total_cost_usd")}
@@ -70,12 +81,18 @@ def cmd_compare(a):
         Path(a.out).write_text(table + "\n")
 
 
+def cmd_paired(a):
+    def load_preds(tag):
+        return [json.loads(x) for x in (Path(a.results) / tag / "predictions.jsonl").read_text().splitlines()]
+    print(json.dumps(evaluate.paired(load_preds(a.a), load_preds(a.b)), indent=2))
+
+
 def cmd_serve(a):
     import uvicorn
 
     from .api import create_app
     trainer = _train_items(full=a.full_train) if a.engine == "tfidf" else None
-    app = create_app(Store(a.db), make_triager(a.engine, trainer, a.min_confidence), Path(a.web_dist))
+    app = create_app(Store(a.db), make_triager(a.engine, trainer, a.min_confidence, prompt=a.prompt), Path(a.web_dist))
     uvicorn.run(app, host="127.0.0.1", port=a.port)
 
 
@@ -158,6 +175,8 @@ def main(argv: list[str] | None = None) -> int:
     e.add_argument("--train-per-intent", type=int, default=0,
                    help="tfidf only: train on k labelled examples per intent (cold-start curve)")
     e.add_argument("--tag")
+    e.add_argument("--prompt", default="v2", choices=["v1", "v2"], help="LLM engines: prompt version")
+    e.add_argument("--exclude-from", nargs="*", default=[], help="skip item ids used by these result tags")
     e.add_argument("--results", default="results/runs")
     e.set_defaults(fn=cmd_eval)
     c = sub.add_parser("compare")
@@ -165,13 +184,19 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--results", default="results/runs")
     c.add_argument("--out")
     c.set_defaults(fn=cmd_compare)
+    pr = sub.add_parser("paired", help="paired comparison of two runs on shared items (McNemar)")
+    pr.add_argument("a")
+    pr.add_argument("b")
+    pr.add_argument("--results", default="results/runs")
+    pr.set_defaults(fn=cmd_paired)
     v = sub.add_parser("serve")
     v.add_argument("--engine", default="tfidf")
     v.add_argument("--full-train", action="store_true")
     v.add_argument("--min-confidence", type=float, default=0.6)
     v.add_argument("--db", default="triage.db")
-    v.add_argument("--port", type=int, default=8791)
+    v.add_argument("--port", type=int, default=8793)
     v.add_argument("--web-dist", default="web/dist")
+    v.add_argument("--prompt", default="v2", choices=["v1", "v2"])
     v.set_defaults(fn=cmd_serve)
     t = sub.add_parser("time-study")
     t.add_argument("--db", default="triage.db")

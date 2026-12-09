@@ -1,0 +1,33 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: install
+        run: |
+          uv venv -p 3.12
+          uv pip install -e '.[dev]'
+      - name: tests (taxonomy, engines, LLM parsing with a fake backend, eval harness, API + time study)
+        run: .venv/bin/python -m pytest -q
+      - name: tiny end-to-end demo (offline eval on committed sample + API flow)
+        run: .venv/bin/triage demo
+      - name: committed results still score the same (no LLM calls; reads cached predictions)
+        run: |
+          .venv/bin/triage compare claude-haiku-v1-n300-s1-heldout claude-haiku-v2-n300-s1-heldout
+          .venv/bin/triage paired claude-haiku-v1-n300-s1-heldout claude-haiku-v2-n300-s1-heldout | tee paired.json
+          grep -q '"b_right_a_wrong": 31' paired.json
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: build React UI (tsc + vite)
+        working-directory: web
+        run: npm install --no-audit --no-fund && npm run build

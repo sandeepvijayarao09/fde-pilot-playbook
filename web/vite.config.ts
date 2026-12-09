@@ -3,5 +3,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  server: { proxy: { "/api": "http://127.0.0.1:8791", "/healthz": "http://127.0.0.1:8791" } },
+  server: { proxy: { "/api": "http://127.0.0.1:8793", "/healthz": "http://127.0.0.1:8793" } },
 });

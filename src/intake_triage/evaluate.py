@@ -123,6 +123,20 @@ def save(out_dir: Path, preds: list[dict], extra: dict | None = None) -> dict:
     return m
 
 
+def paired(a: list[dict], b: list[dict]) -> dict:
+    """Paired comparison on shared items: discordant counts + exact two-sided McNemar p-value."""
+    from math import comb
+
+    bm = {p["id"]: p for p in b}
+    shared = [(p, bm[p["id"]]) for p in a if p["id"] in bm]
+    a_only = sum(x["queue"] == x["gold_queue"] and y["queue"] != y["gold_queue"] for x, y in shared)
+    b_only = sum(x["queue"] != x["gold_queue"] and y["queue"] == y["gold_queue"] for x, y in shared)
+    n = a_only + b_only
+    k = min(a_only, b_only)
+    p = min(1.0, 2 * sum(comb(n, i) for i in range(k + 1)) / 2 ** n) if n else 1.0
+    return {"shared": len(shared), "a_right_b_wrong": a_only, "b_right_a_wrong": b_only, "mcnemar_p": p}
+
+
 def compare_table(rows: dict[str, dict]) -> str:
     hdr = "| engine | n | queue acc | macro-F1 | urgent recall | urgent precision | p50 latency | cost/item |\n|---|---:|---:|---:|---:|---:|---:|---:|"
     lines = [hdr]
