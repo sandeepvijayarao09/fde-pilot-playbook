@@ -15,7 +15,7 @@ override note -> feedback table (model_failure)       GET /api/time-study -> bef
 ```
 - `taxonomy.py`: the queue list and urgent rule; the one file a real pilot rewrites first.
 - `triage.py`: three engines behind one `Triager` interface (ADR 0001): keyword rules,
-  TF-IDF + logistic regression over fine intents, and an LLM (Claude CLI or OpenAI) with
+  TF-IDF + logistic regression over fine intents, and an LLM (Claude API, Claude CLI or OpenAI) with
   versioned prompts. LLM replies are parsed against the schema; off-schema replies are retried
   once, then routed to a human with the error as the reason.
 - `store.py`: SQLite (messages, decisions, reviews, feedback). Reviews carry the study arm.

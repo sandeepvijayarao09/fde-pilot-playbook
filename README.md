@@ -41,7 +41,7 @@ before/after time-study tooling, and the playbook and checklists that make the e
 ## Quick start
 ```bash
 uv venv -p 3.12 && uv pip install -e '.[dev]'
-.venv/bin/python -m pytest -q          # 13 tests
+.venv/bin/python -m pytest -q          # 30 tests
 .venv/bin/triage demo                  # offline eval on the committed sample + full API flow, no network
 
 # the app
@@ -49,6 +49,8 @@ uv venv -p 3.12 && uv pip install -e '.[dev]'
 .venv/bin/triage download              # Banking77 from the HF datasets-server API
 .venv/bin/triage serve --engine tfidf --full-train      # http://127.0.0.1:8793
 .venv/bin/triage serve --engine claude:haiku            # uses your local `claude` CLI login
+# Claude API directly. First: ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
+.venv/bin/triage serve --engine anthropic              # needs: uv pip install -e '.[anthropic]'
 OPENAI_API_KEY=... .venv/bin/triage serve --engine openai:gpt-4o-mini   # needs: uv pip install -e '.[openai]'
 ```
 

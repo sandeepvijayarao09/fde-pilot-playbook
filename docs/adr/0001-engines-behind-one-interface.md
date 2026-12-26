@@ -10,7 +10,8 @@ production becomes a code change.
 ## Decision
 Every engine implements `triage(text) -> TriageResult` with the same fields (queue, urgency,
 confidence, needs_human, reason, latency, cost). The eval harness, the API and the UI only see
-that type. Engines: `keyword`, `tfidf`, `claude[:model]`, `openai[:model]`.
+that type. Engines: `keyword`, `tfidf`, `claude[:model]`, `openai[:model]`,
+`anthropic[:model]` (added in ADR 0004).
 
 ## Consequences
 - The offline comparison table is apples to apples (same items, same scorer).

@@ -1,4 +1,4 @@
-"""Triage engines: keyword rules, a supervised TF-IDF model, and an LLM (Claude CLI or OpenAI).
+"""Triage engines: keyword rules, a supervised TF-IDF model, and an LLM (Claude API, Claude CLI or OpenAI).
 
 Every engine returns the same TriageResult so the API, the eval harness and the UI never care
 which one produced a decision. LLM output is parsed and validated; anything off-schema is retried
@@ -11,6 +11,7 @@ import os
 import re
 import shutil
 import subprocess
+import threading
 import time
 from dataclasses import asdict, dataclass, field
 from typing import Iterable, Protocol
@@ -155,6 +156,18 @@ Routing rules for boundary cases (these override the queue descriptions):
 PROMPTS = {"v1": SYSTEM_PROMPT, "v2": SYSTEM_PROMPT + ROUTING_RULES_V2}
 
 
+class BackendError(RuntimeError):
+    """A model call that gave no usable reply.
+
+    `retryable` says whether asking again can help; `cost_usd` keeps the spend of calls that were
+    billed but unusable (cut off or refused), so cost per item is not understated.
+    """
+
+    def __init__(self, message: str, retryable: bool, cost_usd: float = 0.0):
+        super().__init__(message)
+        self.retryable, self.cost_usd = retryable, cost_usd
+
+
 class LLMBackend(Protocol):
     name: str
 
@@ -176,6 +189,88 @@ class ClaudeCLIBackend:
         out = subprocess.run(cmd, capture_output=True, text=True, timeout=self.timeout_s, check=True)
         d = json.loads(out.stdout)
         return str(d.get("result", "")), float(d.get("total_cost_usd") or 0.0)
+
+
+# Structured output: the API constrains the reply to this shape, so queue and urgency are always
+# known ids. The confidence range is not expressible here; parse_llm_json still checks it.
+TRIAGE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "queue": {"type": "string", "enum": list(QUEUES)},
+        "urgency": {"type": "string", "enum": list(URGENCY_LEVELS)},
+        "confidence": {"type": "number", "description": "0 to 1"},
+        "summary": {"type": "string", "description": "at most 15 words, for the agent"},
+    },
+    "required": ["queue", "urgency", "confidence", "summary"],
+    "additionalProperties": False,
+}
+
+
+class AnthropicBackend:
+    """Claude through the Messages API. Needs `pip install .[anthropic]` and API credentials.
+
+    - Structured output (TRIAGE_SCHEMA) instead of hoping for JSON in free text.
+    - The system prompt is identical on every call, so it is the cached prefix; the customer
+      message comes after it.
+    - The SDK already retries 429, 5xx and network errors with backoff, so those are not retried
+      again by LLMTriager.
+    """
+
+    # USD per 1M tokens for prompts up to 100K tokens (checked 2026-12); update before quoting costs.
+    PRICES = {"claude-haiku-5-5": {"input": 0.10, "cache_write": 0.125, "cache_read": 0.01, "output": 0.50}}
+    # The model thinks before answering and thinking counts toward this cap, so leave room.
+    MAX_TOKENS = 2048
+
+    def __init__(self, model: str = "claude-haiku-5-5", effort: str = "low", client=None):
+        import anthropic  # optional dependency
+
+        if model not in self.PRICES:
+            raise ValueError(f"no price for {model!r}; add it to AnthropicBackend.PRICES")
+        self._sdk, self.model, self.effort = anthropic, model, effort
+        self.client = client or anthropic.Anthropic(timeout=30.0, max_retries=3)
+        self.name = f"anthropic-{model}"
+        self.usage = {"calls": 0, "input": 0, "cache_write": 0, "cache_read": 0, "output": 0}
+        self._lock = threading.Lock()  # the eval harness calls complete() from several threads
+
+    def complete(self, system: str, user: str) -> tuple[str, float]:
+        sdk = self._sdk
+        try:
+            r = self.client.messages.create(
+                model=self.model, max_tokens=self.MAX_TOKENS,
+                system=[{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}],
+                messages=[{"role": "user", "content": user}],
+                output_config={"effort": self.effort,
+                               "format": {"type": "json_schema", "schema": TRIAGE_SCHEMA}})
+        except (TypeError, sdk.CredentialsError) as e:
+            # The SDK raises a plain TypeError when it finds no credentials at all.
+            if isinstance(e, TypeError) and "authentication" not in str(e):
+                raise
+            raise BackendError("no API credentials found; set ANTHROPIC_API_KEY", retryable=False) from e
+        except sdk.AuthenticationError as e:
+            raise BackendError("API credentials were rejected (401)", retryable=False) from e
+        except sdk.RateLimitError as e:
+            raise BackendError("still rate limited after SDK retries (429)", retryable=False) from e
+        except sdk.APIStatusError as e:
+            raise BackendError(f"API error {e.status_code}: {e.message}", retryable=False) from e
+        except sdk.APIConnectionError as e:  # includes timeouts
+            raise BackendError(f"could not reach the API: {e}", retryable=False) from e
+
+        cost = self._record(r.usage)
+        if r.stop_reason == "refusal":
+            raise BackendError("the model declined this message", retryable=False, cost_usd=cost)
+        if r.stop_reason != "end_turn":  # e.g. max_tokens: the JSON may be cut short
+            raise BackendError(f"incomplete reply (stop_reason={r.stop_reason})", retryable=True, cost_usd=cost)
+        # Thinking blocks can come first, so pick the text block by type, not by position.
+        return next((b.text for b in reversed(r.content) if b.type == "text"), ""), cost
+
+    def _record(self, u) -> float:
+        n = {"input": u.input_tokens, "cache_write": u.cache_creation_input_tokens or 0,
+             "cache_read": u.cache_read_input_tokens or 0, "output": u.output_tokens}
+        with self._lock:
+            self.usage["calls"] += 1
+            for k, v in n.items():
+                self.usage[k] += v
+        return sum(v * self.PRICES[self.model][k] for k, v in n.items()) / 1e6
 
 
 class OpenAIBackend:
@@ -238,6 +333,11 @@ class LLMTriager:
                                     confidence=d["confidence"], needs_human=low,
                                     reason="low confidence" if low else "", engine=self.name,
                                     latency_ms=(time.perf_counter() - t0) * 1000, cost_usd=cost, raw=raw)
+            except BackendError as e:
+                cost += e.cost_usd
+                err = str(e)[:300]
+                if not e.retryable:
+                    break
             except (ValueError, json.JSONDecodeError, subprocess.SubprocessError, OSError) as e:
                 err = f"{type(e).__name__}: {e}"[:300]
         return TriageResult(queue=None, urgency="normal", needs_human=True, reason=f"llm failed: {err}",
@@ -259,6 +359,9 @@ def make_triager(engine: str, train_items: Iterable | None = None, min_confidenc
             raise RuntimeError("claude CLI not on PATH")
         model = engine.split(":", 1)[1] if ":" in engine else "haiku"
         return LLMTriager(ClaudeCLIBackend(model), min_confidence, prompt=prompt)
+    if engine.startswith("anthropic"):
+        model = engine.split(":", 1)[1] if ":" in engine else "claude-haiku-5-5"
+        return LLMTriager(AnthropicBackend(model), min_confidence, prompt=prompt)
     if engine.startswith("openai"):
         if not os.environ.get("OPENAI_API_KEY"):
             raise RuntimeError("OPENAI_API_KEY not set")
