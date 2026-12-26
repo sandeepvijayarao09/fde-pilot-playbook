@@ -53,7 +53,7 @@ def cmd_eval(a):
     if trainer and a.train_per_intent:
         trainer = data.per_intent_sample(trainer, a.train_per_intent, seed=a.seed)
     t = make_triager(a.engine, trainer, a.min_confidence, prompt=a.prompt)
-    is_llm = a.engine.startswith(("claude", "openai"))
+    is_llm = a.engine.startswith(("anthropic", "claude", "openai"))
     eng_tag = a.engine.replace(":", "-") + (f"-{a.prompt}" if is_llm else "")
     tag = a.tag or f"{eng_tag}{'-sample' if a.sample else f'-n{a.n}-s{a.seed}'}"
     if a.exclude_from and not a.tag:
@@ -62,12 +62,20 @@ def cmd_eval(a):
         tag += f"-k{a.train_per_intent}"
     out = Path(a.results) / tag
     preds = evaluate.run(t, test, out, workers=a.workers)
-    m = evaluate.save(out, preds, {"engine": a.engine, "tag": tag, "seed": a.seed,
+    usage = getattr(getattr(t, "backend", None), "usage", None)
+    old = out / "metrics.json"
+    if usage and not usage["calls"] and old.exists():  # rescoring cached predictions: keep the original usage
+        usage = json.loads(old.read_text()).get("usage")
+    m = evaluate.save(out, preds, {**({"usage": usage} if usage else {}), "engine": a.engine, "tag": tag, "seed": a.seed,
                                    "prompt": a.prompt if is_llm else None, "excluded_from": a.exclude_from,
                                    "train_size": len(trainer) if trainer else 0})
     brief = {k: m[k] for k in ("n", "queue_accuracy", "queue_macro_f1", "urgent_recall", "urgent_precision",
                                "no_answer_rate", "latency_ms_p50", "total_cost_usd")}
+    if usage:
+        brief["usage"] = usage
     print(json.dumps(brief, indent=2))
+    if is_llm and preds and m["no_answer_rate"] == 1:
+        sys.exit(f"every item failed, so these scores mean nothing. First reason: {preds[0]['reason']}")
     print(f"-> {out}/metrics.json")
 
 
@@ -166,7 +174,7 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--seed", type=int, default=0)
     s.set_defaults(fn=cmd_make_sample)
     e = sub.add_parser("eval")
-    e.add_argument("--engine", default="keyword", help="keyword | tfidf | claude[:model] | openai[:model]")
+    e.add_argument("--engine", default="keyword", help="keyword | tfidf | anthropic[:model] (API) | claude[:model] (CLI login) | openai[:model]")
     e.add_argument("--n", type=int, default=300)
     e.add_argument("--seed", type=int, default=0)
     e.add_argument("--sample", action="store_true", help="use the committed small sample (offline)")
